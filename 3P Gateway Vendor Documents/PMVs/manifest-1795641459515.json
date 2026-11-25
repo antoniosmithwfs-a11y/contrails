@@ -1,0 +1,1250 @@
+{
+  "exportedAt": "2026-11-25T21:17:39.512Z",
+  "site": "https://air-contrails.my.site.com",
+  "library": "PMVs",
+  "auraIdsSeen": 119,
+  "entries": [
+    {
+      "folder": "3P Gateway Vendor Documents",
+      "subfolders": [
+        "3P Cargo (non-AFN) Documents",
+        "3P Labor Rates & Standards",
+        "3P Ops Clock",
+        "3P Vendor Summit",
+        "Amazon SABLE (Load Planning Resources)",
+        "Aviation Security",
+        "LOTUS",
+        "Network Action",
+        "Network Safety Alerts",
+        "NEXUS",
+        "PMVs",
+        "Problem Solve",
+        "Project 3D",
+        "Project Slipstream - Contrails-Based KPI Rebuttals",
+        "Release Feature Demos",
+        "Safety Alerts",
+        "Standard Work",
+        "Training Modules",
+        "ULD Control"
+      ],
+      "fileCount": 5
+    },
+    {
+      "id": "0695w00000JcYRCAA3",
+      "title": "Air Support POCs",
+      "folder": "3P Gateway Vendor Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/Air Support POCs.docx",
+      "bytes": 13917,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000JcYRCAA3"
+    },
+    {
+      "id": "069ar00000GwwSDAAZ",
+      "title": "Cognex Camera DM3812x V1.1",
+      "folder": "3P Gateway Vendor Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/Cognex Camera DM3812x V1.1.pdf",
+      "bytes": 1256198,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000GwwSDAAZ"
+    },
+    {
+      "id": "069ar00000GvycgAAB",
+      "title": "ELO Monitor V1.1",
+      "folder": "3P Gateway Vendor Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/ELO Monitor V1.1.pdf",
+      "bytes": 1113114,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000GvycgAAB"
+    },
+    {
+      "id": "069ar00000GwwVRAAZ",
+      "title": "FS40 and Orca Control Box V1",
+      "folder": "3P Gateway Vendor Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/FS40 and Orca Control Box V1.pdf",
+      "bytes": 1071648,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000GwwVRAAZ"
+    },
+    {
+      "id": "069ar00000GwqeZAAR",
+      "title": "Zebra Handheld DS3678 V1.2",
+      "folder": "3P Gateway Vendor Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/Zebra Handheld DS3678 V1.2.pdf",
+      "bytes": 1603557,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000GwqeZAAR"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "subfolders": [
+        "Dangerous Goods Documents",
+        "TSA Monthly List"
+      ],
+      "fileCount": 8
+    },
+    {
+      "id": "069ar00000v5udRAAQ",
+      "title": "[2026] AvSec Cargo Acceptance Checklist",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/[2026] AvSec Cargo Acceptance Checklist.pdf",
+      "bytes": 122252,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000v5udRAAQ"
+    },
+    {
+      "id": "069ar00000t5gwcAAA",
+      "title": "[2026] AvSec Cargo Acceptance Checklist - English and Spanish V1",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/[2026] AvSec Cargo Acceptance Checklist - English and Spanish V1.pdf",
+      "bytes": 148933,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000t5gwcAAA"
+    },
+    {
+      "id": "069ar00000t5jhZAAQ",
+      "title": "01. [2026] AvSec SOP - Non-AFN Cargo Acceptance - NA-US",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/01. [2026] AvSec SOP - Non-AFN Cargo Acceptance - NA-US.pdf",
+      "bytes": 229565,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000t5jhZAAQ"
+    },
+    {
+      "id": "069ar00000IHmQrAAL",
+      "title": "Cargo Screening Log_15JUN25_Version 1.2",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Cargo Screening Log_15JUN25_Version 1.2.xlsx",
+      "bytes": 13819,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000IHmQrAAL"
+    },
+    {
+      "id": "069ar00000MaWBBAA3",
+      "title": "Customs SOP_19SEP25_Version 1.0",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Customs SOP_19SEP25_Version 1.0.docx",
+      "bytes": 59489,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000MaWBBAA3"
+    },
+    {
+      "id": "069ar00000Tp59qAAB",
+      "title": "Flagging Rules(2)",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Flagging Rules(2).png",
+      "bytes": 128670,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000Tp59qAAB"
+    },
+    {
+      "id": "069ar00000sGZtzAAG",
+      "title": "ID Verification Form_ Cargo and Pax",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/ID Verification Form_ Cargo and Pax.pdf",
+      "bytes": 73694,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000sGZtzAAG"
+    },
+    {
+      "id": "069ar00000BuOVzAAN",
+      "title": "Non-AFN freight report templates 111424",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Non-AFN freight report templates 111424.pdf",
+      "bytes": 209520,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000BuOVzAAN"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents",
+      "subfolders": [
+        "UN2915"
+      ],
+      "fileCount": 3
+    },
+    {
+      "id": "069ar00000TpG6rAAF",
+      "title": "AA NOTOC DG-001 REV 6.25",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/AA NOTOC DG-001 REV 6.25.pdf",
+      "bytes": 28541,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000TpG6rAAF"
+    },
+    {
+      "id": "069ar00000bQKYrAAO",
+      "title": "IATA Checklist Dry Ice 2026",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/IATA Checklist Dry Ice 2026.pdf",
+      "bytes": 387596,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000bQKYrAAO"
+    },
+    {
+      "id": "069ar00000TpG21AAF",
+      "title": "ULD TAG REV JUNE 2025",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/ULD TAG REV JUNE 2025.pdf",
+      "bytes": 152921,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000TpG21AAF"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "subfolders": [],
+      "fileCount": 7
+    },
+    {
+      "id": "069ar00000evOcrAAE",
+      "title": "3P Air SOP Radioactive G2A Piece Level ULD",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Air SOP Radioactive G2A Piece Level ULD.zip",
+      "bytes": 5673613,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000evOcrAAE"
+    },
+    {
+      "id": "069ar00000evOg5AAE",
+      "title": "3P Air SOP UN2915 Contingency Plans",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Air SOP UN2915 Contingency Plans.docx",
+      "bytes": 74848,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000evOg5AAE"
+    },
+    {
+      "id": "069ar00000evOhhAAE",
+      "title": "3P Cargo SOP - Carrier NOTOC",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Cargo SOP - Carrier NOTOC.docx",
+      "bytes": 699800,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000evOhhAAE"
+    },
+    {
+      "id": "069ar00000euxXtAAI",
+      "title": "3P Cargo SOP Radioactive Receive",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Cargo SOP Radioactive Receive.docx",
+      "bytes": 3668971,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000euxXtAAI"
+    },
+    {
+      "id": "069ar00000euq6ZAAQ",
+      "title": "3P Chain of Custody Document",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Chain of Custody Document.xlsx",
+      "bytes": 13241,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000euq6ZAAQ"
+    },
+    {
+      "id": "069ar00000d4ZK8AAM",
+      "title": "ATI NOTOC",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/ATI NOTOC.pdf",
+      "bytes": 2171653,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000d4ZK8AAM"
+    },
+    {
+      "id": "069ar00000ewOxOAAU",
+      "title": "IATA Radioactive Acceptance Checklist 2026",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/IATA Radioactive Acceptance Checklist 2026.pdf",
+      "bytes": 482719,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000ewOxOAAU"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "id": "069ar00000yg1efAAA",
+      "title": "TSA Approved CCSF Monthly Master List November 2026 - by tab (alphabetical)",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List/TSA Approved CCSF Monthly Master List November 2026 - by tab (alphabetical).pdf",
+      "bytes": 160358,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000yg1efAAA"
+    },
+    {
+      "id": "069ar00000yfv1OAAQ",
+      "title": "TSA Approved IAC SPF Air Carrier Master List November 2026 - by tab (alphabetical)",
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List/TSA Approved IAC SPF Air Carrier Master List November 2026 - by tab (alphabetical).pdf",
+      "bytes": 297188,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000yfv1OAAQ"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Labor Rates & Standards",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "id": "069ar0000000fftAAA",
+      "title": "3P Labor Rate Sheet 7.24",
+      "folder": "3P Gateway Vendor Documents/3P Labor Rates & Standards",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Labor Rates & Standards/3P Labor Rate Sheet 7.24.xlsx",
+      "bytes": 22823,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar0000000fftAAA"
+    },
+    {
+      "id": "069ar0000000eqJAAQ",
+      "title": "Rates and Standards Training Deck _FINAL v8_Virtual",
+      "folder": "3P Gateway Vendor Documents/3P Labor Rates & Standards",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Labor Rates & Standards/Rates and Standards Training Deck _FINAL v8_Virtual.pdf",
+      "bytes": 982357,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar0000000eqJAAQ"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock",
+      "subfolders": [
+        "Ops Clock for November 2024 PFP",
+        "Ops Clock for September 2024 PFP",
+        "Site Specific Applications"
+      ],
+      "fileCount": 1
+    },
+    {
+      "id": "069ar000002Qy2cAAC",
+      "title": "3P AIR Gateway Operations Clock Users Manual.V3",
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Ops Clock/3P AIR Gateway Operations Clock Users Manual.V3.pdf",
+      "bytes": 1189242,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002Qy2cAAC"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock/Ops Clock for November 2024 PFP",
+      "subfolders": [],
+      "fileCount": 0
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock/Ops Clock for September 2024 PFP",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "id": "069ar000002UNJ0AAO",
+      "title": "ops_clock_cpt_dl_upload123",
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock/Ops Clock for September 2024 PFP",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Ops Clock/Ops Clock for September 2024 PFP/ops_clock_cpt_dl_upload123.csv",
+      "bytes": 15198,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002UNJ0AAO"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock/Site Specific Applications",
+      "subfolders": [],
+      "fileCount": 0
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit",
+      "subfolders": [
+        "2025",
+        "2026"
+      ],
+      "fileCount": 0
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2025",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "id": "069ar00000A0fa6AAB",
+      "title": "Amazon Air_3P_Vendor Conference 2025_FINAL Offline",
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2025",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Vendor Summit/2025/Amazon Air_3P_Vendor Conference 2025_FINAL Offline.pdf",
+      "bytes": 14175356,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000A0fa6AAB"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2026",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "id": "069ar00000aPAU5AAO",
+      "title": "[External] Amazon Air - 3P Vendor Conference - 2026",
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2026",
+      "path": "Contrails/3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+      "bytes": 15019241,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000aPAU5AAO"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)",
+      "subfolders": [
+        "Simplified Flagging Rules"
+      ],
+      "fileCount": 2
+    },
+    {
+      "id": "069ar000003GFXdAAO",
+      "title": "SABLE_how_to_download_install_v4_NA",
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)",
+      "path": "Contrails/3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/SABLE_how_to_download_install_v4_NA.pdf",
+      "bytes": 183301,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000003GFXdAAO"
+    },
+    {
+      "id": "069ar000003GFZFAA4",
+      "title": "sableSupportFlyerv6",
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)",
+      "path": "Contrails/3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/sableSupportFlyerv6.pdf",
+      "bytes": 59852,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000003GFZFAA4"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules",
+      "subfolders": [],
+      "fileCount": 4
+    },
+    {
+      "id": "0695w00000Oy4UQAAZ",
+      "title": "Flagging Codes Easy Access V2",
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules",
+      "path": "Contrails/3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Flagging Codes Easy Access V2.xlsx",
+      "bytes": 29328,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Oy4UQAAZ"
+    },
+    {
+      "id": "0695w00000Oy4TcAAJ",
+      "title": "Flagging Rule Checklist",
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules",
+      "path": "Contrails/3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Flagging Rule Checklist.docx",
+      "bytes": 71087,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Oy4TcAAJ"
+    },
+    {
+      "id": "0695w00000Oy4MqAAJ",
+      "title": "Guidelines",
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules",
+      "path": "Contrails/3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Guidelines.pdf",
+      "bytes": 228873,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Oy4MqAAJ"
+    },
+    {
+      "id": "0695w00000Oy4ThAAJ",
+      "title": "Procedure ULD Flagging Rules",
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules",
+      "path": "Contrails/3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Procedure ULD Flagging Rules.xlsx",
+      "bytes": 66494,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Oy4ThAAJ"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "subfolders": [],
+      "fileCount": 18
+    },
+    {
+      "id": "069ar00000EnthdAAB",
+      "title": "A2G Lotus PMV - Rev. 03SEP",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/A2G Lotus PMV - Rev. 03SEP.docx",
+      "bytes": 4026675,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000EnthdAAB"
+    },
+    {
+      "id": "069ar000006ubHaAAI",
+      "title": "Amazon Lotus Service Desk - Contact Sheet",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Amazon Lotus Service Desk - Contact Sheet.pdf",
+      "bytes": 512264,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000006ubHaAAI"
+    },
+    {
+      "id": "069ar000002qMEeAAM",
+      "title": "CLOSECREATEPRINT+Instructions",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/CLOSECREATEPRINT+Instructions.docx",
+      "bytes": 731017,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002qMEeAAM"
+    },
+    {
+      "id": "069ar000002qZ0YAAU",
+      "title": "EcoFlow+Quick+Reference+for+Power+Bank+Delta+2+Max",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/EcoFlow+Quick+Reference+for+Power+Bank+Delta+2+Max.docx",
+      "bytes": 1239576,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002qZ0YAAU"
+    },
+    {
+      "id": "069ar00000HRrRRAA1",
+      "title": "ELO Monitor V1.1",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/ELO Monitor V1.1.pdf",
+      "bytes": 1113114,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000HRrRRAA1"
+    },
+    {
+      "id": "069ar00000HRrODAA1",
+      "title": "FS40 and Orca Control Box V1",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/FS40 and Orca Control Box V1.pdf",
+      "bytes": 1071648,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000HRrODAA1"
+    },
+    {
+      "id": "069ar00000EnpEFAAZ",
+      "title": "G2A LotusContainer Build",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/G2A LotusContainer Build.docx",
+      "bytes": 715054,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000EnpEFAAZ"
+    },
+    {
+      "id": "069ar00000Eniz8AAB",
+      "title": "G2A Package Induct",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/G2A Package Induct.docx",
+      "bytes": 1063838,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000Eniz8AAB"
+    },
+    {
+      "id": "069ar000007mb7iAAA",
+      "title": "Lotus Batch Processing Guide",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Lotus Batch Processing Guide.docx",
+      "bytes": 1738272,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000007mb7iAAA"
+    },
+    {
+      "id": "069ar00000pD2pqAAC",
+      "title": "LOTUS Factory Reset User Guide - Revised",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/LOTUS Factory Reset User Guide - Revised.pdf",
+      "bytes": 1910146,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000pD2pqAAC"
+    },
+    {
+      "id": "069ar000002qkyTAAQ",
+      "title": "Lotus Keyboard Disable or Enable",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Lotus Keyboard Disable or Enable.pdf",
+      "bytes": 512234,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002qkyTAAQ"
+    },
+    {
+      "id": "069ar00000URcO6AAL",
+      "title": "Lotus Lite Layouts_V2.1_DEC25",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Lotus Lite Layouts_V2.1_DEC25.pdf",
+      "bytes": 563461,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000URcO6AAL"
+    },
+    {
+      "id": "069ar000002ql05AAA",
+      "title": "Lotus Printer Pairing Instructions",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Lotus Printer Pairing Instructions.pdf",
+      "bytes": 1482209,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002ql05AAA"
+    },
+    {
+      "id": "069ar000002qEH7AAM",
+      "title": "Lotus Wifi Set-up Guide",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Lotus Wifi Set-up Guide.docx",
+      "bytes": 1130198,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002qEH7AAM"
+    },
+    {
+      "id": "069ar000002pk68AAA",
+      "title": "Power Bank Handling One pager",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Power Bank Handling One pager.pdf",
+      "bytes": 303941,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002pk68AAA"
+    },
+    {
+      "id": "069ar000002qlHpAAI",
+      "title": "Screen Color Instructions",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Screen Color Instructions.docx",
+      "bytes": 3552362,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002qlHpAAI"
+    },
+    {
+      "id": "069ar00000HRJfvAAH",
+      "title": "Zebra Handheld DS3678 V1.2",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Zebra Handheld DS3678 V1.2.pdf",
+      "bytes": 1603557,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000HRJfvAAH"
+    },
+    {
+      "id": "069ar00000GwwDhAAJ",
+      "title": "Zebra Printer ZQ630 V1",
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "path": "Contrails/3P Gateway Vendor Documents/LOTUS/Zebra Printer ZQ630 V1.pdf",
+      "bytes": 957316,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000GwwDhAAJ"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Network Action",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "id": "069ar00000MNo4IAAT",
+      "title": "Loader_Alignment_Job_Aid_V6",
+      "folder": "3P Gateway Vendor Documents/Network Action",
+      "path": "Contrails/3P Gateway Vendor Documents/Network Action/Loader_Alignment_Job_Aid_V6.pdf",
+      "bytes": 1453149,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000MNo4IAAT"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Network Safety Alerts",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "id": "0695w00000M3TnMAAV",
+      "title": "Network Alert - 767-200 Engine Strike Hazard",
+      "folder": "3P Gateway Vendor Documents/Network Safety Alerts",
+      "path": "Contrails/3P Gateway Vendor Documents/Network Safety Alerts/Network Alert - 767-200 Engine Strike Hazard.pdf",
+      "bytes": 248730,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000M3TnMAAV"
+    },
+    {
+      "id": "0695w00000M3TntAAF",
+      "title": "Network Alert - Main Cargo Frame Protective Devices",
+      "folder": "3P Gateway Vendor Documents/Network Safety Alerts",
+      "path": "Contrails/3P Gateway Vendor Documents/Network Safety Alerts/Network Alert - Main Cargo Frame Protective Devices.pdf",
+      "bytes": 778784,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000M3TntAAF"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/NEXUS",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "id": "069ar00000M1qHfAAJ",
+      "title": "3P Nexus Informational 12SEP25",
+      "folder": "3P Gateway Vendor Documents/NEXUS",
+      "path": "Contrails/3P Gateway Vendor Documents/NEXUS/3P Nexus Informational 12SEP25.pdf",
+      "bytes": 565206,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000M1qHfAAJ"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "subfolders": [
+        "3P PMV - CFO MVP Capabilities Expansion",
+        "3P PMV Comingling at Cargo Acceptance",
+        "3P PVM SAM"
+      ],
+      "fileCount": 46
+    },
+    {
+      "id": "069ar00000CskVBAAZ",
+      "title": "3P Bag Weight Limit Talking Points_MAY2025",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P Bag Weight Limit Talking Points_MAY2025.docx",
+      "bytes": 31559,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000CskVBAAZ"
+    },
+    {
+      "id": "069ar00000LXzzvAAD",
+      "title": "3P PMV - 3P Air Site - On-Aircraft Spill Handling Update",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV - 3P Air Site - On-Aircraft Spill Handling Update.docx",
+      "bytes": 397665,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000LXzzvAAD"
+    },
+    {
+      "id": "069ar00000OhucDAAR",
+      "title": "3P PMV - RFID Tag Management - E-Waste",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV - RFID Tag Management - E-Waste.pdf",
+      "bytes": 315572,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000OhucDAAR"
+    },
+    {
+      "id": "0695w00000RTe3eAAD",
+      "title": "3P PMV 6 Sided Package Check",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV 6 Sided Package Check.docx",
+      "bytes": 1834631,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe3eAAD"
+    },
+    {
+      "id": "069ar000002RQuxAAG",
+      "title": "3P PMV A2G Mixed ULD Breakdown",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV A2G Mixed ULD Breakdown.docx",
+      "bytes": 1270045,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002RQuxAAG"
+    },
+    {
+      "id": "069ar000002uuPoAAI",
+      "title": "3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door.docx",
+      "bytes": 564340,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002uuPoAAI"
+    },
+    {
+      "id": "069ar000002v4NWAAY",
+      "title": "3P PMV A2G Scanning Containers to Outbound Dock Doors",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV A2G Scanning Containers to Outbound Dock Doors.docx",
+      "bytes": 1200838,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002v4NWAAY"
+    },
+    {
+      "id": "069ar000002H7tZAAS",
+      "title": "3P PMV A2G SPPS",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV A2G SPPS.docx",
+      "bytes": 1746212,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002H7tZAAS"
+    },
+    {
+      "id": "069ar000002GVGTAA4",
+      "title": "3P PMV A2G SPPS Bag Container Scan",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV A2G SPPS Bag Container Scan.docx",
+      "bytes": 4893924,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002GVGTAA4"
+    },
+    {
+      "id": "0695w00000RTe5mAAD",
+      "title": "3P PMV Air Aircraft Detail Validation in Yard Management",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Air Aircraft Detail Validation in Yard Management.docx",
+      "bytes": 286777,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5mAAD"
+    },
+    {
+      "id": "0695w00000RTe5FAAT",
+      "title": "3P PMV Build Up Process- AAX’s and DQF’s",
+      "folder": "PMVs",
+      "error": "not_whitelisted "
+    },
+    {
+      "id": "069ar00000Q76jGAAR",
+      "title": "3P PMV Canada G2A Reusable Barcode & Merge Child Containers",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Canada G2A Reusable Barcode & Merge Child Containers.docx",
+      "bytes": 1376071,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000Q76jGAAR"
+    },
+    {
+      "id": "069ar000002BqQLAA0",
+      "title": "3P PMV Container Clean WO Departing from GW",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Container Clean WO Departing from GW.docx",
+      "bytes": 614430,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002BqQLAA0"
+    },
+    {
+      "id": "069ar000001BYsDAAW",
+      "title": "3P PMV Create Cart Container by Barcode",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Create Cart Container by Barcode.docx",
+      "bytes": 361770,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000001BYsDAAW"
+    },
+    {
+      "id": "0695w00000RTe5QAAT",
+      "title": "3P PMV Creating Printer corresponding barcodes",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Creating Printer corresponding barcodes.docx",
+      "bytes": 435358,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5QAAT"
+    },
+    {
+      "id": "069ar000001lttKAAQ",
+      "title": "3P PMV G2A Bag Containerization (CLOSE+CREATE+PRINT)",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV G2A Bag Containerization (CLOSE+CREATE+PRINT).pdf",
+      "bytes": 341748,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000001lttKAAQ"
+    },
+    {
+      "id": "069ar00000ChO8DAAV",
+      "title": "3P PMV G2A Bag Containerization with Weight Limitation",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV G2A Bag Containerization with Weight Limitation.docx",
+      "bytes": 1360143,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000ChO8DAAV"
+    },
+    {
+      "id": "0695w00000RTe5HAAT",
+      "title": "3P PMV G2A Containerization through Flow-Container Level",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Flow-Container Level.docx",
+      "bytes": 855381,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5HAAT"
+    },
+    {
+      "id": "0695w00000RTe5DAAT",
+      "title": "3P PMV G2A Containerization through Flow-Package Level",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Flow-Package Level.docx",
+      "bytes": 476497,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5DAAT"
+    },
+    {
+      "id": "0695w00000RTe5AAAT",
+      "title": "3P PMV G2A Containerization through Trickle-Container Level",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Trickle-Container Level.docx",
+      "bytes": 725198,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5AAAT"
+    },
+    {
+      "id": "0695w00000RTe59AAD",
+      "title": "3P PMV G2A Containerization through Trickle-Package Level",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Trickle-Package Level.docx",
+      "bytes": 493012,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe59AAD"
+    },
+    {
+      "id": "069ar000002v7I9AAI",
+      "title": "3P PMV G2A SPPS to ULD",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV G2A SPPS to ULD.docx",
+      "bytes": 1857394,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002v7I9AAI"
+    },
+    {
+      "id": "069ar000002RhvlAAC",
+      "title": "3P PMV IB Receive Containers A2G+G2A",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV IB Receive Containers A2G+G2A.docx",
+      "bytes": 1433609,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002RhvlAAC"
+    },
+    {
+      "id": "0695w00000RTe55AAD",
+      "title": "3P PMV Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites.docx",
+      "bytes": 1502280,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe55AAD"
+    },
+    {
+      "id": "069ar000009aUf8AAE",
+      "title": "3P PMV Package Exception Processing",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Package Exception Processing.docx",
+      "bytes": 1393264,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000009aUf8AAE"
+    },
+    {
+      "id": "0695w00000RTe4wAAD",
+      "title": "3P PMV Processing Damaged Package v5",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Processing Damaged Package v5.docx",
+      "bytes": 916747,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe4wAAD"
+    },
+    {
+      "id": "069ar00000nbtZCAAY",
+      "title": "3P PMV PS Re-Induct Scan Event",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV PS Re-Induct Scan Event.docx",
+      "bytes": 2401682,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000nbtZCAAY"
+    },
+    {
+      "id": "069ar00000ncWdlAAE",
+      "title": "3P PMV PS Returns Scan Event",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV PS Returns Scan Event.docx",
+      "bytes": 1591128,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000ncWdlAAE"
+    },
+    {
+      "id": "069ar00000ncWfNAAU",
+      "title": "3P PMV PS Work-In-Progress Scan Event",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV PS Work-In-Progress Scan Event.docx",
+      "bytes": 2352671,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000ncWfNAAU"
+    },
+    {
+      "id": "0695w00000RTe4yAAD",
+      "title": "3P PMV QLN Hip Printer Calibration",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV QLN Hip Printer Calibration.docx",
+      "bytes": 1043258,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe4yAAD"
+    },
+    {
+      "id": "0695w00000RTe5KAAT",
+      "title": "3P PMV Removing_a_Dangerous_Good_Package",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Removing_a_Dangerous_Good_Package.docx",
+      "bytes": 1432555,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5KAAT"
+    },
+    {
+      "id": "0695w00000RTe5IAAT",
+      "title": "3P PMV Reprinting Shuttle and Pallet Container Labels",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Reprinting Shuttle and Pallet Container Labels.docx",
+      "bytes": 2294419,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5IAAT"
+    },
+    {
+      "id": "069ar000002uwGJAAY",
+      "title": "3P PMV Scanning Container Labels to the Aircraft",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Scanning Container Labels to the Aircraft.docx",
+      "bytes": 362558,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002uwGJAAY"
+    },
+    {
+      "id": "0695w00000RTe53AAD",
+      "title": "3P PMV Scanning Containers to Outbound Dock Doors-1",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Scanning Containers to Outbound Dock Doors-1.docx",
+      "bytes": 1529179,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe53AAD"
+    },
+    {
+      "id": "069ar000002v4fHAAQ",
+      "title": "3P PMV Scanning ULDs to OB AC Staging Area",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Scanning ULDs to OB AC Staging Area.docx",
+      "bytes": 555657,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000002v4fHAAQ"
+    },
+    {
+      "id": "069ar00000Aj7xFAAR",
+      "title": "3P PMV URL Process_ Receive and Load to Aircraft",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV URL Process_ Receive and Load to Aircraft.pdf",
+      "bytes": 386735,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000Aj7xFAAR"
+    },
+    {
+      "id": "0695w00000RTe5nAAD",
+      "title": "3P PMV_3P G2A ULD Build-up ATR72",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_3P G2A ULD Build-up ATR72.docx",
+      "bytes": 3377691,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5nAAD"
+    },
+    {
+      "id": "0695w00000RTe52AAD",
+      "title": "3P PMV_A2G 3P ULD Breakdown",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_A2G 3P ULD Breakdown.docx",
+      "bytes": 1596220,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe52AAD"
+    },
+    {
+      "id": "0695w00000RTe4zAAD",
+      "title": "3P PMV_A2G GoCart Destination Label",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_A2G GoCart Destination Label.docx",
+      "bytes": 1273614,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe4zAAD"
+    },
+    {
+      "id": "0695w00000RTe3fAAD",
+      "title": "3P PMV_A2G Scanning to Linehauls",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_A2G Scanning to Linehauls.docx",
+      "bytes": 589688,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe3fAAD"
+    },
+    {
+      "id": "0695w00000RTe5RAAT",
+      "title": "3P PMV_A2G_GoCart_Destination_Label",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_A2G_GoCart_Destination_Label.docx",
+      "bytes": 2050315,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5RAAT"
+    },
+    {
+      "id": "0695w00000RTe5JAAT",
+      "title": "3P PMV_A2G_Validating Placard and SSP Label",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_A2G_Validating Placard and SSP Label.docx",
+      "bytes": 1216480,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5JAAT"
+    },
+    {
+      "id": "0695w00000RTe51AAD",
+      "title": "3P PMV_Air_Shuttle_Pallet_Assembly_Set_Up",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_Air_Shuttle_Pallet_Assembly_Set_Up.docx",
+      "bytes": 645235,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe51AAD"
+    },
+    {
+      "id": "0695w00000RTe5fAAD",
+      "title": "3P PMV_Checking CPT for Dwelling Container in the Building",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_Checking CPT for Dwelling Container in the Building.docx",
+      "bytes": 243577,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5fAAD"
+    },
+    {
+      "id": "0695w00000RTe5EAAT",
+      "title": "3P PMV_Container Overflow",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_Container Overflow.docx",
+      "bytes": 4743362,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5EAAT"
+    },
+    {
+      "id": "0695w00000RTe54AAD",
+      "title": "3P PMV_Container Re-routing to LH",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_Container Re-routing to LH.docx",
+      "bytes": 582178,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe54AAD"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "subfolders": [],
+      "fileCount": 3
+    },
+    {
+      "id": "069ar00000OlF0zAAF",
+      "title": "Air Cargo Label Hip Printer",
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion/Air Cargo Label Hip Printer.pdf",
+      "bytes": 1992889,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000OlF0zAAF"
+    },
+    {
+      "id": "069ar00000OqfhCAAR",
+      "title": "AIR_Fly_Cargo_Scanner",
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion/AIR_Fly_Cargo_Scanner.pdf",
+      "bytes": 2062305,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000OqfhCAAR"
+    },
+    {
+      "id": "069ar00000OlF4DAAV",
+      "title": "Generating and Printing Cargo Labels",
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion/Generating and Printing Cargo Labels.docx",
+      "bytes": 372172,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000OlF4DAAV"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents",
+      "subfolders": [
+        "3P Cargo (non-AFN) Documents",
+        "3P Labor Rates & Standards",
+        "3P Ops Clock",
+        "3P Vendor Summit",
+        "Amazon SABLE (Load Planning Resources)",
+        "Aviation Security",
+        "LOTUS",
+        "Network Action",
+        "Network Safety Alerts",
+        "NEXUS",
+        "PMVs",
+        "Problem Solve",
+        "Project 3D",
+        "Project Slipstream - Contrails-Based KPI Rebuttals",
+        "Release Feature Demos",
+        "Safety Alerts",
+        "Standard Work",
+        "Training Modules",
+        "ULD Control"
+      ],
+      "fileCount": 5
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "subfolders": [
+        "Dangerous Goods Documents",
+        "TSA Monthly List"
+      ],
+      "fileCount": 8
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents",
+      "subfolders": [
+        "UN2915"
+      ],
+      "fileCount": 3
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "subfolders": [],
+      "fileCount": 7
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Labor Rates & Standards",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock",
+      "subfolders": [
+        "Ops Clock for November 2024 PFP",
+        "Ops Clock for September 2024 PFP",
+        "Site Specific Applications"
+      ],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock/Ops Clock for November 2024 PFP",
+      "subfolders": [],
+      "fileCount": 0
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock/Ops Clock for September 2024 PFP",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock/Site Specific Applications",
+      "subfolders": [],
+      "fileCount": 0
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit",
+      "subfolders": [
+        "2025",
+        "2026"
+      ],
+      "fileCount": 0
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2025",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2026",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)",
+      "subfolders": [
+        "Simplified Flagging Rules"
+      ],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules",
+      "subfolders": [],
+      "fileCount": 4
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "subfolders": [],
+      "fileCount": 18
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Network Action",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Network Safety Alerts",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/NEXUS",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "subfolders": [
+        "3P PMV - CFO MVP Capabilities Expansion",
+        "3P PMV Comingling at Cargo Acceptance",
+        "3P PVM SAM"
+      ],
+      "fileCount": 52
+    },
+    {
+      "id": "0695w00000RTe5FAAT",
+      "title": "3P PMV Build Up Process- AAX’s and DQF’s",
+      "folder": "PMVs",
+      "error": "not_whitelisted "
+    },
+    {
+      "id": "0695w00000RTe5LAAT",
+      "title": "3P PMV_Identifying Dwelling volume in Trailer",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_Identifying Dwelling volume in Trailer.docx",
+      "bytes": 366707,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5LAAT"
+    },
+    {
+      "id": "0695w00000RTe5GAAT",
+      "title": "3P PMV_Scanning package to correct Sort Point",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV_Scanning package to correct Sort Point.docx",
+      "bytes": 405140,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5GAAT"
+    },
+    {
+      "id": "0695w00000Y6FVqAAN",
+      "title": "3P Potential DG Package Detection in Bag via Flow and Trickle mode_OCT23",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P Potential DG Package Detection in Bag via Flow and Trickle mode_OCT23.pdf",
+      "bytes": 354806,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Y6FVqAAN"
+    },
+    {
+      "id": "0695w00000Y6EczAAF",
+      "title": "3P_Potential DG Package Detection via Flow_Trickle Mode OCT23",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P_Potential DG Package Detection via Flow_Trickle Mode OCT23.pdf",
+      "bytes": 309800,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Y6EczAAF"
+    },
+    {
+      "id": "0695w00000Y6FUnAAN",
+      "title": "Manual Seal Validation Process",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/Manual Seal Validation Process.pdf",
+      "bytes": 468119,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Y6FUnAAN"
+    },
+    {
+      "id": "0695w00000NQ6Q4AAL",
+      "title": "PMV_Build_Up_Process_ULD_AAX_DQF",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/PMV_Build_Up_Process_ULD_AAX_DQF.pptx",
+      "bytes": 3316737,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000NQ6Q4AAL"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "subfolders": [],
+      "fileCount": 3
+    },
+    {
+      "folder": "PMVs",
+      "subfolders": [
+        "3P PMV - CFO MVP Capabilities Expansion",
+        "3P PMV Comingling at Cargo Acceptance",
+        "3P PVM SAM"
+      ],
+      "fileCount": 52
+    },
+    {
+      "id": "0695w00000RTe5FAAT",
+      "title": "3P PMV Build Up Process- AAX’s and DQF’s",
+      "folder": "",
+      "error": "not_whitelisted "
+    },
+    {
+      "folder": "PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "subfolders": [],
+      "fileCount": 3
+    },
+    {
+      "folder": "PMVs",
+      "subfolders": [
+        "3P PMV - CFO MVP Capabilities Expansion",
+        "3P PMV Comingling at Cargo Acceptance",
+        "3P PVM SAM"
+      ],
+      "fileCount": 52
+    },
+    {
+      "id": "0695w00000RTe5FAAT",
+      "title": "3P PMV Build Up Process- AAX’s and DQF’s",
+      "folder": "",
+      "error": "not_whitelisted "
+    },
+    {
+      "folder": "PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "subfolders": [],
+      "fileCount": 3
+    }
+  ]
+}

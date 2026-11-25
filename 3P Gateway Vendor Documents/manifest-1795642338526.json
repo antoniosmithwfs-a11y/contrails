@@ -1,0 +1,281 @@
+{
+  "exportedAt": "2026-11-25T21:32:18.525Z",
+  "site": "https://air-contrails.my.site.com",
+  "library": "3P Gateway Vendor Documents",
+  "auraIdsSeen": 133,
+  "entries": [
+    {
+      "folder": "3P Gateway Vendor Documents",
+      "subfolders": [
+        "3P Cargo (non-AFN) Documents",
+        "3P Labor Rates & Standards",
+        "3P Ops Clock",
+        "3P Vendor Summit",
+        "Amazon SABLE (Load Planning Resources)",
+        "Aviation Security",
+        "LOTUS",
+        "Network Action",
+        "Network Safety Alerts",
+        "NEXUS",
+        "PMVs",
+        "Problem Solve",
+        "Project 3D",
+        "Project Slipstream - Contrails-Based KPI Rebuttals",
+        "Release Feature Demos",
+        "Safety Alerts",
+        "Standard Work",
+        "Training Modules",
+        "ULD Control"
+      ],
+      "fileCount": 5
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents",
+      "subfolders": [
+        "Dangerous Goods Documents",
+        "TSA Monthly List"
+      ],
+      "fileCount": 8
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents",
+      "subfolders": [
+        "UN2915"
+      ],
+      "fileCount": 3
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915",
+      "subfolders": [],
+      "fileCount": 7
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Labor Rates & Standards",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Ops Clock",
+      "subfolders": [
+        "Ops Clock for November 2024 PFP",
+        "Ops Clock for September 2024 PFP",
+        "Site Specific Applications"
+      ],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit",
+      "subfolders": [
+        "2025",
+        "2026"
+      ],
+      "fileCount": 0
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2025",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/3P Vendor Summit/2026",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)",
+      "subfolders": [
+        "Simplified Flagging Rules"
+      ],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules",
+      "subfolders": [],
+      "fileCount": 4
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/LOTUS",
+      "subfolders": [],
+      "fileCount": 18
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Network Action",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Network Safety Alerts",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/NEXUS",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "subfolders": [
+        "3P PMV - CFO MVP Capabilities Expansion",
+        "3P PMV Comingling at Cargo Acceptance",
+        "3P PVM SAM"
+      ],
+      "fileCount": 52
+    },
+    {
+      "id": "0695w00000RTe5FAAT",
+      "title": "3P PMV Build Up Process- AAX’s and DQF’s",
+      "folder": "3P Gateway Vendor Documents/PMVs",
+      "path": "Contrails/3P Gateway Vendor Documents/PMVs/3P PMV Build Up Process- AAX’s and DQF’s.docx",
+      "bytes": 3298271,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000RTe5FAAT"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion",
+      "subfolders": [],
+      "fileCount": 3
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance",
+      "subfolders": [],
+      "fileCount": 8
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/PMVs/3P PVM SAM",
+      "subfolders": [],
+      "fileCount": 6
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "subfolders": [],
+      "fileCount": 11
+    },
+    {
+      "id": "0695w00000JapF9AAJ",
+      "title": "2.10 Identifying Dangerous Goods (DG) in Containers (GaylordsPalletsCartsBagsULDs) with DG labels(2)",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/2.10 Identifying Dangerous Goods (DG) in Containers (GaylordsPalletsCartsBagsULDs) with DG labels(2).docx",
+      "bytes": 356325,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000JapF9AAJ"
+    },
+    {
+      "id": "0695w00000JapF4AAJ",
+      "title": "2.19 Removing Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3)",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/2.19 Removing Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3).docx",
+      "bytes": 1523446,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000JapF4AAJ"
+    },
+    {
+      "id": "069ar00000nfOJuAAM",
+      "title": "3P AIR Problem Solve Scan Process Overview",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/3P AIR Problem Solve Scan Process Overview.docx",
+      "bytes": 114890,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000nfOJuAAM"
+    },
+    {
+      "id": "069ar000009aXl3AAE",
+      "title": "3P PMV Package Exception Processing",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/3P PMV Package Exception Processing.docx",
+      "bytes": 1393264,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000009aXl3AAE"
+    },
+    {
+      "id": "069ar00000ncWU5AAM",
+      "title": "3P PMV PS Re-Induct Scan Event",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/3P PMV PS Re-Induct Scan Event.docx",
+      "bytes": 2401682,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000ncWU5AAM"
+    },
+    {
+      "id": "069ar00000nbg7KAAQ",
+      "title": "3P PMV PS Returns Scan Event",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/3P PMV PS Returns Scan Event.docx",
+      "bytes": 1591128,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000nbg7KAAQ"
+    },
+    {
+      "id": "069ar00000ncRpOAAU",
+      "title": "3P PMV PS Work-In-Progress Scan Event",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/3P PMV PS Work-In-Progress Scan Event.docx",
+      "bytes": 2352671,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000ncRpOAAU"
+    },
+    {
+      "id": "0695w00000Q9f4AAAR",
+      "title": "6 Sided Package Check - All",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/6 Sided Package Check - All.docx",
+      "bytes": 1892099,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000Q9f4AAAR"
+    },
+    {
+      "id": "0695w00000JapEzAAJ",
+      "title": "Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3)",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3).docx",
+      "bytes": 1523400,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000JapEzAAJ"
+    },
+    {
+      "id": "0695w00000JapCuAAJ",
+      "title": "Processing Damaged Packages(1)",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/Processing Damaged Packages(1).docx",
+      "bytes": 437401,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/0695w00000JapCuAAJ"
+    },
+    {
+      "id": "069ar000009aXBbAAM",
+      "title": "Wet-Leaking-Damaged Package Exceptions Handling SOP",
+      "folder": "3P Gateway Vendor Documents/Problem Solve",
+      "path": "Contrails/3P Gateway Vendor Documents/Problem Solve/Wet-Leaking-Damaged Package Exceptions Handling SOP.docx",
+      "bytes": 534471,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000009aXBbAAM"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Project 3D",
+      "subfolders": [],
+      "fileCount": 2
+    },
+    {
+      "id": "069ar000008w0eAAAQ",
+      "title": "3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door",
+      "folder": "3P Gateway Vendor Documents/Project 3D",
+      "path": "Contrails/3P Gateway Vendor Documents/Project 3D/3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door.pdf",
+      "bytes": 308297,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000008w0eAAAQ"
+    },
+    {
+      "id": "069ar000008w3ybAAA",
+      "title": "Amazon Air 3D Service Desk SOP",
+      "folder": "3P Gateway Vendor Documents/Project 3D",
+      "path": "Contrails/3P Gateway Vendor Documents/Project 3D/Amazon Air 3D Service Desk SOP.pdf",
+      "bytes": 120221,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar000008w3ybAAA"
+    },
+    {
+      "folder": "3P Gateway Vendor Documents/Project Slipstream - Contrails-Based KPI Rebuttals",
+      "subfolders": [],
+      "fileCount": 1
+    },
+    {
+      "id": "069ar00000bufJJAAY",
+      "title": "Project Slipstream - Training FAQs CAO 22JAN26",
+      "folder": "3P Gateway Vendor Documents/Project Slipstream - Contrails-Based KPI Rebuttals",
+      "path": "Contrails/3P Gateway Vendor Documents/Project Slipstream - Contrails-Based KPI Rebuttals/Project Slipstream - Training FAQs CAO 22JAN26.docx",
+      "bytes": 18895,
+      "source": "https://air-contrails.my.site.com/sfc/servlet.shepherd/document/download/069ar00000bufJJAAY"
+    }
+  ]
+}
