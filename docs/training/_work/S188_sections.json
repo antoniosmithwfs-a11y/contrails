@@ -1,0 +1,407 @@
+[
+[
+8,
+"1.1",
+"Aircraft Detail Validation in Yard Management"
+],
+[
+9,
+"1.2",
+"FMC Schedules to Sort Center / Delivery Station"
+],
+[
+10,
+"1.3",
+"Late Truck Escalation"
+],
+[
+11,
+"1.4",
+"Ordering an Ad Hoc (Additional truck) & Linehaul Estimator"
+],
+[
+18,
+"1.5",
+"ROC Points of Contact"
+],
+[
+21,
+"1.6",
+"737/767 Tail Swap"
+],
+[
+25,
+"1.7",
+"Custom Offload Plan (ULD Mapping)"
+],
+[
+29,
+"1.8",
+"Flash Reports"
+],
+[
+37,
+"1.9",
+"AIR Delay Codes"
+],
+[
+40,
+"1.10",
+"Asset Management"
+],
+[
+42,
+"1.11",
+"Bag Inventory"
+],
+[
+45,
+"1.12",
+"AIR 3P KPI Vendor SLIPSTREAM Rebuttal Standards"
+],
+[
+55,
+"1.13",
+"Document Sharing"
+],
+[
+56,
+"1.14",
+"Ground Damage Event (GDE) Checklist"
+],
+[
+64,
+"1.15",
+"Knowledgebase (How-to Guides, FAQs)"
+],
+[
+65,
+"1.16",
+"NORE Reports"
+],
+[
+66,
+"1.17",
+"Verifications and Calibrations"
+],
+[
+71,
+"1.18",
+"User Requests"
+],
+[
+72,
+"1.19",
+"Contrails Support Center (New/Damaged Equipment, Off MOP Spend)"
+],
+[
+77,
+"1.20",
+"ULD Inventory Reporting"
+],
+[
+81,
+"1.21",
+"Dangerous Goods/Hazardous Materials Reporting"
+],
+[
+82,
+"1.22",
+"Headcount Reporting and Revisions"
+],
+[
+99,
+"1.23",
+"Daily Capacity Reports"
+],
+[
+101,
+"1.24",
+"Freight Disruption Reporting (Rolled/Rerouted Volume)"
+],
+[
+108,
+"1.25",
+"Consumables Reporting and SOP"
+],
+[
+112,
+"1.26",
+"Cart Inventory Reporting"
+],
+[
+115,
+"1.27",
+"Escalation Matrix and Protocol"
+],
+[
+116,
+"1.28",
+"IT Contact"
+],
+[
+116,
+"1.29",
+"Online ULD reporting"
+],
+[
+123,
+"1.30",
+"Procedures for Hardware Issues"
+],
+[
+123,
+"1.31",
+"Aviation Security Standard"
+],
+[
+125,
+"2.1",
+"737 Belly Loading"
+],
+[
+129,
+"2.2",
+"Breaking down ULDs (AAX and DQF)"
+],
+[
+130,
+"2.3",
+"Breaking Down ULDs"
+],
+[
+131,
+"2.4",
+"Build-up Process (AAX and DQF)"
+],
+[
+132,
+"2.5",
+"Carts Procedures"
+],
+[
+157,
+"2.6",
+"Cross-dock procedures"
+],
+[
+159,
+"2.7",
+"Flight Monitoring and Load Planning"
+],
+[
+169,
+"2.8",
+"Payload Increase Request"
+],
+[
+172,
+"2.10",
+"Hand Stacking into Shuttle"
+],
+[
+172,
+"2.9",
+"Amazon Air Ballast Awareness"
+],
+[
+174,
+"2.11",
+"Load Planning a Flight with Dangerous Goods / HAZMAT"
+],
+[
+175,
+"2.12",
+"Managing Operations in Weather"
+],
+[
+176,
+"2.13",
+"QLN Hip Printer Calibration"
+],
+[
+177,
+"2.14",
+"Re-Printing Shuttle and Pallet Container Labels"
+],
+[
+179,
+"2.15",
+"3P Customer Labels & Personally Identifiable Information (PII) Destruction"
+],
+[
+180,
+"2.16",
+"Rolled Volume Procedure"
+],
+[
+182,
+"2.17",
+"SABLE W&B / FAT Client Updates and Sync"
+],
+[
+188,
+"2.18",
+"ALV"
+],
+[
+193,
+"2.19",
+"ULD Balancing"
+],
+[
+206,
+"2.20",
+"ULD Red Tagging Process"
+],
+[
+213,
+"2.21",
+"Waterspider Standard Work"
+],
+[
+217,
+"2.22",
+"New PRISM SOP - Problem Solve and Damaged Goods Processing"
+],
+[
+261,
+"2.23",
+"Dangerous Goods Processing"
+],
+[
+279,
+"2.24",
+"Critical Steps Work Flow Air to Ground (A2G)"
+],
+[
+283,
+"2.25",
+"Critical Steps Work Flow Ground to Air (G2A) and Air to Air (A2A)"
+],
+[
+286,
+"2.26",
+"Automated Shuttle & Cart Tipper User Guide"
+],
+[
+291,
+"2.27",
+"Waste Management Requirements"
+],
+[
+301,
+"2.28",
+"Fluid Loading PMV"
+],
+[
+303,
+"2.29",
+"Co-Loads"
+],
+[
+308,
+"3.1",
+"Equipment Handling Guidance"
+],
+[
+309,
+"3.2",
+"Damaged Equipment and New Equipment"
+],
+[
+311,
+"3.3",
+"Cleaning Non-Departed Containers for Container Level Scanning- CANADA ONLY"
+],
+[
+317,
+"3.4",
+"Cleaning Reusable Containers for Single Piece Package Scanning (SPPS) Sites"
+],
+[
+321,
+"3.5",
+"Ground to AIR/Origin Scanning"
+],
+[
+338,
+"3.6",
+"AIR to Ground/Destination Scanning"
+],
+[
+357,
+"3.7",
+"Scanning Fundamentals"
+],
+[
+363,
+"3.8",
+"Sort Assist Mobile (SAM) Operations"
+],
+[
+376,
+"4.1",
+"Glad Hand Lock Procedures"
+],
+[
+377,
+"4.2",
+"Trailer Types"
+],
+[
+382,
+"4.3",
+"Check In via Gate Exception Management"
+],
+[
+390,
+"4.4",
+"Sesame Check in Process"
+],
+[
+397,
+"4.5",
+"Loss Prevention Requirements and Seal Escalations"
+],
+[
+405,
+"4.6",
+"Offsite Yard Management"
+],
+[
+423,
+"4.7",
+"Step-by-Step Check Out using Sesame"
+],
+[
+437,
+"4.8",
+"Goose Trailer Standard Work"
+],
+[
+445,
+"4.9",
+"Yard"
+],
+[
+459,
+"5.1",
+"Cargo Handling Activities"
+],
+[
+493,
+"5.2",
+"USPS Cargo Handling Procedures / iCargo OVERVIEW"
+],
+[
+532,
+"5.3",
+"Non-AFN ULD Placards"
+],
+[
+539,
+"5.4",
+"Co-Mingle Standard Work"
+]
+]

@@ -1,0 +1,2264 @@
+[
+ {
+  "coverage": 0.98,
+  "sid": "S064",
+  "path": "PMVs/3P PMV - RFID Tag Management - E-Waste.pdf",
+  "s188_pages": [
+   297
+  ],
+  "sections": [
+   "\u00a72.27"
+  ]
+ },
+ {
+  "coverage": 0.86,
+  "sid": "S202",
+  "path": "Standard Work/Sort Assist Mobile (SAM)/3P_SAM Sort Waterspider Move.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   370,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.8,
+  "sid": "S201",
+  "path": "Standard Work/Sort Assist Mobile (SAM)/3P_SAM Sort Waterspider Merge Containers.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   372,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.8,
+  "sid": "S122",
+  "path": "PMVs/3P PVM SAM/3P_SAM Waterspider Merge Containers.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   372,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.8,
+  "sid": "S180",
+  "path": "Standard Work/3P SW Manual - GEM Carrier Rejection for CARB noncompliance.docx",
+  "s188_pages": [
+   382,
+   386,
+   387,
+   388,
+   389,
+   390,
+   392
+  ],
+  "sections": [
+   "\u00a74.3",
+   "\u00a74.4"
+  ]
+ },
+ {
+  "coverage": 0.79,
+  "sid": "S123",
+  "path": "PMVs/3P PVM SAM/3P_SAM Waterspider Move Containers.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   370,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.76,
+  "sid": "S120",
+  "path": "PMVs/3P PVM SAM/3P_SAM Container Unloader.pdf",
+  "s188_pages": [
+   363,
+   365,
+   366,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.76,
+  "sid": "S181",
+  "path": "Standard Work/3P SW Manual - Sesame Carrier Rejection for CARB noncompliance.docx",
+  "s188_pages": [
+   382,
+   392,
+   395,
+   396
+  ],
+  "sections": [
+   "\u00a74.3",
+   "\u00a74.4"
+  ]
+ },
+ {
+  "coverage": 0.61,
+  "sid": "S118",
+  "path": "PMVs/3P PVM SAM/3P_SAM Container Builder Flow.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   374,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.6,
+  "sid": "S200",
+  "path": "Standard Work/Sort Assist Mobile (SAM)/3P_SAM Sort Waterspider Close Create Print Move.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   368,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.58,
+  "sid": "S060",
+  "path": "PMVs/3P PMV - 3P Air Site - On-Aircraft Spill Handling Update.docx",
+  "s188_pages": [
+   299,
+   300
+  ],
+  "sections": [
+   "\u00a72.27"
+  ]
+ },
+ {
+  "coverage": 0.55,
+  "sid": "S198",
+  "path": "Standard Work/Sort Assist Mobile (SAM)/3P_SAM Container Builder Trickle.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   374,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.55,
+  "sid": "S154",
+  "path": "Standard Work/3P Critical Steps/Guide_Flight Monitoring and Load Planning.docx",
+  "s188_pages": [
+   159,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168
+  ],
+  "sections": [
+   "\u00a72.7"
+  ]
+ },
+ {
+  "coverage": 0.53,
+  "sid": "S119",
+  "path": "PMVs/3P PVM SAM/3P_SAM Container Builder Trickle.pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   374,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.5,
+  "sid": "S009",
+  "path": "3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Cargo SOP - Carrier NOTOC.docx",
+  "s188_pages": [
+   484,
+   534,
+   535,
+   536,
+   537,
+   538
+  ],
+  "sections": [
+   "\u00a75.1",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.49,
+  "sid": "S121",
+  "path": "PMVs/3P PVM SAM/3P_SAM Waterspider Close, Create, Print, Move.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.42,
+  "sid": "S126",
+  "path": "PMVs/Manual Seal Validation Process.pdf",
+  "s188_pages": [
+   397,
+   398,
+   399,
+   400,
+   401,
+   402,
+   403
+  ],
+  "sections": [
+   "\u00a74.5"
+  ]
+ },
+ {
+  "coverage": 0.41,
+  "sid": "S185",
+  "path": "Standard Work/Air 3P KPI Program/AIR 3P KPI Vendor SLIPSTREAM Rebuttal Standards - 24SEP26.pdf",
+  "s188_pages": [
+   45,
+   46,
+   47,
+   48,
+   50,
+   51,
+   52,
+   53
+  ],
+  "sections": [
+   "\u00a71.12"
+  ]
+ },
+ {
+  "coverage": 0.32,
+  "sid": "S139",
+  "path": "Project 3D/3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door.pdf",
+  "s188_pages": [
+   356,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.6",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.31,
+  "sid": "S067",
+  "path": "PMVs/3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door.docx",
+  "s188_pages": [
+   356,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.6",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.29,
+  "sid": "S070",
+  "path": "PMVs/3P PMV A2G Scanning Containers to Outbound Dock Doors.docx",
+  "s188_pages": [
+   356,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.6",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.25,
+  "sid": "S031",
+  "path": "Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Guidelines.pdf",
+  "s188_pages": [
+   166,
+   167,
+   168
+  ],
+  "sections": [
+   "\u00a72.7"
+  ]
+ },
+ {
+  "coverage": 0.25,
+  "sid": "S138",
+  "path": "Problem Solve/Wet-Leaking-Damaged Package Exceptions Handling SOP.docx",
+  "s188_pages": [
+   254,
+   255,
+   256
+  ],
+  "sections": [
+   "\u00a72.22"
+  ]
+ },
+ {
+  "coverage": 0.23,
+  "sid": "S074",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Bulk_Belly_Comingling_Load_PMV-extract-MZN-AUTO-F4407A4BA-1-20250904-204255.pdf",
+  "s188_pages": [
+   484,
+   555,
+   556
+  ],
+  "sections": [
+   "\u00a75.1",
+   "\u00a75.4"
+  ]
+ },
+ {
+  "coverage": 0.22,
+  "sid": "S066",
+  "path": "PMVs/3P PMV A2G Mixed ULD Breakdown.docx",
+  "s188_pages": [
+   351,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.6",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.2,
+  "sid": "S103",
+  "path": "PMVs/3P PMV Scanning Containers to Outbound Dock Doors-1.docx",
+  "s188_pages": [
+   257,
+   356,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.6",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.2,
+  "sid": "S069",
+  "path": "PMVs/3P PMV A2G SPPS.docx",
+  "s188_pages": [
+   320,
+   346,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a73.4",
+   "\u00a73.6",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.2,
+  "sid": "S172",
+  "path": "Standard Work/3P Critical Steps/SOP_3P Clearing non-departed Containers.pdf",
+  "s188_pages": [
+   311,
+   312,
+   313,
+   314,
+   315,
+   316
+  ],
+  "sections": [
+   "\u00a73.3"
+  ]
+ },
+ {
+  "coverage": 0.2,
+  "sid": "S083",
+  "path": "PMVs/3P PMV Create Cart Container by Barcode.docx",
+  "s188_pages": [
+   344,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.6",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.19,
+  "sid": "S125",
+  "path": "PMVs/3P_Potential DG Package Detection via Flow_Trickle Mode OCT23.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.18,
+  "sid": "S104",
+  "path": "PMVs/3P PMV Scanning ULDs to OB AC Staging Area.docx",
+  "s188_pages": [
+   356,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.6",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.17,
+  "sid": "S076",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_-_AAX_Load_PMV-extract-MZN-AUTO-B17CE2312-1-20250904-203721.pdf",
+  "s188_pages": [
+   522,
+   544,
+   546,
+   547
+  ],
+  "sections": [
+   "\u00a75.2",
+   "\u00a75.4"
+  ]
+ },
+ {
+  "coverage": 0.17,
+  "sid": "S075",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Bulk_Belly_Comingling_Unload_PMV-extract-MZN-AUTO-0B9CEDA2D-1-20250904-204245.pdf",
+  "s188_pages": [
+   484,
+   553,
+   555
+  ],
+  "sections": [
+   "\u00a75.1",
+   "\u00a75.4"
+  ]
+ },
+ {
+  "coverage": 0.15,
+  "sid": "S081",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Non-AFN_DG_Co-Mingled_with_AFN_Unload_PMV-extract-MZN-AUTO-70C583E87-1-20250904-204222.pdf",
+  "s188_pages": [
+   484,
+   524,
+   540
+  ],
+  "sections": [
+   "\u00a75.1",
+   "\u00a75.2",
+   "\u00a75.4"
+  ]
+ },
+ {
+  "coverage": 0.15,
+  "sid": "S101",
+  "path": "PMVs/3P PMV Reprinting Shuttle and Pallet Container Labels.docx",
+  "s188_pages": [
+   178,
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.14",
+   "\u00a72.22",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.15,
+  "sid": "S124",
+  "path": "PMVs/3P Potential DG Package Detection in Bag via Flow and Trickle mode_OCT23.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.14,
+  "sid": "S032",
+  "path": "Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Procedure ULD Flagging Rules.xlsx",
+  "s188_pages": [
+   168
+  ],
+  "sections": [
+   "\u00a72.7"
+  ]
+ },
+ {
+  "coverage": 0.14,
+  "sid": "S080",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Non-AFN_DG_Co-Mingled_with_AFN_Load_PMV-extract-MZN-AUTO-F43F8FDA7-1-20250904-204233.pdf",
+  "s188_pages": [
+   484,
+   524,
+   542
+  ],
+  "sections": [
+   "\u00a75.1",
+   "\u00a75.2",
+   "\u00a75.4"
+  ]
+ },
+ {
+  "coverage": 0.14,
+  "sid": "S146",
+  "path": "Standard Work/3P Critical Steps/3P PMV_DG Labels Permitted on Air.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.13,
+  "sid": "S089",
+  "path": "PMVs/3P PMV G2A Containerization through Trickle-Container Level.docx",
+  "s188_pages": [
+   257,
+   263,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a72.23",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.13,
+  "sid": "S166",
+  "path": "Standard Work/3P Critical Steps/PMV_Identifying Dwelling volume in Trailer.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.13,
+  "sid": "S091",
+  "path": "PMVs/3P PMV G2A SPPS to ULD.docx",
+  "s188_pages": [
+   257,
+   331,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.5",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.12,
+  "sid": "S086",
+  "path": "PMVs/3P PMV G2A Bag Containerization with Weight Limitation.docx",
+  "s188_pages": [
+   333,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.5",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.12,
+  "sid": "S102",
+  "path": "PMVs/3P PMV Scanning Container Labels to the Aircraft.docx",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520,
+   532
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S082",
+  "path": "PMVs/3P PMV Container Clean WO Departing from GW.docx",
+  "s188_pages": [
+   257,
+   320,
+   363,
+   365,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.4",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S078",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_and_Contour_-_Cargo_Skid_and_AFN_Piece_Level_Load-extract-MZN-AUTO-8B3112258-1-20250904-203742.pdf",
+  "s188_pages": [
+   524,
+   550,
+   551
+  ],
+  "sections": [
+   "\u00a75.2",
+   "\u00a75.4"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S169",
+  "path": "Standard Work/3P Critical Steps/PMV_ULD Containerization \u2013 Create Con tainer option AAX\u2019s, DQF\u2019s, LAY's.pdf",
+  "s188_pages": [
+   257,
+   331,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.5",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S175",
+  "path": "Standard Work/3P Critical Steps/US_3P PMV_DG Labels Permitted on Air.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S152",
+  "path": "Standard Work/3P Critical Steps/CAN_3P PMV_DG Labels Permitted on Air.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S077",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_-_AAX_Unload_PMV-extract-MZN-AUTO-B1E4793FA-1-20250904-203658.pdf",
+  "s188_pages": [
+   522,
+   544,
+   547
+  ],
+  "sections": [
+   "\u00a75.2",
+   "\u00a75.4"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S116",
+  "path": "PMVs/3P PMV_Identifying Dwelling volume in Trailer.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S174",
+  "path": "Standard Work/3P Critical Steps/US_3P PMV_6 sided Visual Check for Packages.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.11,
+  "sid": "S099",
+  "path": "PMVs/3P PMV QLN Hip Printer Calibration.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S068",
+  "path": "PMVs/3P PMV A2G SPPS Bag Container Scan.docx",
+  "s188_pages": [
+   348,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.6",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S151",
+  "path": "Standard Work/3P Critical Steps/CAN_3P PMV_6 sided Visual Check for Packages.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S090",
+  "path": "PMVs/3P PMV G2A Containerization through Trickle-Package Level.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S088",
+  "path": "PMVs/3P PMV G2A Containerization through Flow-Package Level.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S129",
+  "path": "Problem Solve/2.19 Removing Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3).docx",
+  "s188_pages": [
+   257,
+   275,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a72.23",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S170",
+  "path": "Standard Work/3P Critical Steps/SMH_737 Aircraft Belly Loading.pdf",
+  "s188_pages": [
+   126,
+   127,
+   128
+  ],
+  "sections": [
+   "\u00a72.1"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S093",
+  "path": "PMVs/3P PMV Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites.docx",
+  "s188_pages": [
+   257,
+   275,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a72.23",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.1,
+  "sid": "S136",
+  "path": "Problem Solve/Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3).docx",
+  "s188_pages": [
+   257,
+   275,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a72.23",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S162",
+  "path": "Standard Work/3P Critical Steps/PMV_Checking CPT for Dwelling Container in the Building.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S113",
+  "path": "PMVs/3P PMV_Checking CPT for Dwelling Container in the Building.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S071",
+  "path": "PMVs/3P PMV Air Aircraft Detail Validation in Yard Management.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S087",
+  "path": "PMVs/3P PMV G2A Containerization through Flow-Container Level.docx",
+  "s188_pages": [
+   257,
+   263,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a72.23",
+   "\u00a73.8"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S073",
+  "path": "PMVs/3P PMV Canada G2A Reusable Barcode & Merge Child Containers.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S168",
+  "path": "Standard Work/3P Critical Steps/PMV_Scanning package to correct Sort Point.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S160",
+  "path": "Standard Work/3P Critical Steps/PMV_A2G_Validating Placard and SSP Label.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S111",
+  "path": "PMVs/3P PMV_A2G_Validating Placard and SSP Label.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S173",
+  "path": "Standard Work/3P Critical Steps/ULD Container Clean PMV.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S084",
+  "path": "PMVs/3P PMV Creating Printer corresponding barcodes.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S092",
+  "path": "PMVs/3P PMV IB Receive Containers A2G+G2A.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S156",
+  "path": "Standard Work/3P Critical Steps/PMV_3P G2A ULD Build-up ATR72.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.09,
+  "sid": "S043",
+  "path": "LOTUS/G2A LotusContainer Build.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.08,
+  "sid": "S167",
+  "path": "Standard Work/3P Critical Steps/PMV_Reprint Container label 2 package method.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.08,
+  "sid": "S112",
+  "path": "PMVs/3P PMV_Air_Shuttle_Pallet_Assembly_Set_Up.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.08,
+  "sid": "S135",
+  "path": "Problem Solve/6 Sided Package Check - All.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.08,
+  "sid": "S150",
+  "path": "Standard Work/3P Critical Steps/Air A2G ULD Containerization - Merge ULD.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.07,
+  "sid": "S165",
+  "path": "Standard Work/3P Critical Steps/PMV_G2A_Scanning Container Labels to Aircraft.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.07,
+  "sid": "S115",
+  "path": "PMVs/3P PMV_Container Re-routing to LH.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.07,
+  "sid": "S117",
+  "path": "PMVs/3P PMV_Scanning package to correct Sort Point.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.07,
+  "sid": "S106",
+  "path": "PMVs/3P PMV_3P G2A ULD Build-up ATR72.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.07,
+  "sid": "S065",
+  "path": "PMVs/3P PMV 6 Sided Package Check.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.07,
+  "sid": "S192",
+  "path": "Standard Work/Contrails 3P ULD Flight and Instructions Grading.pdf",
+  "s188_pages": [
+   197
+  ],
+  "sections": [
+   "\u00a72.19"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S037",
+  "path": "LOTUS/A2G Lotus PMV - Rev. 03SEP.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S044",
+  "path": "LOTUS/G2A Package Induct.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S153",
+  "path": "Standard Work/3P Critical Steps/G2A ULD Containerization Contingency.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S137",
+  "path": "Problem Solve/Processing Damaged Packages(1).docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S145",
+  "path": "Standard Work/3P Critical Steps/3P PMV_A2G_Scanning IB Containers to RECEIVE.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S094",
+  "path": "PMVs/3P PMV PS Re-Induct Scan Event.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S098",
+  "path": "PMVs/3P PMV Processing Damaged Package v5.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S128",
+  "path": "Problem Solve/2.10 Identifying Dangerous Goods (DG) in Containers (GaylordsPalletsCartsBagsULDs) with DG labels(2).docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S148",
+  "path": "Standard Work/3P Critical Steps/3P PMV_Handling Dangerous Goods at 3P Problem Solve.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S097",
+  "path": "PMVs/3P PMV Package Exception Processing.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.06,
+  "sid": "S149",
+  "path": "Standard Work/3P Critical Steps/3P PMV_Removing Dangerous Goods Packages Using Permitted to Fly Audit.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S163",
+  "path": "Standard Work/3P Critical Steps/PMV_Container Overflow.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S095",
+  "path": "PMVs/3P PMV PS Returns Scan Event.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S159",
+  "path": "Standard Work/3P Critical Steps/PMV_A2G Scanning to Linehauls.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S114",
+  "path": "PMVs/3P PMV_Container Overflow.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S100",
+  "path": "PMVs/3P PMV Removing_a_Dangerous_Good_Package.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S144",
+  "path": "Standard Work/3P Critical Steps/3P PMV_A2A_Scanning IB Containers to RECEIVE.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S085",
+  "path": "PMVs/3P PMV G2A Bag Containerization (CLOSE+CREATE+PRINT).pdf",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S109",
+  "path": "PMVs/3P PMV_A2G Scanning to Linehauls.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S157",
+  "path": "Standard Work/3P Critical Steps/PMV_A2G 3P ULD Breakdown.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S127",
+  "path": "PMVs/PMV_Build_Up_Process_ULD_AAX_DQF.pptx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S161",
+  "path": "Standard Work/3P Critical Steps/PMV_Build_Up_Process_ULD_AAX_DQF.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S147",
+  "path": "Standard Work/3P Critical Steps/3P PMV_G2A_Scanning IB Containers to RECEIVE.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.05,
+  "sid": "S158",
+  "path": "Standard Work/3P Critical Steps/PMV_A2G GoCart Destination Label.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.04,
+  "sid": "S110",
+  "path": "PMVs/3P PMV_A2G_GoCart_Destination_Label.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.04,
+  "sid": "S072",
+  "path": "PMVs/3P PMV Build Up Process- AAX\u2019s and DQF\u2019s.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.04,
+  "sid": "S164",
+  "path": "Standard Work/3P Critical Steps/PMV_G2A_3P_Smalls+Bagging+OB+to+KHUB.pdf",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.04,
+  "sid": "S108",
+  "path": "PMVs/3P PMV_A2G GoCart Destination Label.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.04,
+  "sid": "S096",
+  "path": "PMVs/3P PMV PS Work-In-Progress Scan Event.docx",
+  "s188_pages": [
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   520,
+   532
+  ],
+  "sections": [
+   "\u00a73.8",
+   "\u00a75.2",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.04,
+  "sid": "S010",
+  "path": "3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Cargo SOP Radioactive Receive.docx",
+  "s188_pages": [
+   460,
+   463,
+   467,
+   472,
+   484
+  ],
+  "sections": [
+   "\u00a75.1"
+  ]
+ },
+ {
+  "coverage": 0.04,
+  "sid": "S107",
+  "path": "PMVs/3P PMV_A2G 3P ULD Breakdown.docx",
+  "s188_pages": [
+   257,
+   363,
+   365,
+   367,
+   369,
+   371,
+   373,
+   532
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.3"
+  ]
+ },
+ {
+  "coverage": 0.03,
+  "sid": "S079",
+  "path": "PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_and_Contour_-_Cargo_Skid_and_AFN_Piece_Level_Unload-extract-MZN-AUTO-423991B1A-1-20250904-203731.pdf",
+  "s188_pages": [
+   524
+  ],
+  "sections": [
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.02,
+  "sid": "S005",
+  "path": "3P Cargo (non-AFN) Documents/Dangerous Goods Documents/IATA Checklist Dry Ice 2026.pdf",
+  "s188_pages": [
+   528
+  ],
+  "sections": [
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.02,
+  "sid": "S105",
+  "path": "PMVs/3P PMV URL Process_ Receive and Load to Aircraft.pdf",
+  "s188_pages": [
+   257,
+   365,
+   367,
+   520
+  ],
+  "sections": [
+   "\u00a72.22",
+   "\u00a73.8",
+   "\u00a75.2"
+  ]
+ },
+ {
+  "coverage": 0.01,
+  "sid": "S205",
+  "path": "3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Air SOP Radioactive G2A Piece Level ULD.zip :: 3P Air SOP Radioactive G2A Piece Level ULD.docx",
+  "s188_pages": [
+   484
+  ],
+  "sections": [
+   "\u00a75.1"
+  ]
+ },
+ {
+  "coverage": 0.01,
+  "sid": "S029",
+  "path": "Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Flagging Codes Easy Access V2.xlsx",
+  "s188_pages": [
+   167
+  ],
+  "sections": [
+   "\u00a72.7"
+  ]
+ },
+ {
+  "coverage": 0.01,
+  "sid": "S026",
+  "path": "3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+  "s188_pages": [
+   206
+  ],
+  "sections": [
+   "\u00a72.20"
+  ]
+ },
+ {
+  "coverage": 0.0,
+  "sid": "S008",
+  "path": "3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Air SOP UN2915 Contingency Plans.docx",
+  "s188_pages": [
+   484
+  ],
+  "sections": [
+   "\u00a75.1"
+  ]
+ },
+ {
+  "coverage": 0.0,
+  "sid": "S061",
+  "path": "PMVs/3P PMV - CFO MVP Capabilities Expansion/AIR_Fly_Cargo_Scanner.pdf",
+  "s188_pages": [
+   167
+  ],
+  "sections": [
+   "\u00a72.7"
+  ]
+ }
+]

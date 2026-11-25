@@ -1,0 +1,2092 @@
+[
+ {
+  "id": "S001",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/01. [2026] AvSec SOP - Non-AFN Cargo Acceptance - NA-US.pdf",
+  "type": "pdf",
+  "sha256": "8ad09b24dd5c12212712e25232560a011420d1ce96dfe689a891fc9ce6fd0b32",
+  "bytes": 229565,
+  "units": 13,
+  "text_chars": 42191,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S002",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Cargo Screening Log_15JUN25_Version 1.2.xlsx",
+  "type": "xlsx",
+  "sha256": "7e869af1ebfbaf1fac2053f5c72338ead124efdd428c991395a7a7ca09ec1ed5",
+  "bytes": 13819,
+  "units": 1,
+  "text_chars": 2719,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S003",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Customs SOP_19SEP25_Version 1.0.docx",
+  "type": "docx",
+  "sha256": "04cd1c4174edb42910630e3e27e6d64571368f3518cfdf22d63ac3bac389f9c7",
+  "bytes": 59489,
+  "units": 2,
+  "text_chars": 6746,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S004",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/AA NOTOC DG-001 REV 6.25.pdf",
+  "type": "pdf",
+  "sha256": "456659b72a882444762d608f2081569398ae86cc5c50fcf1bd5c79d0d42ca84f",
+  "bytes": 28541,
+  "units": 1,
+  "text_chars": 3805,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S005",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/IATA Checklist Dry Ice 2026.pdf",
+  "type": "pdf",
+  "sha256": "50bea973303ac340141fa8d052ca3b61be8c9321f6f2b392919001e0e7c4c95d",
+  "bytes": 387596,
+  "units": 1,
+  "text_chars": 4609,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S006",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/ULD TAG REV JUNE 2025.pdf",
+  "type": "pdf",
+  "sha256": "e2ae452d7e0ce92d2ccabe0eff168a6e2c775e436de45e5da669282ac13b6b4a",
+  "bytes": 152921,
+  "units": 2,
+  "text_chars": 1875,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S007",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Air SOP Radioactive G2A Piece Level ULD.zip",
+  "type": "zip",
+  "sha256": "762623cc614cc40f270249590c44009f9c678fcf21d723c5dfaa4333f6c8d97e",
+  "bytes": 5673613,
+  "units": 0,
+  "text_chars": 94,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S008",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Air SOP UN2915 Contingency Plans.docx",
+  "type": "docx",
+  "sha256": "94a27a0896818c82bd5df2561288213bd46b7d5d96ff91acfdfa158669792738",
+  "bytes": 74848,
+  "units": 8,
+  "text_chars": 27352,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S009",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Cargo SOP - Carrier NOTOC.docx",
+  "type": "docx",
+  "sha256": "44dcce7adbb48cbfa35d297e8cff443579b650a9b22d15d86d2b3653cf26e2df",
+  "bytes": 699800,
+  "units": 6,
+  "text_chars": 10348,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S010",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Cargo SOP Radioactive Receive.docx",
+  "type": "docx",
+  "sha256": "affdb2aedc8800e1ddde4cfa58f4a9500ad5142a4af897062e75e330804483d3",
+  "bytes": 3668971,
+  "units": 5,
+  "text_chars": 11776,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S011",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Chain of Custody Document.xlsx",
+  "type": "xlsx",
+  "sha256": "f9281c532bff5e698950a333d9e6b88ad060e6c18616ca0f9b877aabe56feeed",
+  "bytes": 13241,
+  "units": 1,
+  "text_chars": 1819,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S012",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/ATI NOTOC.pdf",
+  "type": "pdf",
+  "sha256": "46f7be21a61019f659af92a3fb2115991823986387d1e5c80390590ec3e88fc4",
+  "bytes": 2171653,
+  "units": 2,
+  "text_chars": 22170,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S013",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/IATA Radioactive Acceptance Checklist 2026.pdf",
+  "type": "pdf",
+  "sha256": "abedffc0ada15f29521bfbfee1e73f88039d19a5df84e5aaba300f9b9b25dd71",
+  "bytes": 482719,
+  "units": 2,
+  "text_chars": 12686,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S014",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Flagging Rules(2).png",
+  "type": "png",
+  "sha256": "5d63c4f3623db6abc594b88cc7a4ebbd4007abdf48019d18a70f0188c5ef3524",
+  "bytes": 128670,
+  "units": 1,
+  "text_chars": 687,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S015",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/ID Verification Form_ Cargo and Pax.pdf",
+  "type": "pdf",
+  "sha256": "be7fd028455033b5e01ad90efcf1c4375bb713517cbbd635e7eb097baf58e218",
+  "bytes": 73694,
+  "units": 1,
+  "text_chars": 1824,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S016",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Non-AFN freight report templates 111424.pdf",
+  "type": "pdf",
+  "sha256": "1633aad4389f99e421fdc38a336320b977bd6628bc5e3b16a9c43fae04370cb6",
+  "bytes": 209520,
+  "units": 3,
+  "text_chars": 5969,
+  "exact_duplicates": [
+   "S195"
+  ]
+ },
+ {
+  "id": "S017",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List/TSA Approved CCSF Monthly Master List November 2026 - by tab (alphabetical).pdf",
+  "type": "pdf",
+  "sha256": "daa0db058164852c083b940c778187b7617bdba0f8b70cf49bb5a88aae355f7b",
+  "bytes": 160358,
+  "units": 46,
+  "text_chars": 200029,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S018",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/TSA Monthly List/TSA Approved IAC SPF Air Carrier Master List November 2026 - by tab (alphabetical).pdf",
+  "type": "pdf",
+  "sha256": "3cbb5bad5f37017b40215463d9f503de30981e6a4f6b2ee20ea7f0482bf2bc2a",
+  "bytes": 297188,
+  "units": 108,
+  "text_chars": 459945,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S019",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/[2026] AvSec Cargo Acceptance Checklist - English and Spanish V1.pdf",
+  "type": "pdf",
+  "sha256": "7fe35177b0b40d170c55c1f109d8aff21e2d6f990d23f93e04c210fdb529d978",
+  "bytes": 148933,
+  "units": 3,
+  "text_chars": 10713,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S020",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/[2026] AvSec Cargo Acceptance Checklist.pdf",
+  "type": "pdf",
+  "sha256": "3d619cf3823e7c685f47eef74c3c0e0847cce1446922b6f5527c1121bc3af021",
+  "bytes": 122252,
+  "units": 2,
+  "text_chars": 5486,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S021",
+  "path": "3P Gateway Vendor Documents/3P Labor Rates & Standards/3P Labor Rate Sheet 7.24.xlsx",
+  "type": "xlsx",
+  "sha256": "7fff5e6b3bdfd1e997db4429dcfe6299de1f61806005d18e4d68df26f9f77318",
+  "bytes": 22823,
+  "units": 2,
+  "text_chars": 22141,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S022",
+  "path": "3P Gateway Vendor Documents/3P Labor Rates & Standards/Rates and Standards Training Deck _FINAL v8_Virtual.pdf",
+  "type": "pdf",
+  "sha256": "1225c60784b85194621a68041ced6aa009f57ff79e8cbce24ee526ae945db1c7",
+  "bytes": 982357,
+  "units": 49,
+  "text_chars": 27733,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S023",
+  "path": "3P Gateway Vendor Documents/3P Ops Clock/3P AIR Gateway Operations Clock Users Manual.V3.pdf",
+  "type": "pdf",
+  "sha256": "e8393653d63c90d36fa81dc8ae30719a245848bc33e185c986d355568514d81f",
+  "bytes": 1189242,
+  "units": 18,
+  "text_chars": 39380,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S024",
+  "path": "3P Gateway Vendor Documents/3P Ops Clock/Ops Clock for September 2024 PFP/ops_clock_cpt_dl_upload123.csv",
+  "type": "csv",
+  "sha256": "074ae0d3ac021f6a00ffd29dd3db00e0b079c63418b3466b2fb94ead135f3fac",
+  "bytes": 15198,
+  "units": 1,
+  "text_chars": 15102,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S025",
+  "path": "3P Gateway Vendor Documents/3P Vendor Summit/2025/Amazon Air_3P_Vendor Conference 2025_FINAL Offline.pdf",
+  "type": "pdf",
+  "sha256": "99addd6eed2c98553bac2a8cd3fe44a8ab914c547bd6cbe95d933385caa9242a",
+  "bytes": 14175356,
+  "units": 190,
+  "text_chars": 117803,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S026",
+  "path": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+  "type": "pdf",
+  "sha256": "d18b76dc6e20e66ef0dadfc0198eafc55f3f834a778947d4dc7e1c192530810b",
+  "bytes": 15019241,
+  "units": 206,
+  "text_chars": 134843,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S027",
+  "path": "3P Gateway Vendor Documents/Air Support POCs.docx",
+  "type": "docx",
+  "sha256": "bf541504603004f45c8aebabfbded079a72b8bb2fd2e6fb5f71e360da7328e50",
+  "bytes": 13917,
+  "units": 1,
+  "text_chars": 1363,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S028",
+  "path": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/SABLE_how_to_download_install_v4_NA.pdf",
+  "type": "pdf",
+  "sha256": "9288d751bbcf4347731ac87621f9543b7525adddfb7cff1f2600d9e4f144856f",
+  "bytes": 183301,
+  "units": 2,
+  "text_chars": 1053,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S029",
+  "path": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Flagging Codes Easy Access V2.xlsx",
+  "type": "xlsx",
+  "sha256": "447bcaefc19d84ac1fe332922b4fdb1ceade971dafa57540c4cb19433026c3b2",
+  "bytes": 29328,
+  "units": 2,
+  "text_chars": 7942,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S030",
+  "path": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Flagging Rule Checklist.docx",
+  "type": "docx",
+  "sha256": "ac2511a1be8197c634c30f26cd58d0952814bb5727e2890a3b8b18a58333bc43",
+  "bytes": 71087,
+  "units": 1,
+  "text_chars": 589,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S031",
+  "path": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Guidelines.pdf",
+  "type": "pdf",
+  "sha256": "18cefa36427d55370dcb4315593175c99d458a341d7930d2ff90275801a97fd1",
+  "bytes": 228873,
+  "units": 4,
+  "text_chars": 18721,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S032",
+  "path": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Procedure ULD Flagging Rules.xlsx",
+  "type": "xlsx",
+  "sha256": "23fa11f967cb35b260d84065b97b3ba4fc6421807b5065d423c777d9f8a702d9",
+  "bytes": 66494,
+  "units": 3,
+  "text_chars": 12054,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S033",
+  "path": "3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/sableSupportFlyerv6.pdf",
+  "type": "pdf",
+  "sha256": "a18fbfcda90c50a9d4cb5847e6a099dfe747878db9c557cf286ac90a8a23062e",
+  "bytes": 59852,
+  "units": 1,
+  "text_chars": 1721,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S034",
+  "path": "3P Gateway Vendor Documents/Cognex Camera DM3812x V1.1.pdf",
+  "type": "pdf",
+  "sha256": "27269f530f06d13cc90ffc6ec7ed8dc032c07c3dd5ff0afc920541f6b23a9a33",
+  "bytes": 1256198,
+  "units": 12,
+  "text_chars": 3915,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S035",
+  "path": "3P Gateway Vendor Documents/ELO Monitor V1.1.pdf",
+  "type": "pdf",
+  "sha256": "2b9a31460bef5769608267815ecb35026e271993c6eddb0fdaf7bb4e3ebad031",
+  "bytes": 1113114,
+  "units": 15,
+  "text_chars": 5020,
+  "exact_duplicates": [
+   "S040"
+  ]
+ },
+ {
+  "id": "S036",
+  "path": "3P Gateway Vendor Documents/FS40 and Orca Control Box V1.pdf",
+  "type": "pdf",
+  "sha256": "640db7344ab935d90ffcf929ea50fdc3f4822091c62f08e35d1013d9259ca474",
+  "bytes": 1071648,
+  "units": 7,
+  "text_chars": 2641,
+  "exact_duplicates": [
+   "S042"
+  ]
+ },
+ {
+  "id": "S037",
+  "path": "3P Gateway Vendor Documents/LOTUS/A2G Lotus PMV - Rev. 03SEP.docx",
+  "type": "docx",
+  "sha256": "4d9001a201e6b8817046c09d1e2a19dbcc2374e974f280555676c59130095c15",
+  "bytes": 4026675,
+  "units": 2,
+  "text_chars": 2631,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S038",
+  "path": "3P Gateway Vendor Documents/LOTUS/Amazon Lotus Service Desk - Contact Sheet.pdf",
+  "type": "pdf",
+  "sha256": "33aa13cccb581b814b36afb71b62894322e62c2f1179c5b72fac9c54ab984d88",
+  "bytes": 512264,
+  "units": 1,
+  "text_chars": 859,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S039",
+  "path": "3P Gateway Vendor Documents/LOTUS/CLOSECREATEPRINT+Instructions.docx",
+  "type": "docx",
+  "sha256": "e397633ceb216172a99a8b241721f223686685c041749a4283e3755a83d6bbc0",
+  "bytes": 731017,
+  "units": 1,
+  "text_chars": 2027,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S040",
+  "path": "3P Gateway Vendor Documents/LOTUS/ELO Monitor V1.1.pdf",
+  "type": "pdf",
+  "sha256": "2b9a31460bef5769608267815ecb35026e271993c6eddb0fdaf7bb4e3ebad031",
+  "bytes": 1113114,
+  "units": 15,
+  "text_chars": 5020,
+  "exact_duplicates": [
+   "S035"
+  ]
+ },
+ {
+  "id": "S041",
+  "path": "3P Gateway Vendor Documents/LOTUS/EcoFlow+Quick+Reference+for+Power+Bank+Delta+2+Max.docx",
+  "type": "docx",
+  "sha256": "5fa3acd6e30f6846f53d23e3deb4e9cbdf9703f7c9d51e34f3a7db65a67948e4",
+  "bytes": 1239576,
+  "units": 4,
+  "text_chars": 5107,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S042",
+  "path": "3P Gateway Vendor Documents/LOTUS/FS40 and Orca Control Box V1.pdf",
+  "type": "pdf",
+  "sha256": "640db7344ab935d90ffcf929ea50fdc3f4822091c62f08e35d1013d9259ca474",
+  "bytes": 1071648,
+  "units": 7,
+  "text_chars": 2641,
+  "exact_duplicates": [
+   "S036"
+  ]
+ },
+ {
+  "id": "S043",
+  "path": "3P Gateway Vendor Documents/LOTUS/G2A LotusContainer Build.docx",
+  "type": "docx",
+  "sha256": "08e214b9f09eba28e5cb5cbd430204362b44c2a3a37421bfdee2ef3a052c8a8f",
+  "bytes": 715054,
+  "units": 1,
+  "text_chars": 3575,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S044",
+  "path": "3P Gateway Vendor Documents/LOTUS/G2A Package Induct.docx",
+  "type": "docx",
+  "sha256": "8d6f7cd2cfa8d7a914dddcf9244aa6bde8f0d7c502e41d53a26f07de52c7ef27",
+  "bytes": 1063838,
+  "units": 1,
+  "text_chars": 3454,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S045",
+  "path": "3P Gateway Vendor Documents/LOTUS/LOTUS Factory Reset User Guide - Revised.pdf",
+  "type": "pdf",
+  "sha256": "d01feee9a25ee562c71425912eaecef89c298b9570d9b4622c6a9f1be920a7b2",
+  "bytes": 1910146,
+  "units": 14,
+  "text_chars": 10559,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S046",
+  "path": "3P Gateway Vendor Documents/LOTUS/Lotus Batch Processing Guide.docx",
+  "type": "docx",
+  "sha256": "3b681699cf11ac1d0f9c4cc8f9aefc83d85daf52add851caa8e7ceeddd8fd84c",
+  "bytes": 1738272,
+  "units": 3,
+  "text_chars": 1217,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S047",
+  "path": "3P Gateway Vendor Documents/LOTUS/Lotus Keyboard Disable or Enable.pdf",
+  "type": "pdf",
+  "sha256": "5b9314e125b7232f637cf9ceff8e08340cfd63ed3964dfbad748ece0de97ac72",
+  "bytes": 512234,
+  "units": 1,
+  "text_chars": 170,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S048",
+  "path": "3P Gateway Vendor Documents/LOTUS/Lotus Lite Layouts_V2.1_DEC25.pdf",
+  "type": "pdf",
+  "sha256": "27116bceb4f177fad11723dbc9c9d89b8e35018e2a0a1de34488af03ee21152f",
+  "bytes": 563461,
+  "units": 3,
+  "text_chars": 5515,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S049",
+  "path": "3P Gateway Vendor Documents/LOTUS/Lotus Printer Pairing Instructions.pdf",
+  "type": "pdf",
+  "sha256": "b381eb71e486e55b1ec5e0f8aa3f56b28fc0fe2e0033bb2b7cd6f4f9b041a31b",
+  "bytes": 1482209,
+  "units": 5,
+  "text_chars": 1194,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S050",
+  "path": "3P Gateway Vendor Documents/LOTUS/Lotus Wifi Set-up Guide.docx",
+  "type": "docx",
+  "sha256": "14a7b37d263e33009a2659d5f3bd45f8d59c4281a72e4d5e782059d77320db66",
+  "bytes": 1130198,
+  "units": 2,
+  "text_chars": 999,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S051",
+  "path": "3P Gateway Vendor Documents/LOTUS/Power Bank Handling One pager.pdf",
+  "type": "pdf",
+  "sha256": "c8f2d963b6a184c537af07b0a12fbdab5fdcbdb7210319c843e12155befc9f9a",
+  "bytes": 303941,
+  "units": 2,
+  "text_chars": 1566,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S052",
+  "path": "3P Gateway Vendor Documents/LOTUS/Screen Color Instructions.docx",
+  "type": "docx",
+  "sha256": "651d13caede04bb26c22e87e8b0d490fc7258bb192a315ff85f7584212c86d66",
+  "bytes": 3552362,
+  "units": 1,
+  "text_chars": 266,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S053",
+  "path": "3P Gateway Vendor Documents/LOTUS/Zebra Handheld DS3678 V1.2.pdf",
+  "type": "pdf",
+  "sha256": "db9de2ef32e8381d5f84b33cf5e50569a5a11c52e9cdaaa6e51fd89ba1f075dd",
+  "bytes": 1603557,
+  "units": 17,
+  "text_chars": 7703,
+  "exact_duplicates": [
+   "S204"
+  ]
+ },
+ {
+  "id": "S054",
+  "path": "3P Gateway Vendor Documents/LOTUS/Zebra Printer ZQ630 V1.pdf",
+  "type": "pdf",
+  "sha256": "5feb8ee8ec3db63392069dcf97d5781e219a2ee06fd67b892c14ec1836c187c2",
+  "bytes": 957316,
+  "units": 13,
+  "text_chars": 3467,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S055",
+  "path": "3P Gateway Vendor Documents/NEXUS/3P Nexus Informational 12SEP25.pdf",
+  "type": "pdf",
+  "sha256": "6f78a0887fe485519777a027ae09e11994e2d86318f33832a86631ba20611cfd",
+  "bytes": 565206,
+  "units": 10,
+  "text_chars": 10220,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S056",
+  "path": "3P Gateway Vendor Documents/Network Action/Loader_Alignment_Job_Aid_V6.pdf",
+  "type": "pdf",
+  "sha256": "3029e46e726eec0697e9ea448b6b3bcd674e06be17e15e98680aab39f9f828d9",
+  "bytes": 1453149,
+  "units": 2,
+  "text_chars": 2581,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S057",
+  "path": "3P Gateway Vendor Documents/Network Safety Alerts/Network Alert - 767-200 Engine Strike Hazard.pdf",
+  "type": "pdf",
+  "sha256": "aea8029e4edb069b3246b77ab60c8a9ff3bc43fd097ff1a8c22d3ece6f25d984",
+  "bytes": 248730,
+  "units": 2,
+  "text_chars": 2447,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S058",
+  "path": "3P Gateway Vendor Documents/Network Safety Alerts/Network Alert - Main Cargo Frame Protective Devices.pdf",
+  "type": "pdf",
+  "sha256": "8a5e5f43e5e991e24a361c6af1ee395ec87edd8f034ccda716179a3e1fc1a0f8",
+  "bytes": 778784,
+  "units": 2,
+  "text_chars": 3100,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S059",
+  "path": "3P Gateway Vendor Documents/PMVs/3P Bag Weight Limit Talking Points_MAY2025.docx",
+  "type": "docx",
+  "sha256": "5b65e664b32e54ae99a1b0a5bd004b76b68d7885f022b25863c39ec4b344d01a",
+  "bytes": 31559,
+  "units": 1,
+  "text_chars": 1725,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S060",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV - 3P Air Site - On-Aircraft Spill Handling Update.docx",
+  "type": "docx",
+  "sha256": "06112bf7360dbb934329b8e3a9e39ab590c7feb0b0567559f2cb488e15fd2423",
+  "bytes": 397665,
+  "units": 1,
+  "text_chars": 4233,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S061",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion/AIR_Fly_Cargo_Scanner.pdf",
+  "type": "pdf",
+  "sha256": "7c7397b1b5033bd4c976ed3bff8b38280122e18e5574eb48a4210c18e5bad0ac",
+  "bytes": 2062305,
+  "units": 44,
+  "text_chars": 31696,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S062",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion/Air Cargo Label Hip Printer.pdf",
+  "type": "pdf",
+  "sha256": "c867012ab3222574e66399ea29b1b9112c85daaea1f27c68f906aa91030ec040",
+  "bytes": 1992889,
+  "units": 16,
+  "text_chars": 16137,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S063",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV - CFO MVP Capabilities Expansion/Generating and Printing Cargo Labels.docx",
+  "type": "docx",
+  "sha256": "252a9e912879db209c1203df7bfdb61b3cbb13b04cd142a3668a0a399e9c14c7",
+  "bytes": 372172,
+  "units": 2,
+  "text_chars": 653,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S064",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV - RFID Tag Management - E-Waste.pdf",
+  "type": "pdf",
+  "sha256": "7f03b86a264dcc47827fe253a4b1d994840f1650492a704d640f9870ad2e4464",
+  "bytes": 315572,
+  "units": 1,
+  "text_chars": 2380,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S065",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV 6 Sided Package Check.docx",
+  "type": "docx",
+  "sha256": "c8f926773df697a7499a71709331ad67433d7101025d2d93e391ff4e16727d35",
+  "bytes": 1834631,
+  "units": 1,
+  "text_chars": 2485,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S066",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV A2G Mixed ULD Breakdown.docx",
+  "type": "docx",
+  "sha256": "5bb13dd63155077aae4d47ad17db6d2fb94a592ec7d7f38de9d1f0aa57df1806",
+  "bytes": 1270045,
+  "units": 2,
+  "text_chars": 4016,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S067",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door.docx",
+  "type": "docx",
+  "sha256": "debbedfbda9fe5f36f5b0e19b356beda2856b5c71990dd056d94586c2905032b",
+  "bytes": 564340,
+  "units": 2,
+  "text_chars": 2877,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S068",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV A2G SPPS Bag Container Scan.docx",
+  "type": "docx",
+  "sha256": "4c455e1e200f5416e680e33e1748569d87cf81159854c0e7580fa6f2418cc115",
+  "bytes": 4893924,
+  "units": 2,
+  "text_chars": 3693,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S069",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV A2G SPPS.docx",
+  "type": "docx",
+  "sha256": "a4f7f8a3ce9b45f357bf548a418181cb78df5d50908e65f0c8f5805faa38fe11",
+  "bytes": 1746212,
+  "units": 2,
+  "text_chars": 3611,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S070",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV A2G Scanning Containers to Outbound Dock Doors.docx",
+  "type": "docx",
+  "sha256": "bcfcfbe0b89f8fa4c2db3e911268802e46fdee8de0e3b702cb59075adfeff060",
+  "bytes": 1200838,
+  "units": 1,
+  "text_chars": 2837,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S071",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Air Aircraft Detail Validation in Yard Management.docx",
+  "type": "docx",
+  "sha256": "3e323b715582c5b54c07488faf2e8a7ecd9c30791f083c1c488dc8c2c1393257",
+  "bytes": 286777,
+  "units": 1,
+  "text_chars": 2046,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S072",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Build Up Process- AAX\u2019s and DQF\u2019s.docx",
+  "type": "docx",
+  "sha256": "110dc64c1117c1ffef4a859fb7a4260b107a8f2afc1cdaf1ef86f7cca8211c39",
+  "bytes": 3298271,
+  "units": 2,
+  "text_chars": 4667,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S073",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Canada G2A Reusable Barcode & Merge Child Containers.docx",
+  "type": "docx",
+  "sha256": "7a15d323e186be569db47df78822625a387739b0e0e98600b914fe1bb4012184",
+  "bytes": 1376071,
+  "units": 2,
+  "text_chars": 3796,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S074",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Bulk_Belly_Comingling_Load_PMV-extract-MZN-AUTO-F4407A4BA-1-20250904-204255.pdf",
+  "type": "pdf",
+  "sha256": "1c1639212f0a30fe03df2ef08b489d8799e841a467eb581c06f361aace86e5fc",
+  "bytes": 562318,
+  "units": 3,
+  "text_chars": 6761,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S075",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Bulk_Belly_Comingling_Unload_PMV-extract-MZN-AUTO-0B9CEDA2D-1-20250904-204245.pdf",
+  "type": "pdf",
+  "sha256": "47df95ff08e180a899de84347307f11a47bce56b75fb18381b0e2c4409c53e6c",
+  "bytes": 430823,
+  "units": 2,
+  "text_chars": 5231,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S076",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_-_AAX_Load_PMV-extract-MZN-AUTO-B17CE2312-1-20250904-203721.pdf",
+  "type": "pdf",
+  "sha256": "6c6719676cdbdb9b8ddfa4140abe3db9793d81a46bfe7fcf5541bb2cc5692691",
+  "bytes": 616576,
+  "units": 3,
+  "text_chars": 8241,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S077",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_-_AAX_Unload_PMV-extract-MZN-AUTO-B1E4793FA-1-20250904-203658.pdf",
+  "type": "pdf",
+  "sha256": "16a96b3e296ab3d062093037ef0219eff54b59d57524169f740a7901bc367a97",
+  "bytes": 366636,
+  "units": 2,
+  "text_chars": 5022,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S078",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_and_Contour_-_Cargo_Skid_and_AFN_Piece_Level_Load-extract-MZN-AUTO-8B3112258-1-20250904-203742.pdf",
+  "type": "pdf",
+  "sha256": "f6e57f3c4ae9129f777105698ef1ca7bb187a403d08efc2e1c6db07c70fa367f",
+  "bytes": 1009466,
+  "units": 3,
+  "text_chars": 7267,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S079",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_and_Contour_-_Cargo_Skid_and_AFN_Piece_Level_Unload-extract-MZN-AUTO-423991B1A-1-20250904-203731.pdf",
+  "type": "pdf",
+  "sha256": "459ac5bf8eb3929aaf6874565d68c7ec8375aca945102491b5465d87d6022b41",
+  "bytes": 466418,
+  "units": 1,
+  "text_chars": 3712,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S080",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Non-AFN_DG_Co-Mingled_with_AFN_Load_PMV-extract-MZN-AUTO-F43F8FDA7-1-20250904-204233.pdf",
+  "type": "pdf",
+  "sha256": "d1540690677c88507968c1b8fa95683b4c43d69d612a2445699af869b49d5321",
+  "bytes": 801105,
+  "units": 2,
+  "text_chars": 7633,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S081",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Non-AFN_DG_Co-Mingled_with_AFN_Unload_PMV-extract-MZN-AUTO-70C583E87-1-20250904-204222.pdf",
+  "type": "pdf",
+  "sha256": "0d68a628d952bbf0fb030bfe3a5df71fcc37dc3c640d9e377d0eead4ed8b2a76",
+  "bytes": 608637,
+  "units": 2,
+  "text_chars": 5291,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S082",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Container Clean WO Departing from GW.docx",
+  "type": "docx",
+  "sha256": "6b6a7ce36e33ea9006283eb273299ff22b45bf123ec1a2c8da8ff6737d666bd4",
+  "bytes": 614430,
+  "units": 2,
+  "text_chars": 3849,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S083",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Create Cart Container by Barcode.docx",
+  "type": "docx",
+  "sha256": "cb2617bc419f35faa407aabe22af1d50045d065ca3129d01fc657785fbae82a4",
+  "bytes": 361770,
+  "units": 2,
+  "text_chars": 3758,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S084",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Creating Printer corresponding barcodes.docx",
+  "type": "docx",
+  "sha256": "06046fe36b3bc33126ba14375569556c09ec5856a00f9b52811794eb9b86db00",
+  "bytes": 435358,
+  "units": 1,
+  "text_chars": 2463,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S085",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV G2A Bag Containerization (CLOSE+CREATE+PRINT).pdf",
+  "type": "pdf",
+  "sha256": "3dfbfa3749bf0c145516291baffec7a7520969c2f63f07dba68299795cd3700b",
+  "bytes": 341748,
+  "units": 1,
+  "text_chars": 3307,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S086",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV G2A Bag Containerization with Weight Limitation.docx",
+  "type": "docx",
+  "sha256": "363b507e16b05e5291b34fbe4d71ffe97aeeedb1b40a5b7587623fe873a7c670",
+  "bytes": 1360143,
+  "units": 2,
+  "text_chars": 4075,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S087",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Flow-Container Level.docx",
+  "type": "docx",
+  "sha256": "eb01e9d862ca4acfebf1116cd2af568f98f52ce5744d67588033ffe9ac17c5c0",
+  "bytes": 855381,
+  "units": 2,
+  "text_chars": 3320,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S088",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Flow-Package Level.docx",
+  "type": "docx",
+  "sha256": "0a0ecc0bee28b9d5de6f1534cb56cd7d9e5110ec060c4029c42fb82b4ad125bb",
+  "bytes": 476497,
+  "units": 1,
+  "text_chars": 2460,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S089",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Trickle-Container Level.docx",
+  "type": "docx",
+  "sha256": "faad07cd1b9f6017828477a123d6801df7a1208dc80b99f16c1e4b9fc172845b",
+  "bytes": 725198,
+  "units": 1,
+  "text_chars": 3648,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S090",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV G2A Containerization through Trickle-Package Level.docx",
+  "type": "docx",
+  "sha256": "13d7bc3020e7c6e4db08ba6f77f02fe2dc3ba5e5157b3528922418e400ad5618",
+  "bytes": 493012,
+  "units": 1,
+  "text_chars": 2630,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S091",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV G2A SPPS to ULD.docx",
+  "type": "docx",
+  "sha256": "ec8a166ad5825da0f76200234f1d75057a3a54a9c48d9210d2da0211c4a61ac3",
+  "bytes": 1857394,
+  "units": 2,
+  "text_chars": 3933,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S092",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV IB Receive Containers A2G+G2A.docx",
+  "type": "docx",
+  "sha256": "100ad0b46a0be886d46f74dd07344931e7b308d1a0047328b1b2f370e8a0a52c",
+  "bytes": 1433609,
+  "units": 1,
+  "text_chars": 2592,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S093",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites.docx",
+  "type": "docx",
+  "sha256": "4ed736bd0b4b2dbc383f786dae872aa188172dd301be1c5cc0abc0afe45e262f",
+  "bytes": 1502280,
+  "units": 2,
+  "text_chars": 4448,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S094",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV PS Re-Induct Scan Event.docx",
+  "type": "docx",
+  "sha256": "ea077011d9bfd99c3ed6fd40053f4130f53c548b9975527618de5089bb04531b",
+  "bytes": 2401682,
+  "units": 2,
+  "text_chars": 4220,
+  "exact_duplicates": [
+   "S131"
+  ]
+ },
+ {
+  "id": "S095",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV PS Returns Scan Event.docx",
+  "type": "docx",
+  "sha256": "38b00e4e0793261e1fbd29afbee48ccb4a2dff3ce35ec9216d0573417e1a4734",
+  "bytes": 1591128,
+  "units": 2,
+  "text_chars": 4786,
+  "exact_duplicates": [
+   "S132"
+  ]
+ },
+ {
+  "id": "S096",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV PS Work-In-Progress Scan Event.docx",
+  "type": "docx",
+  "sha256": "54a4abc93c24f5c02889be08b82be441e0c50cccff98dfd9a8d24c010f2b51ff",
+  "bytes": 2352671,
+  "units": 2,
+  "text_chars": 5214,
+  "exact_duplicates": [
+   "S133"
+  ]
+ },
+ {
+  "id": "S097",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Package Exception Processing.docx",
+  "type": "docx",
+  "sha256": "95e28de19a9119573d81cf750751d9d3a3a5155c3ccd1815be3fc39dc6336419",
+  "bytes": 1393264,
+  "units": 2,
+  "text_chars": 4159,
+  "exact_duplicates": [
+   "S134"
+  ]
+ },
+ {
+  "id": "S098",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Processing Damaged Package v5.docx",
+  "type": "docx",
+  "sha256": "3874b9c055c6bc485b620fb64a133d6f5c7af32c6a24460962d847c2178d0f35",
+  "bytes": 916747,
+  "units": 1,
+  "text_chars": 3431,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S099",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV QLN Hip Printer Calibration.docx",
+  "type": "docx",
+  "sha256": "21f42391b85da9a3f2a46bcc6ce2f9efec01ce95a2fdbf93f831a47e14e0aab4",
+  "bytes": 1043258,
+  "units": 1,
+  "text_chars": 1996,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S100",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Removing_a_Dangerous_Good_Package.docx",
+  "type": "docx",
+  "sha256": "d8c45f8b0bd85bc0d231f026e19fd8fdc498662f351e1d8e7f711e736c3e527f",
+  "bytes": 1432555,
+  "units": 2,
+  "text_chars": 5098,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S101",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Reprinting Shuttle and Pallet Container Labels.docx",
+  "type": "docx",
+  "sha256": "328aad818d69f527402985ffe6123f147f5b818fed323b3a85bf3cd67112900b",
+  "bytes": 2294419,
+  "units": 1,
+  "text_chars": 2727,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S102",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Scanning Container Labels to the Aircraft.docx",
+  "type": "docx",
+  "sha256": "666508eabefa6f60b0837bdbba30282f1d222fb5a2d6cfd3c3f7bd181e2922fb",
+  "bytes": 362558,
+  "units": 1,
+  "text_chars": 2225,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S103",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Scanning Containers to Outbound Dock Doors-1.docx",
+  "type": "docx",
+  "sha256": "2cc211698b807ebdc455bb3d961511befe5691b20ac5819ddab40d9b7426d9aa",
+  "bytes": 1529179,
+  "units": 1,
+  "text_chars": 2680,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S104",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV Scanning ULDs to OB AC Staging Area.docx",
+  "type": "docx",
+  "sha256": "9e0195d521666c40f083248f389421480e18ad649dc9d5d99fe2d8285502a2a3",
+  "bytes": 555657,
+  "units": 1,
+  "text_chars": 2310,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S105",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV URL Process_ Receive and Load to Aircraft.pdf",
+  "type": "pdf",
+  "sha256": "7eb0965e692bf7f5956ba6d474c4517d7321cf7b3574652db378e2a0c4f22d5b",
+  "bytes": 386735,
+  "units": 3,
+  "text_chars": 6784,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S106",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_3P G2A ULD Build-up ATR72.docx",
+  "type": "docx",
+  "sha256": "06be2ae8853ceb40f363c451aed25f0e8c9a6034668c12e918c60ae933f8352e",
+  "bytes": 3377691,
+  "units": 1,
+  "text_chars": 2444,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S107",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G 3P ULD Breakdown.docx",
+  "type": "docx",
+  "sha256": "98a11a846f11702b353a3f5d694b26b0ac394e0b50056a3ca52d52696d9325fb",
+  "bytes": 1596220,
+  "units": 1,
+  "text_chars": 4528,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S108",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G GoCart Destination Label.docx",
+  "type": "docx",
+  "sha256": "bc2e238fa50379f3ab955b6ecc6014ca84cc00e535ec33c17f20fb8356e7e80c",
+  "bytes": 1273614,
+  "units": 1,
+  "text_chars": 3908,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S109",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G Scanning to Linehauls.docx",
+  "type": "docx",
+  "sha256": "5240f75d2717e3abbb6b3f182955cbc533ba4e812a2752a8623ec3efd5210b85",
+  "bytes": 589688,
+  "units": 1,
+  "text_chars": 3634,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S110",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G_GoCart_Destination_Label.docx",
+  "type": "docx",
+  "sha256": "d379c44ea2d2c93bd35b2590f8f43ae16fc5b00ccd1e25112591fd11d07a8e33",
+  "bytes": 2050315,
+  "units": 1,
+  "text_chars": 4121,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S111",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G_Validating Placard and SSP Label.docx",
+  "type": "docx",
+  "sha256": "2972679e58ab6ef0c2ec4ac5505d64132d5fc17ef6ac2dc7588f6644d15c2932",
+  "bytes": 1216480,
+  "units": 1,
+  "text_chars": 1837,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S112",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_Air_Shuttle_Pallet_Assembly_Set_Up.docx",
+  "type": "docx",
+  "sha256": "b1712c8fb8e5337c90f3bb34719062a8fcb84b964c509dcdfc2fbb6c795f212c",
+  "bytes": 645235,
+  "units": 1,
+  "text_chars": 2056,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S113",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_Checking CPT for Dwelling Container in the Building.docx",
+  "type": "docx",
+  "sha256": "327aa1815312beaf6506d13cb096bdd65b614204a14b407e29c8eb92f60ebabb",
+  "bytes": 243577,
+  "units": 1,
+  "text_chars": 1827,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S114",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_Container Overflow.docx",
+  "type": "docx",
+  "sha256": "0bb3d59cffd8f26efce800b41bdb55bc286ca991475e8c008cdccc0aaa46db75",
+  "bytes": 4743362,
+  "units": 2,
+  "text_chars": 4111,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S115",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_Container Re-routing to LH.docx",
+  "type": "docx",
+  "sha256": "b7d75a9fedf7f052d9c3dc8b217b70c09b06e37c03d7fbd46d37b3ead942f3d3",
+  "bytes": 582178,
+  "units": 1,
+  "text_chars": 2216,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S116",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_Identifying Dwelling volume in Trailer.docx",
+  "type": "docx",
+  "sha256": "0afd85b855f58149157a3da698cc8d929b93d6ac31ba9238c91e84eedeff8874",
+  "bytes": 366707,
+  "units": 1,
+  "text_chars": 2987,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S117",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PMV_Scanning package to correct Sort Point.docx",
+  "type": "docx",
+  "sha256": "f0e750abe880623c6e33c0c7e5dd39188f12e8617f35d1e65baf211e5454f4b9",
+  "bytes": 405140,
+  "units": 1,
+  "text_chars": 2609,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S118",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PVM SAM/3P_SAM Container Builder Flow.pdf",
+  "type": "pdf",
+  "sha256": "f47a61b78fb6e308a87f016b9a3503b4326e3d46797202f6f3baaa4d4696f6ab",
+  "bytes": 395895,
+  "units": 2,
+  "text_chars": 3896,
+  "exact_duplicates": [
+   "S197"
+  ]
+ },
+ {
+  "id": "S119",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PVM SAM/3P_SAM Container Builder Trickle.pdf",
+  "type": "pdf",
+  "sha256": "a9a9d2c48ecafbda935815cbe5f4c79bc245563e8c1add2ab654fac9bf2c165f",
+  "bytes": 431479,
+  "units": 3,
+  "text_chars": 4272,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S120",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PVM SAM/3P_SAM Container Unloader.pdf",
+  "type": "pdf",
+  "sha256": "ce3806fd51363c10f7cccf2413cd505aefa0f937d0f5767139547719ed311a47",
+  "bytes": 281716,
+  "units": 2,
+  "text_chars": 2304,
+  "exact_duplicates": [
+   "S199"
+  ]
+ },
+ {
+  "id": "S121",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PVM SAM/3P_SAM Waterspider Close, Create, Print, Move.pdf",
+  "type": "pdf",
+  "sha256": "c3bac6090834a107d50f08be7adcee77fbac260155605884a92b103a682da01d",
+  "bytes": 359099,
+  "units": 2,
+  "text_chars": 3041,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S122",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PVM SAM/3P_SAM Waterspider Merge Containers.pdf",
+  "type": "pdf",
+  "sha256": "ed9a4be10ef7f72bd740fdc96b2aae7a0a1751698af733f44840ba3e69dffbb9",
+  "bytes": 234915,
+  "units": 2,
+  "text_chars": 2138,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S123",
+  "path": "3P Gateway Vendor Documents/PMVs/3P PVM SAM/3P_SAM Waterspider Move Containers.pdf",
+  "type": "pdf",
+  "sha256": "2282ecf76c89f2a31e6845851ebb316dcd032ddb14e1f1342ca049551b628a8a",
+  "bytes": 207208,
+  "units": 1,
+  "text_chars": 1675,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S124",
+  "path": "3P Gateway Vendor Documents/PMVs/3P Potential DG Package Detection in Bag via Flow and Trickle mode_OCT23.pdf",
+  "type": "pdf",
+  "sha256": "266275dbad742bdf7ce24df3dca663882d0d01af95bea8cface23b6ef2a82d2d",
+  "bytes": 354806,
+  "units": 2,
+  "text_chars": 3787,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S125",
+  "path": "3P Gateway Vendor Documents/PMVs/3P_Potential DG Package Detection via Flow_Trickle Mode OCT23.pdf",
+  "type": "pdf",
+  "sha256": "6148ea62c9692fb32684b240e559073175f72e38cfb553da10534c8551d8a2e3",
+  "bytes": 309800,
+  "units": 1,
+  "text_chars": 3804,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S126",
+  "path": "3P Gateway Vendor Documents/PMVs/Manual Seal Validation Process.pdf",
+  "type": "pdf",
+  "sha256": "4b9153018f7ddecf9c947d0a53694932fe4c11fcc156b0e63d5e76cddbf3f818",
+  "bytes": 468119,
+  "units": 7,
+  "text_chars": 5278,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S127",
+  "path": "3P Gateway Vendor Documents/PMVs/PMV_Build_Up_Process_ULD_AAX_DQF.pptx",
+  "type": "pptx",
+  "sha256": "5cbe9f1f94b7935df6979362bc9fb7b4ab564d90f136c36b6a5bb655cb7baf76",
+  "bytes": 3316737,
+  "units": 1,
+  "text_chars": 4645,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S128",
+  "path": "3P Gateway Vendor Documents/Problem Solve/2.10 Identifying Dangerous Goods (DG) in Containers (GaylordsPalletsCartsBagsULDs) with DG labels(2).docx",
+  "type": "docx",
+  "sha256": "b294913a50d8b1e7a16680772a507f144994379faa58f46f714520e7c3f54731",
+  "bytes": 356325,
+  "units": 1,
+  "text_chars": 3921,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S129",
+  "path": "3P Gateway Vendor Documents/Problem Solve/2.19 Removing Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3).docx",
+  "type": "docx",
+  "sha256": "fd4c99ea44995787b9cf4a3f4042fa12043ebf293c35a632897b0cb9d828a986",
+  "bytes": 1523446,
+  "units": 2,
+  "text_chars": 5091,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S130",
+  "path": "3P Gateway Vendor Documents/Problem Solve/3P AIR Problem Solve Scan Process Overview.docx",
+  "type": "docx",
+  "sha256": "7425d85ace3a014c6135d8766f2570797b67817d2a26ab2dfd0276bc50f492a6",
+  "bytes": 114890,
+  "units": 5,
+  "text_chars": 11174,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S131",
+  "path": "3P Gateway Vendor Documents/Problem Solve/3P PMV PS Re-Induct Scan Event.docx",
+  "type": "docx",
+  "sha256": "ea077011d9bfd99c3ed6fd40053f4130f53c548b9975527618de5089bb04531b",
+  "bytes": 2401682,
+  "units": 2,
+  "text_chars": 4220,
+  "exact_duplicates": [
+   "S094"
+  ]
+ },
+ {
+  "id": "S132",
+  "path": "3P Gateway Vendor Documents/Problem Solve/3P PMV PS Returns Scan Event.docx",
+  "type": "docx",
+  "sha256": "38b00e4e0793261e1fbd29afbee48ccb4a2dff3ce35ec9216d0573417e1a4734",
+  "bytes": 1591128,
+  "units": 2,
+  "text_chars": 4786,
+  "exact_duplicates": [
+   "S095"
+  ]
+ },
+ {
+  "id": "S133",
+  "path": "3P Gateway Vendor Documents/Problem Solve/3P PMV PS Work-In-Progress Scan Event.docx",
+  "type": "docx",
+  "sha256": "54a4abc93c24f5c02889be08b82be441e0c50cccff98dfd9a8d24c010f2b51ff",
+  "bytes": 2352671,
+  "units": 2,
+  "text_chars": 5214,
+  "exact_duplicates": [
+   "S096"
+  ]
+ },
+ {
+  "id": "S134",
+  "path": "3P Gateway Vendor Documents/Problem Solve/3P PMV Package Exception Processing.docx",
+  "type": "docx",
+  "sha256": "95e28de19a9119573d81cf750751d9d3a3a5155c3ccd1815be3fc39dc6336419",
+  "bytes": 1393264,
+  "units": 2,
+  "text_chars": 4159,
+  "exact_duplicates": [
+   "S097"
+  ]
+ },
+ {
+  "id": "S135",
+  "path": "3P Gateway Vendor Documents/Problem Solve/6 Sided Package Check - All.docx",
+  "type": "docx",
+  "sha256": "a6015a932f19a2e00208b0e3a523d9e88d7883f902568455ccfd36aa058a541b",
+  "bytes": 1892099,
+  "units": 1,
+  "text_chars": 2593,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S136",
+  "path": "3P Gateway Vendor Documents/Problem Solve/Identifying Dangerous Goods(DG) Containers using Permit to Fly Audit Tool for 3P sites(3).docx",
+  "type": "docx",
+  "sha256": "3a9b7f876a4e3bc9afda82925d85a29dd0ca0494d5bd27e729e7e1b31c995576",
+  "bytes": 1523400,
+  "units": 2,
+  "text_chars": 5050,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S137",
+  "path": "3P Gateway Vendor Documents/Problem Solve/Processing Damaged Packages(1).docx",
+  "type": "docx",
+  "sha256": "711ae3196d7a3fb56f47651c4b3971a679c3d8772a2381dd326f33693c39f3d6",
+  "bytes": 437401,
+  "units": 1,
+  "text_chars": 2966,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S138",
+  "path": "3P Gateway Vendor Documents/Problem Solve/Wet-Leaking-Damaged Package Exceptions Handling SOP.docx",
+  "type": "docx",
+  "sha256": "4ee8982f55bd54d68686bae45e3db66a71f6171ca417054fc9286d9933e40960",
+  "bytes": 534471,
+  "units": 4,
+  "text_chars": 8284,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S139",
+  "path": "3P Gateway Vendor Documents/Project 3D/3P PMV A2G Project 3D Scanning Containers to Outbound Dock Door.pdf",
+  "type": "pdf",
+  "sha256": "4782193bbf0a32f8a4a7ca259496df2669feecf06dbf75ad49b37c239d1d1064",
+  "bytes": 308297,
+  "units": 2,
+  "text_chars": 2708,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S140",
+  "path": "3P Gateway Vendor Documents/Project 3D/Amazon Air 3D Service Desk SOP.pdf",
+  "type": "pdf",
+  "sha256": "7b9d18e8764f26158228d48b39e7b6ce0351703ae84c2b447cfa19e33630ad95",
+  "bytes": 120221,
+  "units": 1,
+  "text_chars": 894,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S141",
+  "path": "3P Gateway Vendor Documents/Project Slipstream - Contrails-Based KPI Rebuttals/Project Slipstream - Training FAQs CAO 22JAN26.docx",
+  "type": "docx",
+  "sha256": "9b2d8fe696ea7d5256f2a93ed9536a619327e94351dce08ff1bcdc4b7cd33208",
+  "bytes": 18895,
+  "units": 4,
+  "text_chars": 6766,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S142",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P AIR GW VPM Mitigation Checklist.xlsx",
+  "type": "xlsx",
+  "sha256": "e9f2396bb2a5ea49698a890394854dffa030308b7883b99f0c020d163ed611d9",
+  "bytes": 33513,
+  "units": 4,
+  "text_chars": 11597,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S143",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P Gateway Virtual Physical Mismatch mitigation.pdf",
+  "type": "pdf",
+  "sha256": "ea026e2453a393f4d6116267b7ff126c9c3f035ab846b88b45bf2d49c1252662",
+  "bytes": 1443906,
+  "units": 11,
+  "text_chars": 26640,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S144",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_A2A_Scanning IB Containers to RECEIVE.pdf",
+  "type": "pdf",
+  "sha256": "f02a7c72db0c277c2a05a140d63a03f9fe65ecd6a1138d7a474ee8f45a72b748",
+  "bytes": 361279,
+  "units": 2,
+  "text_chars": 3630,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S145",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_A2G_Scanning IB Containers to RECEIVE.pdf",
+  "type": "pdf",
+  "sha256": "af034c63925c4155069db16f5ac39ea4ad19c13a044ba0ec1c49bb542cbb4957",
+  "bytes": 293794,
+  "units": 1,
+  "text_chars": 2777,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S146",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_DG Labels Permitted on Air.pdf",
+  "type": "pdf",
+  "sha256": "383767827c81a3885837e94b9f8a3aa113a75b1d8ca9059c590f70525478dbdb",
+  "bytes": 152766,
+  "units": 2,
+  "text_chars": 1503,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S147",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_G2A_Scanning IB Containers to RECEIVE.pdf",
+  "type": "pdf",
+  "sha256": "a1c6d474b9feac4f082386ade54f9d0d213514533dadf513fc3b72b48d7315da",
+  "bytes": 423828,
+  "units": 2,
+  "text_chars": 3796,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S148",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_Handling Dangerous Goods at 3P Problem Solve.pdf",
+  "type": "pdf",
+  "sha256": "7ac27993dfc05cf0ef2232306bd1bf84cf55eeaaa88df6dcc07292bb8448077c",
+  "bytes": 417467,
+  "units": 1,
+  "text_chars": 3101,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S149",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_Removing Dangerous Goods Packages Using Permitted to Fly Audit.pdf",
+  "type": "pdf",
+  "sha256": "c76223f6a48ba3983f86c0f20090f0f067e103c48f4ec562ab41bb06a17555ac",
+  "bytes": 336234,
+  "units": 1,
+  "text_chars": 3434,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S150",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/Air A2G ULD Containerization - Merge ULD.pdf",
+  "type": "pdf",
+  "sha256": "cd3cee5750045eb35c762ccd167719cc40de842207ffa5c606a9f74ddf975384",
+  "bytes": 220070,
+  "units": 1,
+  "text_chars": 2386,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S151",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/CAN_3P PMV_6 sided Visual Check for Packages.pdf",
+  "type": "pdf",
+  "sha256": "a40497135db36512041e212cd0417bbb37e6b56fb7f0eed3ba40945781c97316",
+  "bytes": 292360,
+  "units": 1,
+  "text_chars": 2380,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S152",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/CAN_3P PMV_DG Labels Permitted on Air.pdf",
+  "type": "pdf",
+  "sha256": "09b4db2582e90ef15900a41260227e6d793c651eb36f62a4effd1e7c5c62cd51",
+  "bytes": 110088,
+  "units": 1,
+  "text_chars": 1199,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S153",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/G2A ULD Containerization Contingency.pdf",
+  "type": "pdf",
+  "sha256": "9eade57313f10cd10c60a3c9f447a96c32d6b3aa6ecf28be5f97a967491cd17a",
+  "bytes": 386971,
+  "units": 2,
+  "text_chars": 3571,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S154",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/Guide_Flight Monitoring and Load Planning.docx",
+  "type": "docx",
+  "sha256": "d1dcefcfdcd685582e4474edeebff70e2eccf14ea16d140ba04625e07011dc47",
+  "bytes": 1362369,
+  "units": 9,
+  "text_chars": 24256,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S155",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/LH Estimation from VISTA_final v3.xlsm",
+  "type": "xlsm",
+  "sha256": "82b5a817ca511bb0550debb1f615cb3cad5e9483a6665bfa0c2ce5d3e62cd724",
+  "bytes": 51549,
+  "units": 3,
+  "text_chars": 2192,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S156",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_3P G2A ULD Build-up ATR72.pdf",
+  "type": "pdf",
+  "sha256": "d250c13074ea05a3c834849a9a3f50a9f48e69f99b8091ecb9128657ff84258e",
+  "bytes": 257883,
+  "units": 1,
+  "text_chars": 2275,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S157",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_A2G 3P ULD Breakdown.pdf",
+  "type": "pdf",
+  "sha256": "b12e8ba447f5f6822bb7d475ced93d38bb32cfb464e885db222bf47eb87efe23",
+  "bytes": 298846,
+  "units": 1,
+  "text_chars": 4052,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S158",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_A2G GoCart Destination Label.pdf",
+  "type": "pdf",
+  "sha256": "4b29eac464f6bbfd407378416408dd945ecf58c474afb8693847d51899076784",
+  "bytes": 253923,
+  "units": 1,
+  "text_chars": 3668,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S159",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_A2G Scanning to Linehauls.pdf",
+  "type": "pdf",
+  "sha256": "e8afc05f3e1211f95dad177afce8cd5c74afac45cbe2eb47bc1ab985e6fe6b71",
+  "bytes": 290714,
+  "units": 1,
+  "text_chars": 2837,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S160",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_A2G_Validating Placard and SSP Label.pdf",
+  "type": "pdf",
+  "sha256": "a9f7aea34c11e207e76e7163bf16454409e97f134e8a83bd6454c4e1b1995f71",
+  "bytes": 183444,
+  "units": 1,
+  "text_chars": 1683,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S161",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Build_Up_Process_ULD_AAX_DQF.pdf",
+  "type": "pdf",
+  "sha256": "99f9c954b22bc50231afd4ef44f3c9e294cfa8214216d37a7b36f19d55ad0903",
+  "bytes": 368707,
+  "units": 1,
+  "text_chars": 4157,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S162",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Checking CPT for Dwelling Container in the Building.pdf",
+  "type": "pdf",
+  "sha256": "ccdb587da8b1724567e7582ee562bab832809cb28738b9133932c0afc9895832",
+  "bytes": 228471,
+  "units": 1,
+  "text_chars": 1784,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S163",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Container Overflow.pdf",
+  "type": "pdf",
+  "sha256": "79845c37d80b140ebe03cfb463724f51582729e83be4902289d43b31da618890",
+  "bytes": 472090,
+  "units": 2,
+  "text_chars": 3694,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S164",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_G2A_3P_Smalls+Bagging+OB+to+KHUB.pdf",
+  "type": "pdf",
+  "sha256": "1667bcf795a0e99713e5804d7478dd61b66b53c10e5fc771d746c3473e0a2676",
+  "bytes": 376421,
+  "units": 1,
+  "text_chars": 3536,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S165",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_G2A_Scanning Container Labels to Aircraft.pdf",
+  "type": "pdf",
+  "sha256": "5ce38f9472d1058668f562b7e30041548aa55db1a48edf924023c22892d3ebfa",
+  "bytes": 213675,
+  "units": 1,
+  "text_chars": 3325,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S166",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Identifying Dwelling volume in Trailer.pdf",
+  "type": "pdf",
+  "sha256": "2688114eb072bb8d71f35919d7eb7c88825ddc9766636e018fd0fdef8a08ff8f",
+  "bytes": 279093,
+  "units": 1,
+  "text_chars": 2322,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S167",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Reprint Container label 2 package method.pdf",
+  "type": "pdf",
+  "sha256": "e27fd0807a695268fa12c3150e84fd934b7f9a5adb5bef1c83721c5c81d2fc64",
+  "bytes": 299831,
+  "units": 1,
+  "text_chars": 2129,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S168",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Scanning package to correct Sort Point.pdf",
+  "type": "pdf",
+  "sha256": "bb9bdd82b6422313abd01fa1a958e3a3dd1ecb17a1d46bf3e9832c60257de2eb",
+  "bytes": 190808,
+  "units": 1,
+  "text_chars": 1889,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S169",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_ULD Containerization \u2013 Create Con tainer option AAX\u2019s, DQF\u2019s, LAY's.pdf",
+  "type": "pdf",
+  "sha256": "d227c999e36181cca82aaef01b5aeac5c73c1aa9f85ada5ff481e9a91e8aff22",
+  "bytes": 304553,
+  "units": 1,
+  "text_chars": 2609,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S170",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/SMH_737 Aircraft Belly Loading.pdf",
+  "type": "pdf",
+  "sha256": "7bb1c36ee6a08e6a7289ad060f25c1748fcb54ee0f28e2dd33619f249bc5f541",
+  "bytes": 582601,
+  "units": 5,
+  "text_chars": 10845,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S171",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/SOP_3P ATR72 Ballast Installation.pdf",
+  "type": "pdf",
+  "sha256": "b7c625c1fa8b0248f53878d1527812773d468ffb42e6a663a5c377e04ff5d8e9",
+  "bytes": 931871,
+  "units": 5,
+  "text_chars": 7675,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S172",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/SOP_3P Clearing non-departed Containers.pdf",
+  "type": "pdf",
+  "sha256": "b8c06053e12f5d20662fa9ecaad8ace2eea89b1fde118060298c5bf760d2589c",
+  "bytes": 422673,
+  "units": 5,
+  "text_chars": 7974,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S173",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/ULD Container Clean PMV.pdf",
+  "type": "pdf",
+  "sha256": "f6cdcaaeb05ea71999bcc60da3a32b14664ea066d35a522c08aa52428ecae4d9",
+  "bytes": 256201,
+  "units": 1,
+  "text_chars": 1937,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S174",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/US_3P PMV_6 sided Visual Check for Packages.pdf",
+  "type": "pdf",
+  "sha256": "a58f32290fa05ef2e1b888f693265f24f8a650d0e442856a339e629dfc74d89d",
+  "bytes": 372711,
+  "units": 1,
+  "text_chars": 2418,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S175",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/US_3P PMV_DG Labels Permitted on Air.pdf",
+  "type": "pdf",
+  "sha256": "7af54057408562ce1db18bcf2a37c115fc076c641d815275b4ce699ae3ecbd8c",
+  "bytes": 125491,
+  "units": 1,
+  "text_chars": 1197,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S176",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Hand Scanner Logins Barcode Creator.xlsx",
+  "type": "xlsx",
+  "sha256": "ad617cbc00176f859dfe2e7182af67c1c784d8605afbf5f81d11d9bc31ae81b9",
+  "bytes": 288150,
+  "units": 3,
+  "text_chars": 22082,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S177",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Load Quality/LQ360+Consolidated+Cheat+Sheets-1.pdf",
+  "type": "pdf",
+  "sha256": "b7f6db815a353da164da0069cf98cb7fa55194667f3483fa1c87db4530465a2d",
+  "bytes": 1125654,
+  "units": 3,
+  "text_chars": 7770,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S178",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Load Quality/NASC Go Cart Securement Standards (3).pdf",
+  "type": "pdf",
+  "sha256": "444d51f3696e6823d08f6f8058249c47506c1da19bd5c7b39ce0c4eb1ca5a92e",
+  "bytes": 420379,
+  "units": 1,
+  "text_chars": 504,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S179",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Load Quality/NASC Load Strap Use PMV 66720 (3).pdf",
+  "type": "pdf",
+  "sha256": "95618ed615a9e7fbaa9fc446d161a70fddfb566960b96bc0ae003544bff46110",
+  "bytes": 622540,
+  "units": 1,
+  "text_chars": 2985,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S180",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P SW Manual - GEM Carrier Rejection for CARB noncompliance.docx",
+  "type": "docx",
+  "sha256": "ac43661dca8f3a59ca89e084f4145b12e1898d2eb9e2157a5ea8a8f7f2c11b4a",
+  "bytes": 760908,
+  "units": 4,
+  "text_chars": 2666,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S181",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P SW Manual - Sesame Carrier Rejection for CARB noncompliance.docx",
+  "type": "docx",
+  "sha256": "c7a6d82ccfacb5c1aee43851e6ce2f956efed2bd14197bf4bb270b96cca38484",
+  "bytes": 955994,
+  "units": 2,
+  "text_chars": 1354,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S182",
+  "path": "3P Gateway Vendor Documents/Standard Work/3P Scanner Inventory Log.xlsx",
+  "type": "xlsx",
+  "sha256": "58e6af42f32309576edc3500c34a5460fe388e5ae9d308da7b5bb635ffeecdff",
+  "bytes": 36865,
+  "units": 6,
+  "text_chars": 1395,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S183",
+  "path": "3P Gateway Vendor Documents/Standard Work/5-Why Example Template.docx",
+  "type": "docx",
+  "sha256": "028645b5bd45ea49ce204c95a98041912f439cee595790332a6367a5389e786e",
+  "bytes": 27054,
+  "units": 2,
+  "text_chars": 1760,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S184",
+  "path": "3P Gateway Vendor Documents/Standard Work/A2G SPPS Flow Chart.pdf",
+  "type": "pdf",
+  "sha256": "aa44f0d50f4c72b01b7215c09a8a70f248e5a779d784a0586d873b58a4922bf1",
+  "bytes": 60729,
+  "units": 1,
+  "text_chars": 7688,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S185",
+  "path": "3P Gateway Vendor Documents/Standard Work/Air 3P KPI Program/AIR 3P KPI Vendor SLIPSTREAM Rebuttal Standards - 24SEP26.pdf",
+  "type": "pdf",
+  "sha256": "6f35ccb3c693f208d16fad9bad101ebdbd75656e047b41c543a2b9b7293dd36c",
+  "bytes": 421237,
+  "units": 13,
+  "text_chars": 29226,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S186",
+  "path": "3P Gateway Vendor Documents/Standard Work/Amazon AIR 3P - Digital Scale Log (DSL) Standard Work.pdf",
+  "type": "pdf",
+  "sha256": "efe050e9f2c4d05fc31acef5ffaf5722456b588745ce8df16111a97aa290486f",
+  "bytes": 1143281,
+  "units": 38,
+  "text_chars": 42542,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S187",
+  "path": "3P Gateway Vendor Documents/Standard Work/Amazon AIR 3P Overtime Passthrough Guidelines.pdf",
+  "type": "pdf",
+  "sha256": "57cf081898c6043463dc9e3670b582ec7a1932178b5516cb1ddba96429873fd7",
+  "bytes": 287537,
+  "units": 11,
+  "text_chars": 28477,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S188",
+  "path": "3P Gateway Vendor Documents/Standard Work/Amazon Air 3P Standard Work Manual.pdf",
+  "type": "pdf",
+  "sha256": "aef9076a46032491cb6714a53412a7acbd62e936495e385e27d6f7935a37ecc8",
+  "bytes": 20755091,
+  "units": 557,
+  "text_chars": 684571,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S189",
+  "path": "3P Gateway Vendor Documents/Standard Work/Amazon_Air_3P_OT_Passthrough_Guidelines_v1.1.docx",
+  "type": "docx",
+  "sha256": "932268a6bb9577ee9d6fc4cdc1af1f470ea75fc4e6add10f4f2a9637c3e2fc35",
+  "bytes": 46329,
+  "units": 7,
+  "text_chars": 19920,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S190",
+  "path": "3P Gateway Vendor Documents/Standard Work/Carrier COMAT Difference Chart.docx",
+  "type": "docx",
+  "sha256": "d067cb28fd1ad83bb66982260e89ef43af704f0435766bac92116d0d29c7ac04",
+  "bytes": 22860,
+  "units": 1,
+  "text_chars": 3616,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S191",
+  "path": "3P Gateway Vendor Documents/Standard Work/Contrails - ULD Instruction and Grading Flow.pdf",
+  "type": "pdf",
+  "sha256": "2c354d4f7271c5031865337119ed4e12cd27bef9a4b6eee012d98a3648aa3fb2",
+  "bytes": 100848,
+  "units": 1,
+  "text_chars": 1325,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S192",
+  "path": "3P Gateway Vendor Documents/Standard Work/Contrails 3P ULD Flight and Instructions Grading.pdf",
+  "type": "pdf",
+  "sha256": "c04a1a4803dc7c19c098dd9ba5cfa06984c5be5a9c5598dbf78f35ac2051b043",
+  "bytes": 338171,
+  "units": 4,
+  "text_chars": 2312,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S193",
+  "path": "3P Gateway Vendor Documents/Standard Work/LH Estimation from Vista_Final_JUN2025.xlsm",
+  "type": "xlsm",
+  "sha256": "c168cb5d50fb755cfcb56f9e1bd5ac4b743e0bf5691710bc4760a76d07eaa7ca",
+  "bytes": 47743,
+  "units": 4,
+  "text_chars": 2164,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S194",
+  "path": "3P Gateway Vendor Documents/Standard Work/LoginPerms_template.xlsx",
+  "type": "xlsx",
+  "sha256": "54d2e47e7dc5a5c59e063bc00afdc983aecc9a071577b2e999e9a38c0b9c305f",
+  "bytes": 10839,
+  "units": 1,
+  "text_chars": 161,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S195",
+  "path": "3P Gateway Vendor Documents/Standard Work/Non-AFN Cargo/Non-AFN freight report templates 111424.pdf",
+  "type": "pdf",
+  "sha256": "1633aad4389f99e421fdc38a336320b977bd6628bc5e3b16a9c43fae04370cb6",
+  "bytes": 209520,
+  "units": 3,
+  "text_chars": 5969,
+  "exact_duplicates": [
+   "S016"
+  ]
+ },
+ {
+  "id": "S196",
+  "path": "3P Gateway Vendor Documents/Standard Work/SOP_Rolled_Volume_Processing_Standards_v1.0.docx",
+  "type": "docx",
+  "sha256": "598807091002a80f61a86bd5d0194d4b4970d1c4c0c3cff4667a542e3c929915",
+  "bytes": 38190,
+  "units": 3,
+  "text_chars": 5631,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S197",
+  "path": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/3P_SAM Container Builder Flow.pdf",
+  "type": "pdf",
+  "sha256": "f47a61b78fb6e308a87f016b9a3503b4326e3d46797202f6f3baaa4d4696f6ab",
+  "bytes": 395895,
+  "units": 2,
+  "text_chars": 3896,
+  "exact_duplicates": [
+   "S118"
+  ]
+ },
+ {
+  "id": "S198",
+  "path": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/3P_SAM Container Builder Trickle.pdf",
+  "type": "pdf",
+  "sha256": "1bc661b252c56a76abe4ccacbd704668e0dc64b9106253d5d9c28ef4a9fcc2af",
+  "bytes": 505044,
+  "units": 3,
+  "text_chars": 4577,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S199",
+  "path": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/3P_SAM Container Unloader.pdf",
+  "type": "pdf",
+  "sha256": "ce3806fd51363c10f7cccf2413cd505aefa0f937d0f5767139547719ed311a47",
+  "bytes": 281716,
+  "units": 2,
+  "text_chars": 2304,
+  "exact_duplicates": [
+   "S120"
+  ]
+ },
+ {
+  "id": "S200",
+  "path": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/3P_SAM Sort Waterspider Close Create Print Move.pdf",
+  "type": "pdf",
+  "sha256": "402cc034cb8f11e05ea53c81175927f3a520a89e49148b5172a1056e7b0fc040",
+  "bytes": 465760,
+  "units": 2,
+  "text_chars": 3020,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S201",
+  "path": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/3P_SAM Sort Waterspider Merge Containers.pdf",
+  "type": "pdf",
+  "sha256": "6fcfa25fbe879940cfd0a74070ab965cbae1b68c1a472e72a9d127dd1b7f8106",
+  "bytes": 326780,
+  "units": 2,
+  "text_chars": 2138,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S202",
+  "path": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/3P_SAM Sort Waterspider Move.pdf",
+  "type": "pdf",
+  "sha256": "1d4fa213b67d0297316b15dc06b256d300de65f6337968e00f0e762cd529e29e",
+  "bytes": 297736,
+  "units": 1,
+  "text_chars": 1673,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S203",
+  "path": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/SAM User Guide.pdf",
+  "type": "pdf",
+  "sha256": "34798b6e08fa55be4578028702cea34d4773d242f70579439fd3daecd671553d",
+  "bytes": 2200527,
+  "units": 24,
+  "text_chars": 13617,
+  "exact_duplicates": []
+ },
+ {
+  "id": "S204",
+  "path": "3P Gateway Vendor Documents/Zebra Handheld DS3678 V1.2.pdf",
+  "type": "pdf",
+  "sha256": "db9de2ef32e8381d5f84b33cf5e50569a5a11c52e9cdaaa6e51fd89ba1f075dd",
+  "bytes": 1603557,
+  "units": 17,
+  "text_chars": 7703,
+  "exact_duplicates": [
+   "S053"
+  ]
+ },
+ {
+  "id": "S205",
+  "path": "3P Gateway Vendor Documents/3P Cargo (non-AFN) Documents/Dangerous Goods Documents/UN2915/3P Air SOP Radioactive G2A Piece Level ULD.zip :: 3P Air SOP Radioactive G2A Piece Level ULD.docx",
+  "type": "docx",
+  "sha256": "531861b45da0d278271e213bc54f8dd0e238c793e331e6806557c307ce0e6d6b",
+  "bytes": 5759139,
+  "units": 4,
+  "text_chars": 11298,
+  "exact_duplicates": []
+ }
+]

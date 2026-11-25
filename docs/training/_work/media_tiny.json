@@ -1,0 +1,1756 @@
+[
+{
+"id": "S023/p001_img01.jpg",
+"file": "content/media/S023/p001_img01.jpg",
+"source": "3P Gateway Vendor Documents/3P Ops Clock/3P AIR Gateway Operations Clock Users Manual.V3.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": true,
+"bbox": [
+42.3,
+21.6,
+84.0,
+62.6
+],
+"caption": "Executive Summary The objective of the Ops Clock is to create a system requiring minimal user input while offering flexibility to dynamically manage warehouse headcount between the A2G and G2A process paths. This tool tracks planned vs. actual processing in 15-minute intervals, identifying both curr",
+"page_heading": "3P AIR Gateway Operations Clock \u201cOps Clock\u201d User\u2019s Manual               Version 3",
+"width": 85,
+"height": 83,
+"md5": "e99c27ef0a3e97ec17a74e993088b75b"
+},
+{
+"id": "S025/p035_img01.jpg",
+"file": "content/media/S025/p035_img01.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2025/Amazon Air_3P_Vendor Conference 2025_FINAL Offline.pdf",
+"page": 35,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+616.1,
+285.8,
+652.9,
+333.1
+],
+"caption": "Vendors CargoJet",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 74,
+"height": 96,
+"md5": "e43258386256c5d1ee81030beae18542"
+},
+{
+"id": "S025/p035_img02.jpg",
+"file": "content/media/S025/p035_img02.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2025/Amazon Air_3P_Vendor Conference 2025_FINAL Offline.pdf",
+"page": 35,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+330.5,
+202.0,
+366.7,
+249.2
+],
+"caption": "",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 74,
+"height": 96,
+"md5": "f75affb4d663849bfc6f5b1a24f13866"
+},
+{
+"id": "S025/p035_img03.jpg",
+"file": "content/media/S025/p035_img03.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2025/Amazon Air_3P_Vendor Conference 2025_FINAL Offline.pdf",
+"page": 35,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+43.9,
+285.8,
+81.5,
+333.1
+],
+"caption": "Vendors PacAir Cargo PrimeFlight Naniq",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 76,
+"height": 96,
+"md5": "43ddd0c20783c12d466959b72a4727a8"
+},
+{
+"id": "S025/p035_img04.jpg",
+"file": "content/media/S025/p035_img04.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2025/Amazon Air_3P_Vendor Conference 2025_FINAL Offline.pdf",
+"page": 35,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+186.8,
+285.8,
+224.4,
+333.1
+],
+"caption": "Vendors Swissport Trego-Dugan Unifi",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 76,
+"height": 96,
+"md5": "77e0282f7205c49966b1b9a70ebd68ee"
+},
+{
+"id": "S025/p035_img05.jpg",
+"file": "content/media/S025/p035_img05.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2025/Amazon Air_3P_Vendor Conference 2025_FINAL Offline.pdf",
+"page": 35,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+330.5,
+285.8,
+366.7,
+333.1
+],
+"caption": "Vendors WFS- East StratAir",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 74,
+"height": 96,
+"md5": "fd5fed76c93b7d77265c86786e181222"
+},
+{
+"id": "S026/p018_img01.jpg",
+"file": "content/media/S026/p018_img01.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 18,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+20.5,
+257.9,
+66.7,
+295.8
+],
+"caption": "Solution & Benefits:",
+"page_heading": "SLIPSTREAM: Contrails Rebuttal Integration in Q2 2026",
+"width": 93,
+"height": 77,
+"md5": "82699eccbc09c6a08d4e33464294c18a"
+},
+{
+"id": "S026/p018_img02.jpg",
+"file": "content/media/S026/p018_img02.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 18,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+20.5,
+331.3,
+66.7,
+369.2
+],
+"caption": "\u2022 Automated processing eliminates manual intervention, reducing team churn and improving stakeholder experience.",
+"page_heading": "SLIPSTREAM: Contrails Rebuttal Integration in Q2 2026",
+"width": 93,
+"height": 77,
+"md5": "132b57397b8171f9a1b8a79293c5c117"
+},
+{
+"id": "S026/p018_img03.jpg",
+"file": "content/media/S026/p018_img03.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 18,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+20.5,
+383.2,
+66.7,
+421.1
+],
+"caption": "\u2022 D-4/5 KPI visibility enables self-service reporting, eliminating email dependencies and multiple MTD report distributions Enhanced Data Integrity",
+"page_heading": "SLIPSTREAM: Contrails Rebuttal Integration in Q2 2026",
+"width": 93,
+"height": 77,
+"md5": "2deea3519cf73cfbedbecce24726455c"
+},
+{
+"id": "S026/p022_img09.jpg",
+"file": "content/media/S026/p022_img09.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+407.2,
+153.7,
+452.5,
+210.8
+],
+"caption": "Scott Thom, Regional AvSec",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 92,
+"height": 115,
+"md5": "fa8c0419f8550e584d0a60790b4ff49d"
+},
+{
+"id": "S026/p022_img10.jpg",
+"file": "content/media/S026/p022_img10.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+48.6,
+238.0,
+93.8,
+295.1
+],
+"caption": "Vendors PacAir Cargo PrimeFlight Naniq",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 91,
+"height": 116,
+"md5": "d2054eed9056968883421608c987bf0c"
+},
+{
+"id": "S026/p022_img11.jpg",
+"file": "content/media/S026/p022_img11.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+192.0,
+238.0,
+237.4,
+295.1
+],
+"caption": "Vendors Swissport Trego-Dugan",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 91,
+"height": 116,
+"md5": "ffcde99baa052926c403929a4fc87ba3"
+},
+{
+"id": "S026/p022_img12.jpg",
+"file": "content/media/S026/p022_img12.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+335.5,
+238.0,
+380.8,
+295.1
+],
+"caption": "Vendors WFS- East StratAir",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 91,
+"height": 116,
+"md5": "e912cf6e0cb214cee1eb3407f768ccd1"
+},
+{
+"id": "S026/p022_img13.jpg",
+"file": "content/media/S026/p022_img13.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+478.9,
+238.0,
+524.3,
+295.1
+],
+"caption": "Vendors WFS- West AGI Unifi",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 92,
+"height": 116,
+"md5": "e7a632155403d8e9767ce4b7f19e3939"
+},
+{
+"id": "S026/p022_img14.jpg",
+"file": "content/media/S026/p022_img14.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+622.4,
+238.0,
+667.7,
+295.1
+],
+"caption": "Vendors CargoJet",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 92,
+"height": 116,
+"md5": "d33b493128f1adf184f883bb2b2252f4"
+},
+{
+"id": "S026/p022_img15.jpg",
+"file": "content/media/S026/p022_img15.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+765.8,
+238.0,
+811.1,
+295.1
+],
+"caption": "Field Support",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 92,
+"height": 116,
+"md5": "a66cf643f44c68eac268adac3419b79a"
+},
+{
+"id": "S026/p022_img16.jpg",
+"file": "content/media/S026/p022_img16.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+195.8,
+241.2,
+233.5,
+288.6
+],
+"caption": "Vendors Swissport Trego-Dugan",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 77,
+"height": 96,
+"md5": "1d7be50f1280a8fce819bb7419e12f71"
+},
+{
+"id": "S026/p022_img19.jpg",
+"file": "content/media/S026/p022_img19.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+340.0,
+241.2,
+376.3,
+288.6
+],
+"caption": "Vendors WFS- East StratAir",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 74,
+"height": 96,
+"md5": "e22e7ec07642509d5c518d5731fd020f"
+},
+{
+"id": "S026/p022_img22.jpg",
+"file": "content/media/S026/p022_img22.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+626.5,
+241.2,
+663.5,
+288.6
+],
+"caption": "Vendors CargoJet",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 75,
+"height": 96,
+"md5": "c344ad499de80eebeb49e76adc613146"
+},
+{
+"id": "S026/p022_img25.jpg",
+"file": "content/media/S026/p022_img25.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+411.7,
+157.0,
+448.0,
+204.4
+],
+"caption": "Scott Thom, Regional AvSec",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 73,
+"height": 95,
+"md5": "739e3c3a196d071c85118e7419717995"
+},
+{
+"id": "S026/p022_img26.jpg",
+"file": "content/media/S026/p022_img26.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 22,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+52.4,
+241.2,
+90.1,
+288.6
+],
+"caption": "Vendors PacAir Cargo PrimeFlight Naniq",
+"page_heading": "AvSec 3P Organizational Chart",
+"width": 77,
+"height": 96,
+"md5": "722e242ef59961eea153f5d5ef22bd03"
+},
+{
+"id": "S026/p174_img02.jpg",
+"file": "content/media/S026/p174_img02.jpg",
+"source": "3P Gateway Vendor Documents/3P Vendor Summit/2026/[External] Amazon Air - 3P Vendor Conference - 2026.pdf",
+"page": 174,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+822.0,
+117.2,
+870.0,
+165.2
+],
+"caption": "",
+"page_heading": "Operations' Critical Role",
+"width": 97,
+"height": 97,
+"md5": "c6711f6eacd810a3bd63e7064296ce74"
+},
+{
+"id": "S038/p001_img01.jpg",
+"file": "content/media/S038/p001_img01.jpg",
+"source": "3P Gateway Vendor Documents/LOTUS/Amazon Lotus Service Desk - Contact Sheet.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+276.0,
+36.0,
+335.5,
+72.8
+],
+"caption": "Amazon Lotus",
+"page_heading": "Amazon Lotus",
+"width": 120,
+"height": 74,
+"md5": "65968f03c4e3c6905f10fed56768998f"
+},
+{
+"id": "S064/p001_img05.jpg",
+"file": "content/media/S064/p001_img05.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV - RFID Tag Management - E-Waste.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+505.2,
+133.0,
+560.0,
+187.7
+],
+"caption": "Safety Recommendations Exception Handling/Quality Tips A. Strategically place RFID collection containers across the site where seals are removed and collected (trailer yard, dock, etc) B. Empty RFID collection containers as needed and bring to site\u2019s waste processing area",
+"page_heading": "3P: RFID Tag Management \u2013 E-Waste",
+"width": 111,
+"height": 111,
+"md5": "3dcb8ae6cd1f8b16ad8cc59f9bcf99b3"
+},
+{
+"id": "S065/p001_img12.jpg",
+"file": "content/media/S065/p001_img12.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV 6 Sided Package Check.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+90.4,
+203.2,
+144.1,
+265.2
+],
+"caption": "1.DG Sidelined to Problem Solve",
+"page_heading": "PMV Title:         6 Sided Check for Dangerous Goods Packages",
+"width": 109,
+"height": 125,
+"md5": "f99174ed93d9fa4b73d71de6534beb46"
+},
+{
+"id": "S065/p001_img13.jpg",
+"file": "content/media/S065/p001_img13.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV 6 Sided Package Check.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+33.5,
+203.2,
+87.0,
+264.5
+],
+"caption": "1.DG Sidelined to Problem Solve",
+"page_heading": "PMV Title:         6 Sided Check for Dangerous Goods Packages",
+"width": 107,
+"height": 123,
+"md5": "bde7eb84922a475936993981ba9aecc6"
+},
+{
+"id": "S070/p001_img05.jpg",
+"file": "content/media/S070/p001_img05.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV A2G Scanning Containers to Outbound Dock Doors.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+466.2,
+212.1,
+511.1,
+269.8
+],
+"caption": "1. Login to Scanner 2. Select Containerization 3. Select Trickle Function 4. Scan SSP Label",
+"page_heading": "PMV Title:                     A2G- Scanning Containers to Outbound Dock Doors",
+"width": 91,
+"height": 116,
+"md5": "c2c7ea88c572fe4e1c6fc5dd776b3d73"
+},
+{
+"id": "S072/p001_img01.jpg",
+"file": "content/media/S072/p001_img01.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Build Up Process- AAX\u2019s and DQF\u2019s.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+23.8,
+249.5,
+89.8,
+290.8
+],
+"caption": "D. Maintain social distancing per current guidelines. D. Use \u201cPermit to Fly Audit Tool\u201d when receiving G2A containers. 1. Inspect ULD Container 2. Confirm ULD is open. 3. Load 1st Cornerstone Box 4. Align boxes w/front edge of Cornerstone box.",
+"page_heading": "Build Up Process- AAX\u2019s and DQF\u2019s    3P PMV Title:",
+"width": 133,
+"height": 83,
+"md5": "896319296c9d6ae4299178aabef3c718"
+},
+{
+"id": "S072/p001_img02.jpg",
+"file": "content/media/S072/p001_img02.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Build Up Process- AAX\u2019s and DQF\u2019s.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+90.6,
+291.5,
+156.0,
+329.9
+],
+"caption": "Ensure PAJ is locked into dolly and the tongue of the dolly is up in a locked position.",
+"page_heading": "Build Up Process- AAX\u2019s and DQF\u2019s    3P PMV Title:",
+"width": 132,
+"height": 78,
+"md5": "04650924c4f357485985fdb888360096"
+},
+{
+"id": "S072/p001_img03.jpg",
+"file": "content/media/S072/p001_img03.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Build Up Process- AAX\u2019s and DQF\u2019s.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+24.8,
+291.5,
+89.8,
+329.9
+],
+"caption": "Ensure PAJ is locked into dolly and the tongue of the dolly is up in a locked position.",
+"page_heading": "Build Up Process- AAX\u2019s and DQF\u2019s    3P PMV Title:",
+"width": 131,
+"height": 78,
+"md5": "3e44e4d9914d98d8ad2592f36a8f5b91"
+},
+{
+"id": "S072/p001_img04.jpg",
+"file": "content/media/S072/p001_img04.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Build Up Process- AAX\u2019s and DQF\u2019s.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+90.6,
+248.5,
+156.0,
+290.4
+],
+"caption": "D. Maintain social distancing per current guidelines. D. Use \u201cPermit to Fly Audit Tool\u201d when receiving G2A containers. 1. Inspect ULD Container 2. Confirm ULD is open. 3. Load 1st Cornerstone Box 4. Align boxes w/front edge of Cornerstone box.",
+"page_heading": "Build Up Process- AAX\u2019s and DQF\u2019s    3P PMV Title:",
+"width": 132,
+"height": 84,
+"md5": "6fe0187c60ace1618c13fe8bd00bc0aa"
+},
+{
+"id": "S073/p001_img11.jpg",
+"file": "content/media/S073/p001_img11.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Canada G2A Reusable Barcode & Merge Child Containers.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+394.6,
+432.9,
+452.2,
+481.0
+],
+"caption": "Scan the ULD Barcode or the stacking area for the open ULD. 9. Validate Success Message 10. Place SSP Label in pouch 11. Repeat 5-8 EXCEPTION",
+"page_heading": "PMV Title:                 G2A Reusable ULD Container with Merged Child Containers",
+"width": 116,
+"height": 97,
+"md5": "d3485d313d0eb0dde89ab3bc7f460ce1"
+},
+{
+"id": "S078/p001_img09.jpg",
+"file": "content/media/S078/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Co-mingle_and_Contour_-_Cargo_Skid_and_AFN_Piece_Level_Load-extract-MZN-AUTO-8B3112258-1-20250904-203742.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+199.6,
+342.1,
+248.1,
+405.9
+],
+"caption": "Place two safety cones on the back and side of the ULD to limit foot traffic and protect pedestrians from falling packages during ULD build up. Place a plastic sheet over the base of the PAJ/PMC, ensuring it covers the base with 2\u201d hangover on each side. Roll up edges of plastic tarp and tuck or tap",
+"page_heading": "PMV Title:      Contour and Co-mingle - Cargo Skid and AFN Piece Level Load",
+"width": 98,
+"height": 128,
+"md5": "073535e7b30b28ad1df412a63e0c6b46"
+},
+{
+"id": "S080/p001_img01.jpg",
+"file": "content/media/S080/p001_img01.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Comingling at Cargo Acceptance/Non-AFN_DG_Co-Mingled_with_AFN_Load_PMV-extract-MZN-AUTO-F43F8FDA7-1-20250904-204233.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+471.2,
+99.8,
+555.4,
+136.8
+],
+"caption": "Safety Requirements Exception Handling/Quality Tips",
+"page_heading": "Non-AFN DG co-mingled with AFN in ULD (load)",
+"width": 169,
+"height": 75,
+"md5": "a551025eaa4885b7c21dd8f3dc72fd5b"
+},
+{
+"id": "S084/p001_img06.jpg",
+"file": "content/media/S084/p001_img06.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Creating Printer corresponding barcodes.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+356.0,
+426.2,
+413.0,
+483.2
+],
+"caption": "Push \u201cOK\u201d in the middle The screen will show the Bluetooth Address of this printer.",
+"page_heading": "How to create the printer corresponding barcodes",
+"width": 114,
+"height": 115,
+"md5": "c0e18fd1cd0c43b086eb366ac4849256"
+},
+{
+"id": "S086/p001_img11.jpg",
+"file": "content/media/S086/p001_img11.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV G2A Bag Containerization with Weight Limitation.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+529.0,
+629.6,
+569.2,
+671.2
+],
+"caption": "Place printed SSP label on the Bag.",
+"page_heading": "PMV Title:                                   3P G2A Bag Containerization",
+"width": 81,
+"height": 84,
+"md5": "87a24b6a9f597d174620b2888c04a5b5"
+},
+{
+"id": "S091/p002_img04.jpg",
+"file": "content/media/S091/p002_img04.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV G2A SPPS to ULD.docx",
+"page": 2,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+484.9,
+88.1,
+539.8,
+138.2
+],
+"caption": "Repeat Steps 7 \u2013 8 for all Shuttle/Pallet/Cart package labels physically loaded in the ULD.",
+"page_heading": "Verify Green Added Package    All smalls must be package level   If screen on scanner reads as \u201cThe  Repeat Steps 7 \u2013 8 for all",
+"width": 111,
+"height": 101,
+"md5": "05b06ae01c296673e453afae7a292a4e"
+},
+{
+"id": "S092/p001_img06.jpg",
+"file": "content/media/S092/p001_img06.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV IB Receive Containers A2G+G2A.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+169.9,
+226.9,
+207.6,
+275.3
+],
+"caption": "1. Login to Scanner 2. Identify SSP Label 3. Reprint SSP label 4. Select Containerization",
+"page_heading": "A2G and G2A- Scanning IB Containers to RECEIVE",
+"width": 77,
+"height": 98,
+"md5": "f0be2b414ace9720faeef90e673b4b9a"
+},
+{
+"id": "S092/p001_img07.jpg",
+"file": "content/media/S092/p001_img07.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV IB Receive Containers A2G+G2A.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+216.2,
+226.4,
+302.6,
+263.5
+],
+"caption": "OR",
+"page_heading": "A2G and G2A- Scanning IB Containers to RECEIVE",
+"width": 174,
+"height": 75,
+"md5": "79a713f2f8e150e91677fe1c04dcc452"
+},
+{
+"id": "S098/p001_img06.jpg",
+"file": "content/media/S098/p001_img06.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Processing Damaged Package v5.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+195.6,
+425.2,
+240.5,
+504.5
+],
+"caption": "If package is wet/leaking or is open, place package inside plastic bag prior to transporting Note: Each site should have transparent bags ready at the Problem Solve Area to secure the spills",
+"page_heading": "Processing Damaged Packages    BB PMV Title:",
+"width": 90,
+"height": 159,
+"md5": "83a609026a194239b5fc0aa88d06dfe8"
+},
+{
+"id": "S100/p001_img09.jpg",
+"file": "content/media/S100/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Removing_a_Dangerous_Good_Package.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+106.7,
+450.2,
+146.7,
+492.5
+],
+"caption": "3. Remove DG package from container",
+"page_heading": "PMV Title:          Removing a Dangerous Good (DG) Package",
+"width": 81,
+"height": 85,
+"md5": "06b068bbc56271d5039f552090db0d6b"
+},
+{
+"id": "S103/p001_img06.jpg",
+"file": "content/media/S103/p001_img06.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV Scanning Containers to Outbound Dock Doors-1.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+548.0,
+237.0,
+585.7,
+285.4
+],
+"caption": "",
+"page_heading": "Scanning Containers to Outbound Dock Doors    3P PMV Title:",
+"width": 76,
+"height": 97,
+"md5": "8c40261169b4938945128da485cb0c47"
+},
+{
+"id": "S107/p001_img04.jpg",
+"file": "content/media/S107/p001_img04.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G 3P ULD Breakdown.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+34.5,
+604.3,
+96.2,
+650.5
+],
+"caption": "Login on the scanner and select \u2018Containerization\u2019 and select \u2018Trickle\u2019 mode",
+"page_heading": "PMV Title:               A2G 3P ULD BREAKDOWN",
+"width": 124,
+"height": 93,
+"md5": "536552347c5630f7ed33d8fe84c26437"
+},
+{
+"id": "S107/p001_img05.jpg",
+"file": "content/media/S107/p001_img05.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G 3P ULD Breakdown.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+89.2,
+625.0,
+147.0,
+668.3
+],
+"caption": "Login on the scanner and select \u2018Containerization\u2019 and select \u2018Trickle\u2019 mode",
+"page_heading": "PMV Title:               A2G 3P ULD BREAKDOWN",
+"width": 116,
+"height": 88,
+"md5": "f219ed59423995e06e8b1b4761f5e359"
+},
+{
+"id": "S107/p001_img13.jpg",
+"file": "content/media/S107/p001_img13.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G 3P ULD Breakdown.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+398.2,
+272.1,
+436.6,
+311.1
+],
+"caption": "Stack packages in Shuttles using staggered (\u201cT\u201d) overlaps and heavier items on bottom. Do not throw packages in. Note: Perform a Visual Check when handling packages. Check all sides of the package following the standard six-sided check.",
+"page_heading": "PMV Title:               A2G 3P ULD BREAKDOWN",
+"width": 78,
+"height": 79,
+"md5": "cfcc6348f9e55fb86c085414f3b87307"
+},
+{
+"id": "S109/p001_img12.jpg",
+"file": "content/media/S109/p001_img12.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P PMV_A2G Scanning to Linehauls.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+234.8,
+256.5,
+280.8,
+302.5
+],
+"caption": "Login to Scanner and scan all the ULD to IB_Receive. (Unique to each site and QR Codes are usually at DD) Move the packages to Shuttle/Pallets/Carts. (Mixes are identified and escalated to MOD) Note: Perform a Visual Check when handling packages. 5. Number Containers 6. Attach SSP Label 7. Move to O",
+"page_heading": "A2G Scanning to Linehaul     PMV Title:",
+"width": 93,
+"height": 93,
+"md5": "b41f85464e8f46f6b0679c141a958215"
+},
+{
+"id": "S124/p001_img09.jpg",
+"file": "content/media/S124/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P Potential DG Package Detection in Bag via Flow and Trickle mode_OCT23.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+104.7,
+635.3,
+168.2,
+678.0
+],
+"caption": "Scan every package label inside the bag to identify the package(s) that flagged as not permitted to fly.",
+"page_heading": "PMV Title:      Potential DG Package Detection in Bag via Flow/Trickle mode",
+"width": 128,
+"height": 87,
+"md5": "568b08f8b8b726de7e0cd56a51fa35f6"
+},
+{
+"id": "S124/p002_img01.jpg",
+"file": "content/media/S124/p002_img01.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/3P Potential DG Package Detection in Bag via Flow and Trickle mode_OCT23.pdf",
+"page": 2,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+19.3,
+33.7,
+87.6,
+79.7
+],
+"caption": "10. Check Status of Bag 12. Close Container 13. Repeat",
+"page_heading": "10. Check Status of Bag                   12. Close Container                      13. Repeat",
+"width": 138,
+"height": 93,
+"md5": "204abc8cfb734a0558c77262381e2169"
+},
+{
+"id": "S127/p001_img08.jpg",
+"file": "content/media/S127/p001_img08.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/PMV_Build_Up_Process_ULD_AAX_DQF.pptx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+1.3,
+154.0,
+71.7,
+193.2
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 142,
+"height": 79,
+"md5": "49e3c9896d11807396b783137fcb00cd"
+},
+{
+"id": "S127/p001_img09.jpg",
+"file": "content/media/S127/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/PMV_Build_Up_Process_ULD_AAX_DQF.pptx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+72.5,
+193.9,
+142.4,
+230.4
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 140,
+"height": 74,
+"md5": "f8f03d8b7d1ff1e5c5781cfa3d1c6c3e"
+},
+{
+"id": "S127/p001_img10.jpg",
+"file": "content/media/S127/p001_img10.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/PMV_Build_Up_Process_ULD_AAX_DQF.pptx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+2.4,
+193.9,
+71.7,
+230.4
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 140,
+"height": 74,
+"md5": "95ec844dc57b80f261d77fde6f55718f"
+},
+{
+"id": "S127/p001_img11.jpg",
+"file": "content/media/S127/p001_img11.jpg",
+"source": "3P Gateway Vendor Documents/PMVs/PMV_Build_Up_Process_ULD_AAX_DQF.pptx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+72.5,
+153.0,
+142.4,
+192.9
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 140,
+"height": 80,
+"md5": "cf81d7bfbc87e962bb7352caa9f9f81d"
+},
+{
+"id": "S128/p001_img02.jpg",
+"file": "content/media/S128/p001_img02.jpg",
+"source": "3P Gateway Vendor Documents/Problem Solve/2.10 Identifying Dangerous Goods (DG) in Containers (GaylordsPalletsCartsBagsULDs) with DG labels(2).docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+24.8,
+234.8,
+80.8,
+289.2
+],
+"caption": "If a container has one or more",
+"page_heading": "Identifying Dangerous Goods (DG) in Containers",
+"width": 113,
+"height": 110,
+"md5": "f41cf3d8bed9cdeb7143c59f7595e733"
+},
+{
+"id": "S128/p001_img03.jpg",
+"file": "content/media/S128/p001_img03.jpg",
+"source": "3P Gateway Vendor Documents/Problem Solve/2.10 Identifying Dangerous Goods (DG) in Containers (GaylordsPalletsCartsBagsULDs) with DG labels(2).docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+84.2,
+234.6,
+139.2,
+287.1
+],
+"caption": "If a container has one or more",
+"page_heading": "Identifying Dangerous Goods (DG) in Containers",
+"width": 111,
+"height": 106,
+"md5": "77786a5eaaede2105d39c921bc657525"
+},
+{
+"id": "S128/p001_img04.jpg",
+"file": "content/media/S128/p001_img04.jpg",
+"source": "3P Gateway Vendor Documents/Problem Solve/2.10 Identifying Dangerous Goods (DG) in Containers (GaylordsPalletsCartsBagsULDs) with DG labels(2).docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+51.6,
+274.6,
+108.9,
+326.6
+],
+"caption": "If a container has one or more packages with a DG item, a second label (the DG label, pictured below) will print AFTER the SSP container/pallet label is printed at the Gateway.",
+"page_heading": "Identifying Dangerous Goods (DG) in Containers",
+"width": 115,
+"height": 105,
+"md5": "ee4d768325c1b730d130d8eb5f8bd3c0"
+},
+{
+"id": "S138/p001_img06.jpg",
+"file": "content/media/S138/p001_img06.jpg",
+"source": "3P Gateway Vendor Documents/Problem Solve/Wet-Leaking-Damaged Package Exceptions Handling SOP.docx",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": true,
+"bbox": [
+451.0,
+51.2,
+532.8,
+87.2
+],
+"caption": "Author Laura Lemus (@lemuslau) Last Modified 08/23/2024 Audience 3P AIR Nodes Module ID NA",
+"page_heading": "Processing Wet/Leaking/Damaged Packages",
+"width": 165,
+"height": 73,
+"md5": "5de78d71d70f69589cc1c8f92be1c667"
+},
+{
+"id": "S140/p001_img01.jpg",
+"file": "content/media/S140/p001_img01.jpg",
+"source": "3P Gateway Vendor Documents/Project 3D/Amazon Air 3D Service Desk SOP.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+276.0,
+36.0,
+335.5,
+72.8
+],
+"caption": "Amazon Air 3D",
+"page_heading": "Amazon Air 3D",
+"width": 119,
+"height": 74,
+"md5": "b555dad8183718238cdcb1a7fff429b5"
+},
+{
+"id": "S144/p001_img11.jpg",
+"file": "content/media/S144/p001_img11.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_A2A_Scanning IB Containers to RECEIVE.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+251.8,
+388.9,
+289.5,
+437.3
+],
+"caption": "5. Select Trickle Function 6. Scan SSP Label 7. Scan to RECEIVE 8. Verify Successful Scan",
+"page_heading": "A2G: Scanning IB Containers to RECEIVE",
+"width": 76,
+"height": 98,
+"md5": "e6a1085a8db6e9fdeb764f4d1e2527a0"
+},
+{
+"id": "S144/p001_img12.jpg",
+"file": "content/media/S144/p001_img12.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_A2A_Scanning IB Containers to RECEIVE.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+399.2,
+224.7,
+437.0,
+273.1
+],
+"caption": "SSP labels are found in the ULD pouch.",
+"page_heading": "A2G: Scanning IB Containers to RECEIVE",
+"width": 76,
+"height": 98,
+"md5": "e5f7b613706bb0dcdbd690f8128645cf"
+},
+{
+"id": "S145/p001_img09.jpg",
+"file": "content/media/S145/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_A2G_Scanning IB Containers to RECEIVE.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+400.9,
+224.7,
+438.6,
+273.1
+],
+"caption": "SSP labels are found in the ULD pouch.",
+"page_heading": "A2G: Scanning IB Containers to RECEIVE",
+"width": 77,
+"height": 98,
+"md5": "876a022797c3f9d9308a75156e77cc61"
+},
+{
+"id": "S147/p001_img12.jpg",
+"file": "content/media/S147/p001_img12.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_G2A_Scanning IB Containers to RECEIVE.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+386.0,
+383.5,
+423.7,
+431.9
+],
+"caption": "5. Select Containerization 6. Select Trickle Function 7. Scan SSP Label 8. Scan to RECEIVE",
+"page_heading": "G2A: Scanning IB Containers to RECEIVE",
+"width": 76,
+"height": 98,
+"md5": "edcd05efef6a3c797642ef5928611503"
+},
+{
+"id": "S148/p001_img09.jpg",
+"file": "content/media/S148/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_Handling Dangerous Goods at 3P Problem Solve.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+468.8,
+223.5,
+545.2,
+267.1
+],
+"caption": "Steps 1 - 4 MUST be completed BEFORE the ULDs are closed to maintain virtual physical match. It is recommended that a scan lead (or equivalent) executes these steps. 1. Identify DG labels 2. Select \u2018TRICKLE\u2019 3. Scan Package ID 4. Scan to Hazmat Quarantine",
+"page_heading": "PMV Title:       Handling Dangerous Goods (DG) at 3P Problem Solve",
+"width": 154,
+"height": 89,
+"md5": "28d6134aaf99e14a71b4d3e7d0a94bc4"
+},
+{
+"id": "S148/p001_img16.jpg",
+"file": "content/media/S148/p001_img16.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_Handling Dangerous Goods at 3P Problem Solve.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+35.5,
+219.2,
+84.9,
+276.6
+],
+"caption": "Steps 1 - 4 MUST be completed BEFORE the ULDs are closed to maintain virtual physical match. It is recommended that a scan lead (or equivalent) executes these steps. 1. Identify DG labels 2. Select \u2018TRICKLE\u2019 3. Scan Package ID 4. Scan to Hazmat Quarantine",
+"page_heading": "PMV Title:       Handling Dangerous Goods (DG) at 3P Problem Solve",
+"width": 99,
+"height": 116,
+"md5": "f581ffdc6aca707cf7f21fecc6339a39"
+},
+{
+"id": "S148/p001_img17.jpg",
+"file": "content/media/S148/p001_img17.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_Handling Dangerous Goods at 3P Problem Solve.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+35.5,
+282.2,
+100.8,
+320.4
+],
+"caption": "If the DG label is on the \u201cDG Labels Permitted on AIR\u201d list, put the package back in process for containerization. These packages can be loaded into ULD. Move the package, then scan the Hazmat Quarantine barcode. NOTE: Do not use the QR code in this document. QR codes are unique for each site. 5. Op",
+"page_heading": "PMV Title:       Handling Dangerous Goods (DG) at 3P Problem Solve",
+"width": 131,
+"height": 77,
+"md5": "98aff08d8d9c1edf748a7f97e0082487"
+},
+{
+"id": "S148/p001_img18.jpg",
+"file": "content/media/S148/p001_img18.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_Handling Dangerous Goods at 3P Problem Solve.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+90.2,
+218.4,
+145.9,
+277.6
+],
+"caption": "Steps 1 - 4 MUST be completed BEFORE the ULDs are closed to maintain virtual physical match. It is recommended that a scan lead (or equivalent) executes these steps. 1. Identify DG labels 2. Select \u2018TRICKLE\u2019 3. Scan Package ID 4. Scan to Hazmat Quarantine",
+"page_heading": "PMV Title:       Handling Dangerous Goods (DG) at 3P Problem Solve",
+"width": 112,
+"height": 120,
+"md5": "876d34416d879f800a6bfa6111ef3080"
+},
+{
+"id": "S148/p001_img19.jpg",
+"file": "content/media/S148/p001_img19.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/3P PMV_Handling Dangerous Goods at 3P Problem Solve.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+105.5,
+280.7,
+145.1,
+321.4
+],
+"caption": "If the DG label is on the \u201cDG Labels Permitted on AIR\u201d list, put the package back in process for containerization. These packages can be loaded into ULD. Move the package, then scan the Hazmat Quarantine barcode. NOTE: Do not use the QR code in this document. QR codes are unique for each site. 5. Op",
+"page_heading": "PMV Title:       Handling Dangerous Goods (DG) at 3P Problem Solve",
+"width": 80,
+"height": 82,
+"md5": "688f3167eab91ea4e5eb61d632f56daa"
+},
+{
+"id": "S151/p001_img13.jpg",
+"file": "content/media/S151/p001_img13.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/CAN_3P PMV_6 sided Visual Check for Packages.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+311.4,
+205.9,
+363.1,
+259.5
+],
+"caption": "Exceptions: Other Packages 2. DG Sidelined to Problem Solve 3. Check for signs of tampering",
+"page_heading": "PMV Title:            CAN-3P: Six-sided Visual Check for Packages",
+"width": 105,
+"height": 108,
+"md5": "e49c64c4fd857b529d2e642aeaed518d"
+},
+{
+"id": "S151/p001_img14.jpg",
+"file": "content/media/S151/p001_img14.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/CAN_3P PMV_6 sided Visual Check for Packages.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+368.6,
+205.1,
+426.9,
+260.4
+],
+"caption": "Exceptions: Other Packages 2. DG Sidelined to Problem Solve 3. Check for signs of tampering",
+"page_heading": "PMV Title:            CAN-3P: Six-sided Visual Check for Packages",
+"width": 117,
+"height": 111,
+"md5": "60dbf6735d0b85e045797ccb19c029fd"
+},
+{
+"id": "S151/p001_img15.jpg",
+"file": "content/media/S151/p001_img15.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/CAN_3P PMV_6 sided Visual Check for Packages.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+384.6,
+263.4,
+426.0,
+301.4
+],
+"caption": "Packages with DG labels or identified by DG container labels should always be sent to \u201cProblem Solve\u201d unless there is green check mark next to the DG label.",
+"page_heading": "PMV Title:            CAN-3P: Six-sided Visual Check for Packages",
+"width": 84,
+"height": 77,
+"md5": "81558e5a30cd9f21e9233fbcc1001fb6"
+},
+{
+"id": "S153/p001_img06.jpg",
+"file": "content/media/S153/p001_img06.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/G2A ULD Containerization Contingency.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+219.6,
+409.1,
+277.6,
+459.4
+],
+"caption": "Scan the stacking area from step 4 to trickle one package from the ULD into the virtual ULD created above. 9. Print SSP label 10. MERGE Container 11. Scan Barcode ULD 12. Scan Virtual ULD",
+"page_heading": "Air A2G ULD Containerization Contingency - Create   PMV Title:",
+"width": 117,
+"height": 101,
+"md5": "ec565f6eddff291fedfbd27ede4ee97a"
+},
+{
+"id": "S156/p001_img07.jpg",
+"file": "content/media/S156/p001_img07.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_3P G2A ULD Build-up ATR72.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+475.3,
+462.7,
+532.7,
+515.0
+],
+"caption": "",
+"page_heading": "G2A_ULD Build-Up \u2013 ATR72",
+"width": 116,
+"height": 106,
+"md5": "70f995d04130cc7ff0e84503d7ccec4a"
+},
+{
+"id": "S159/p001_img02.jpg",
+"file": "content/media/S159/p001_img02.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_A2G Scanning to Linehauls.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+234.8,
+233.8,
+280.8,
+279.8
+],
+"caption": "Login to Scanner and scan all the ULD to IB_Receive. (Unique to each site and QR Codes are usually at DD)",
+"page_heading": "A2G Scanning to Linehaul     PMV Title:",
+"width": 93,
+"height": 93,
+"md5": "bb84f9bf241d532c736df537b196a720"
+},
+{
+"id": "S161/p001_img07.jpg",
+"file": "content/media/S161/p001_img07.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Build_Up_Process_ULD_AAX_DQF.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+1.3,
+154.1,
+71.8,
+193.3
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 142,
+"height": 79,
+"md5": "96a1361edc29b4c8fad9a15d37cd92a7"
+},
+{
+"id": "S161/p001_img08.jpg",
+"file": "content/media/S161/p001_img08.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Build_Up_Process_ULD_AAX_DQF.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+72.5,
+193.9,
+142.3,
+230.4
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 141,
+"height": 74,
+"md5": "0611e580f6adb920d9888532921e660b"
+},
+{
+"id": "S161/p001_img09.jpg",
+"file": "content/media/S161/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Build_Up_Process_ULD_AAX_DQF.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+2.4,
+193.9,
+71.8,
+230.4
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 140,
+"height": 74,
+"md5": "c82fee42b9fa6562054afaf7acf009d6"
+},
+{
+"id": "S161/p001_img10.jpg",
+"file": "content/media/S161/p001_img10.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_Build_Up_Process_ULD_AAX_DQF.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+72.5,
+153.1,
+142.3,
+193.0
+],
+"caption": "Inspect outside/inside of ULD for missing parts, holes, tears or other unacceptable damages. If the ULD is unserviceable, DO NOT load it! Place a red DAMAGED ULD tag on the front of the container and remove the ULD from service.",
+"page_heading": "PMV Title:    3.0 Build Up Process- AAX\u2019s and DQF\u2019s",
+"width": 141,
+"height": 80,
+"md5": "ff2b91d68c6bd480825f271bbe38138a"
+},
+{
+"id": "S164/p001_img11.jpg",
+"file": "content/media/S164/p001_img11.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_G2A_3P_Smalls+Bagging+OB+to+KHUB.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+21.2,
+176.9,
+86.0,
+226.7
+],
+"caption": "Lead reprints label for IB container using \u201cPrint Label.\u201d If Hazmat/DG notation printed, sideline Gaylord and escalate to ROC; DO NOT LOAD.",
+"page_heading": "G2A_3P_Smalls Bagging OB to KHUB",
+"width": 130,
+"height": 101,
+"md5": "ee7e2392416779a190b1f95c75340673"
+},
+{
+"id": "S164/p001_img15.jpg",
+"file": "content/media/S164/p001_img15.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_G2A_3P_Smalls+Bagging+OB+to+KHUB.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+389.4,
+392.8,
+449.4,
+432.0
+],
+"caption": "Load large box & any polybags with large or odd shaped box to ULD directly. Separate oversize packages such as JM9, Smartpak, Polybags, and Jiffy if size > 14\u201d.",
+"page_heading": "G2A_3P_Smalls Bagging OB to KHUB",
+"width": 121,
+"height": 79,
+"md5": "d355cc821995e58720602d654d33df2c"
+},
+{
+"id": "S165/p001_img08.jpg",
+"file": "content/media/S165/p001_img08.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_G2A_Scanning Container Labels to Aircraft.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+145.7,
+519.6,
+195.1,
+587.7
+],
+"caption": "Scan ULD container SSP label in the pouch to the Aircraft.",
+"page_heading": "Scanning Container Labels to Aircraft",
+"width": 100,
+"height": 137,
+"md5": "d1ac2d247058b8d9954bb5c824c62d8b"
+},
+{
+"id": "S169/p001_img07.jpg",
+"file": "content/media/S169/p001_img07.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/PMV_ULD Containerization \u2013 Create Con tainer option AAX\u2019s, DQF\u2019s, LAY's.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+389.6,
+362.9,
+437.0,
+435.1
+],
+"caption": "Scans Gaylord/Pallet/GoCart SSP labels. This will virtually attach the Gaylord/Pallet/GoCart to the ULD.",
+"page_heading": "ULD Containerization \u2013 Create Container option",
+"width": 95,
+"height": 146,
+"md5": "abd510cbc2f43d0a06bb00de2812363c"
+},
+{
+"id": "S173/p001_img03.jpg",
+"file": "content/media/S173/p001_img03.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/ULD Container Clean PMV.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+324.5,
+234.4,
+410.9,
+271.5
+],
+"caption": "Scan the ULD barcode.",
+"page_heading": "PMV Title:            Air G2A ULD Container Clean \u2013 Clean ULD Virtual Dwells",
+"width": 173,
+"height": 75,
+"md5": "7bd3589d9d228189c122797c0bb01689"
+},
+{
+"id": "S173/p001_img04.jpg",
+"file": "content/media/S173/p001_img04.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/ULD Container Clean PMV.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+497.1,
+228.3,
+533.4,
+278.6
+],
+"caption": "Scan the barcode on the Container Clean Badge.",
+"page_heading": "PMV Title:            Air G2A ULD Container Clean \u2013 Clean ULD Virtual Dwells",
+"width": 73,
+"height": 102,
+"md5": "421a85f299dd6d56c48df9bcbab8e611"
+},
+{
+"id": "S174/p001_img08.jpg",
+"file": "content/media/S174/p001_img08.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/US_3P PMV_6 sided Visual Check for Packages.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+313.0,
+206.0,
+366.5,
+267.3
+],
+"caption": "Exceptions: Other Packages 2. DG Sidelined to Problem Solve",
+"page_heading": "PMV Title:            US-3P: Six-sided Visual Check for Packages",
+"width": 107,
+"height": 124,
+"md5": "068d03f2043400761f05498b2127e95f"
+},
+{
+"id": "S174/p001_img09.jpg",
+"file": "content/media/S174/p001_img09.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/US_3P PMV_6 sided Visual Check for Packages.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+313.0,
+273.3,
+383.7,
+314.1
+],
+"caption": "Packages with DG labels or identified by DG container labels should always be sent to \u201cProblem Solve\u201d.",
+"page_heading": "PMV Title:            US-3P: Six-sided Visual Check for Packages",
+"width": 142,
+"height": 83,
+"md5": "648e52df3be4c9fcdcd95a34fd860a69"
+},
+{
+"id": "S174/p001_img11.jpg",
+"file": "content/media/S174/p001_img11.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/3P Critical Steps/US_3P PMV_6 sided Visual Check for Packages.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+388.8,
+271.7,
+431.6,
+315.2
+],
+"caption": "Packages with DG labels or identified by DG container labels should always be sent to \u201cProblem Solve\u201d.",
+"page_heading": "PMV Title:            US-3P: Six-sided Visual Check for Packages",
+"width": 87,
+"height": 88,
+"md5": "eb1073b7df401ec6082e56917aaf86fa"
+},
+{
+"id": "S188/p297_img04.jpg",
+"file": "content/media/S188/p297_img04.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/Amazon Air 3P Standard Work Manual.pdf",
+"page": 297,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+505.2,
+133.0,
+560.0,
+187.8
+],
+"caption": "Safety Recommendations Exception Handling/Quality Tips A. Strategically place RFID collection containers across the site where seals are removed and collected (trailer yard, dock, etc) B. Empty RFID collection containers as needed and bring to site\u2019s waste processing area",
+"page_heading": "3P: RFID Tag Management \u2013 E-Waste",
+"width": 111,
+"height": 110,
+"md5": "542084e9fe2450e123bf065cf1dfc5f0",
+"section": "\u00a72.27 Waste Management Requirements"
+},
+{
+"id": "S188/p299_img03.jpg",
+"file": "content/media/S188/p299_img03.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/Amazon Air 3P Standard Work Manual.pdf",
+"page": 299,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+504.5,
+63.2,
+561.6,
+120.3
+],
+"caption": "Safety Recommendations Exception Handling/Quality Recommendations A. Refer to the site\u2019s emergency response/action plan, Department of Transportation (DOT) Emergency Response Guidebook, and Carrier GOM to review established procedures to assist the site in preparing for spill event, procedures to fo",
+"page_heading": "PMV Title:                              3P Air Site: On-Aircraft Spill Handling",
+"width": 116,
+"height": 115,
+"md5": "4c6f2173c963e33e73642e5dc5af972f",
+"section": "\u00a72.27 Waste Management Requirements"
+},
+{
+"id": "S188/p309_img04.jpg",
+"file": "content/media/S188/p309_img04.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/Amazon Air 3P Standard Work Manual.pdf",
+"page": 309,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+171.8,
+483.0,
+235.5,
+534.1
+],
+"caption": "8-bay ring scanner charging cradle",
+"page_heading": "3.2 Damaged Equipment and New Equipment",
+"width": 128,
+"height": 103,
+"md5": "93b3a761217d5f253bf06e8a5bf183be",
+"section": "\u00a73.2 Damaged Equipment and New Equipment"
+},
+{
+"id": "S188/p364_img04.jpg",
+"file": "content/media/S188/p364_img04.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/Amazon Air 3P Standard Work Manual.pdf",
+"page": 364,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+492.8,
+122.1,
+549.4,
+177.6
+],
+"caption": "",
+"page_heading": "364 | P a g e",
+"width": 114,
+"height": 112,
+"md5": "9c1cd20f774ce445a8eaf25c32b9e6a3",
+"section": "\u00a73.8 Sort Assist Mobile (SAM) Operations"
+},
+{
+"id": "S188/p373_img07.jpg",
+"file": "content/media/S188/p373_img07.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/Amazon Air 3P Standard Work Manual.pdf",
+"page": 373,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+509.2,
+540.7,
+549.7,
+580.3
+],
+"caption": "Repeat Steps 2-7 for additional packages. Repeat Step 3-7 for your second package.",
+"page_heading": "PMV Title:                                                   Sort Assist Mobile (SAM) Container Builder",
+"width": 82,
+"height": 80,
+"md5": "39b937af80ee07606862719bcc9a42ac",
+"section": "\u00a73.8 Sort Assist Mobile (SAM) Operations"
+},
+{
+"id": "S188/p476_img07.jpg",
+"file": "content/media/S188/p476_img07.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/Amazon Air 3P Standard Work Manual.pdf",
+"page": 476,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+454.9,
+302.9,
+550.8,
+339.2
+],
+"caption": "",
+"page_heading": "5.  Inspect all    Inspect all double stud",
+"width": 193,
+"height": 74,
+"md5": "1ebf8fa32be6891405ff8bbefd7bb5f8",
+"section": "\u00a75.1 Cargo Handling Activities"
+},
+{
+"id": "S198/p001_img07.jpg",
+"file": "content/media/S198/p001_img07.jpg",
+"source": "3P Gateway Vendor Documents/Standard Work/Sort Assist Mobile (SAM)/3P_SAM Container Builder Trickle.pdf",
+"page": 1,
+"kind": "embedded_image",
+"recurring_logo_or_header": false,
+"bbox": [
+350.7,
+568.3,
+398.7,
+612.5
+],
+"caption": "",
+"page_heading": "PMV Title:                                    Sort Assist Mobile (SAM) Container Builder",
+"width": 97,
+"height": 90,
+"md5": "6281cf6613634e16c90fd6357958913d"
+}
+]

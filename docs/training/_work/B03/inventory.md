@@ -1,0 +1,284 @@
+# Batch B03 — Inventory
+
+## S028 — 3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/SABLE_how_to_download_install_v4_NA.pdf
+- **Type:** PDF
+- **Pages:** 2
+- **Covers:** A "FLY Load Planner" instruction sheet for downloading and installing the SABLE Standalone client on a Windows PC. Lists requirements (Windows PC, admin privileges or IT support, correct installer) and five numbered steps (step 2 is missing from the numbering). The page image shows the Fly portal "FlyLP" tab with "SABLE Download Links" ("Sable Thin 5.2.5-10951", "Sable Stand Alone 5.2.5-10951 64bit") — image only, not in text.
+- **Procedures / tasks / topics:**
+  - SABLE Standalone Installer (p. 1–2) — download from Fly portal link, run installer (it "will both remove the old client and install the new client"), test launch.
+  - Requirements (p. 1) — "Windows PC"; "Administrative privileges to install SABLE on your PC, or your IT team support."
+- **Numbers, limits, times, thresholds:**
+  - "Click the link to the Stand Alone 64-bit installer to download" (p. 1)
+  - Version shown only in screenshot (not in text): "Sable Stand Alone 5.2.5-10951 64bit" (p. 1, image) — not machine-quotable.
+- **Safety-related content:** None found.
+- **Positions / roles named:**
+  - IT teams — audience for install steps — "This document is for providing users and IT teams the steps needed to uninstall and install" (p. 1)
+  - Your FLY Load Planner Team — author/sign-off — "Your FLY Load Planner Team" (p. 2)
+  - Who performs the install at the gateway: Not stated – ask (only "users" with "admin priviledges" or "your IT team support").
+- **Forms, logs, labels, checklists, systems referenced:** "SABLE Stand Alone" / "Amazon SABLE Standalone client" (p. 1); link "https://fly-portal.air.a2z.com/loadplanning?tab=loadplanning" (p. 1); Windows pop-up buttons "MORE INFO", "Run Anyway" (p. 1).
+- **Version / date info:** Filename "v4_NA". No date printed in text.
+- **Notes for conflicts:** S033 says "stand-alone client should only be used in case of" THIN failure and "Ensure stand-alone client updated daily." S028 gives no restriction on when to use Standalone. Not a direct conflict; worth pairing in training.
+
+## S029 — 3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Flagging Codes Easy Access V2.xlsx
+- **Type:** Excel
+- **Pages:** 2 sheets ("Generator" visible; "PtoP Flights" veryHidden — lookup lists)
+- **Covers:** A "FLAGGING GENERATOR" sheet: user fills coloured cells and the sheet builds a ULD flagging rule for hub, P2P, USPS, Project UV, Air Vaccine and "OTHER ULD FLAG" cases (empty, damaged, nets, straps, bags, FAK, COMAT). Includes "Flagging Cosniderations" definitions (PURE, MIXED, NEXT PURE, NEXT MIX, SMALLS). The hidden sheet lists drop-down values: gateway codes, delivery station codes, load types and ULD types.
+- **Procedures / tasks / topics:**
+  - FLAGGING GENERATOR (Generator!B1–B2) — "*Fill up the colored cell to populate the flagging codes"
+  - HUB DESTINATION-KHUB/KCVG/KILN (Generator!B4) — hub flag example "KJFK/" (F5)
+  - P2P FLIGHTS (Generator!B7) — example "KONT/KSBD / KATL  MIX" (F8)
+  - Project UV UN3373 → "/UV/" (Generator!B9/F9); Air Vaccine UN1845 → "ICE//VAX/" (Generator!B10/F10)
+  - USPS Cargo → "KHUB/USPS" (Generator!B13/E13)
+  - OTHER ULD FLAG table (Generator!B15–E31): Vacant Deck Position "/VOID"; Empty AAX, DQF, LAY "/EMPTY/ELD"; Empty PAG/PAJ "/STACK/EIC"; Damaged PAG/PAJ "/STACK/DAMAGED/EIC"; Damaged AAX, DQF, or LAY "/DAMAGED"; Damaged AAX, DQF, or LAY on a PAG/PAJ "/DAMAGED/EIC"; PAJ Nets "/SUPPLIES/PAJNETS"; PKC Nets "/SUPPLIES/PKCNETS"; Damaged PKC Nets "/PKCNETS/DAMAGED"; Damaged PAJ Nets "/PAJ/DAMAGED"; Straps "/SUPPLIES/STRAPS"; Blue Bags "/SUPPLIES/BLUEBAGS"; Clear (Infinity) Bags "/SUPPLIES/CLEARBAGS"; Multiple Supply Types Together "/SUPPLIES/"; Fly Away Kit "/FAK/"; COMAT "/COMAT/"
+  - Flagging Cosniderations (Generator!B33–C41) — definitions of ULD Final Destination = / ≠ Flight Destination, PURE, MIXED, NEXT PURE, NEXT MIX, Add SMALLS, HUB mixed. Cell C41 is cut off: "KILN MIX or KCVG MIX should " (incomplete).
+- **Numbers, limits, times, thresholds:**
+  - "If ULD ≥90% of the packages are in blue/clear bags" (Generator!C40)
+  - "Project UV UN3373" (Generator!B9); "Air Vaccine UN1845" (Generator!B10)
+- **Safety-related content:**
+  - ⚠ SAFETY: "Project UV UN3373" (Generator!B9) — UN number; the file does not explain it.
+  - ⚠ SAFETY: "Air Vaccine UN1845" (Generator!B10) — flag "ICE//VAX/"; UN number not explained in file.
+- **Positions / roles named:** None. Who fills the generator: Not stated – ask.
+- **Forms, logs, labels, checklists, systems referenced:** FLAGGING GENERATOR (Generator!B1); hidden lists "PtoP Flights" sheet: DESTGW codes (e.g. KCVGHUB, KILNHUB, KHUB, TJSJ, PHOG, PHNL ... KSBD), delivery station codes (BDL1 ... ZSE2, ~220 codes), HUB LOAD TYPE (MIX PTP, MIX LTR, MIX BOX, MIX JM9, PTP, LTR, BOX, JM9), P2P LOAD TYPE (MIX, NEXT, NEXT MIX, SMALLS, MIX SMALLS, NDA  SMALLS, NDA MIX SMALLS), ULD TYPE (PAG, PAJ, DQF, AAX) (PtoP Flights!B1–Q223).
+- **Version / date info:** "V2" in filename only. No date.
+- **Notes for conflicts:**
+  - Damaged PAJ nets: S029 "/PAJ/DAMAGED" (Generator!E25) vs S032 "PAJNETS/DAMAGED" (Other!D14) and S031/S154 "PAJNETS/DAMAGED".
+  - Damaged AAX on PAG/PAJ: S029 "/DAMAGED/EIC" (Generator!E21) vs S032 "DAMAGED/AAX" (Other!D11).
+  - Empty AAX/DQF/LAY: S029 "/EMPTY/ELD" (Generator!E17) vs S030 checklist "Use of EMPTY instead of" EMPTY/ELD (p. 1).
+  - Multiple supplies: S029 "/SUPPLIES/" (Generator!E29) vs S032 "SUPPLIES/NETS/STRAPS" (Other!D18).
+  - Vaccine: S029 "ICE//VAX/" vs S032 "*ICE //AMZ/Final GW Destination/VAX/ONL/ Origin GW Destination X" (Point to Point Flights!D37) — S032 still includes //AMZ and ONL which S030 says to remove.
+
+## S030 — 3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Flagging Rule Checklist.docx
+- **Type:** Word (rendered to PDF for page numbers)
+- **Pages:** 1
+- **Covers:** "Simplified Flagging Rule Checklist" — seven bullets telling users what to change from the old flagging format (remove //AMZ, position, origin site; use "Smalls" not "LTR"; leave pure blank; use EMPTY; optional generator/barcode). Includes a screenshot of a flight (ATN3492 KJFK-KPHX, 10/27/2021) with flags "KPHX/DPX7". Extracted text is jumbled because of the two-column layout; check page image.
+- **Procedures / tasks / topics:**
+  - Simplified Flagging Rule Checklist (p. 1) — bullets (as seen on page image): Remove of //AMZ; Remove Position on the Flag; Remove Origin Site; Use of Amazon verbiage: Ex. Smalls instead of LTR; If Pure, leave it blank (DO NOT put PURE or ONL) Ex: KPHX/KLAL; Use of EMPTY instead of EMPTY/ELD; (Optional) Use of Flagging Rule Generator and/or Barcode.
+- **Numbers, limits, times, thresholds:** None found (screenshot only: tare 506, weights — image, not text).
+- **Safety-related content:** None found.
+- **Positions / roles named:** None. Not stated – ask (who applies the checklist).
+- **Forms, logs, labels, checklists, systems referenced:** "Flagging Rule" checklist; "Generator and/or Barcode" (p. 1) — i.e. Flagging Rule Generator (see S029).
+- **Version / date info:** None printed (screenshot shows "10/27/2021" — image only).
+- **Notes for conflicts:**
+  - S030 "Remove of //AMZ" (p. 1) vs S154 "ALL ULDS must be flagged beginning with \"//AMZ\"" (p. 7) and "No exceptions." (p. 7).
+  - S030 says if pure do not put "PURE or ONL" vs S154 "//AMZ Final GW Destination/Delivery Stn 1 ONL" (p. 7) and S032 Project UV/Air Vaccine rows that still contain "ONL".
+  - S030 "Use of Amazon verbiage: Ex. Smalls" vs S031/S032 Remark wording "list \"LTR\" in the \"Remark\" section" while the flag examples use "SMALLS".
+  - S030 "Use of EMPTY instead of" EMPTY/ELD vs S029 "/EMPTY/ELD", S031/S032 flagging column "EMPTY/ELD" (example column says "Flag:  EMPTY"), S154 "//AMZ EMPTY/ELD".
+
+## S031 — 3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Guidelines.pdf
+- **Type:** PDF
+- **Pages:** 4 (p. 3 is OCR of an image; p. 4 is blank)
+- **Covers:** Printable "simplified" ULD flagging rules (no //AMZ): Point-to-Point flights (final GW destination, pure/mixed, NEXT/NDA, LTR/SMALLS), USPS cargo, Hub flights to CVG and ILN (CVGHUB/ILNHUB, PTP), and Other (VOID, empty, damaged, supplies, FAK, COMAT). Same content as S032 spreadsheet in PDF form (without Project UV / Air Vaccine rows).
+- **Procedures / tasks / topics:**
+  - POINT TO POINT FLIGHTS ULD FLAGGING RULES (p. 1) — "List the Final Gateway Destination where the ULD will be \"broken down\" (and sorted if it is mixed)"
+  - ULD'S FINAL GW DESTINATION = / ≠ FLIGHT DESTINATION (p. 1) — flag "Final GW Destination/"; pass-through ("cross docked") explanation.
+  - PURE (ONL) / MIXED (MIX) ULD Contents (p. 1)
+  - NEXT (aka (NDA)) ULD (p. 1) — "NEXT", "NEXT MIX"; overflow to SI Field.
+  - BLUE BAGS OR CLEAR (INFINITY) BAGS (LTR) (p. 1, p. 2) — SMALLS / LTR.
+  - USPS CARGO ULD FLAGGING RULES (p. 1) — "Final GW Destination/USPS"
+  - HUB FLIGHTS TO CVG AND ILN ULD FLAGGING RULES (p. 2) — CVGHUB/, ILNHUB/, PTP rules.
+  - OTHER ULD FLAGGING RULES (p. 3, OCR) — VOID, EMPTY/ELD, STACK/EIC (Pallet Stack info), STACK/DAMAGED/EIC, DAMAGED, DAMAGED/AAX, SUPPLIES/..., PAJNETS/DAMAGED, FAK, COMAT with SI Field entries.
+- **Numbers, limits, times, thresholds:**
+  - "When applicable, add \"LTR\" (if ULD ≥ 90% bags)" (p. 1)
+  - "If ≥ 90% of the packages in the ULD are in blue/clear bags (aka \"Letters\"" (p. 1)
+  - "❸ When applicable, add \"LTR\" (if ULD ≥ 90% bags)" (p. 2)
+  - "Enter \"VOID\" in place of the ULD Serial Number and \"0\" in all other required fields. Leave \"Remark\" section blank." (p. 3) (OCR)
+- **Safety-related content:** None found.
+- **Positions / roles named:**
+  - origin GW — only adds PTP — "***\"PTP\" should only be added to the \"remark\" section by the origin GW that's sending the ULD to" (p. 2)
+  - HUB — does not include PTP when forwarding — "When the HUB sends the ULD to the Final GW Destination, \"PTP\" should NOT be included" (p. 2)
+  - No job title given for who enters flags: Not stated – ask.
+- **Forms, logs, labels, checklists, systems referenced:** "Remark" section (p. 1–3); "SI Field" (p. 1, p. 3); "SSP Container Labels in the ULD" Pouch (p. 2); "Pallet Stack" info (p. 3, OCR); "Terminal Handling Service for USPS" (p. 1).
+- **Version / date info:** None printed.
+- **Notes for conflicts:**
+  - Example inconsistency inside file: PURE flag example "Flag: SMF/DSF3" (p. 1) uses 3-letter code while other examples use "KSMF".
+  - LTR vs SMALLS: rule text "list \"LTR\" in the \"Remark\" section" (p. 1) but P2P flags use "SMALLS"; hub section uses "LTR PTP" (p. 2).
+  - See S029 notes (damaged PAJ nets, damaged AAX on PAG/PAJ).
+  - S154 (older?) has the same tables with "//AMZ" prefix and "ONL".
+
+## S032 — 3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/Simplified Flagging Rules/Procedure ULD Flagging Rules.xlsx
+- **Type:** Excel
+- **Pages:** 3 sheets ("Point to Point Flights", "CVG Hub ILN Hub Flights", "Other (Empty Comat Damaged etc)")
+- **Covers:** Spreadsheet version of the simplified ULD flagging rules: P2P flights, NEXT/NDA, LTR/SMALLS, USPS cargo, Project UV (UN3373), Air Vaccine (UN1845), hub flights to CVG/ILN with PTP, and Other (VOID, empty, damaged, nets, straps, bags, FAK, COMAT).
+- **Procedures / tasks / topics:**
+  - POINT TO POINT FLIGHTS ULD FLAGGING RULES (Point to Point Flights!A1–E22)
+  - USPS CARGO ULD FLAGGING RULES (Point to Point Flights!A24–E27)
+  - Project UV ULD FLAGGING RULES (Point to Point Flights!A29–E32) — "Final GW Destination/UV/ONL/ORG Origin GW Destination X"; example "KILN/UV/ SEA10"
+  - Air Vaccine ULD FLAGGING RULES (Point to Point Flights!A34–E37) — "*ICE //AMZ/Final GW Destination/VAX/ONL/ Origin GW Destination X"; example "ICE / KSEA/VAX/KILN 10"
+  - HUB FLIGHTS TO CVG AND ILN ULD FLAGGING RULES (CVG Hub ILN Hub Flights!A1–E12)
+  - OTHER ULD FLAGGING RULES (Other!A1–F20)
+- **Numbers, limits, times, thresholds:**
+  - "When applicable, add \"LTR\" (if ULD ≥ 90% bags)" (Point to Point Flights!C16; CVG Hub ILN Hub Flights!C8)
+  - "If ≥ 90% of the packages in the ULD are in blue/clear bags" (Point to Point Flights!C18)
+  - "**Where X is the number of UV packages" (Point to Point Flights!D32)
+  - "**Where X is the number of vaccine boxes" (Point to Point Flights!D37)
+  - "Enter \"VOID\" in place of the ULD Serial Number and \"0\" in all other required fields." (Other!D4)
+- **Safety-related content:**
+  - ⚠ SAFETY: "Project UV / UN3373" (Point to Point Flights!C32) — UN number, not explained in file.
+  - ⚠ SAFETY: "Air Vaccine / UN1845" (Point to Point Flights!C37) — flag begins "*ICE"; not explained in file.
+- **Positions / roles named:**
+  - origin GW — "***\"PTP\" should only be added to the \"remark\" section by the origin GW that's sending the ULD to the HUB." (CVG Hub ILN Hub Flights!D5)
+  - HUB — "When the HUB sends the ULD to the Final GW Destination, \"PTP\" should NOT be included in the \"Remark\" section." (CVG Hub ILN Hub Flights!D5)
+  - KSEA / CVG Hub as remark enterers in examples — "Remark Entered by KSEA:" / "Remark Entered by CVG Hub:" (CVG Hub ILN Hub Flights!E5)
+  - Otherwise who flags: Not stated – ask.
+- **Forms, logs, labels, checklists, systems referenced:** "Remark" section; "SI Field"; "SSP Container Labels in the ULD Pouch" (CVG Hub ILN Hub Flights!C4); "Pallet Stack" Info (Other!E6); "Terminal Handling Service for USPS" (Point to Point Flights!E27).
+- **Version / date info:** None.
+- **Notes for conflicts:**
+  - Air Vaccine heading row says "Project UV" (Point to Point Flights!C35) under "Air Vaccine ULD FLAGGING RULES" — copy error.
+  - Project UV / Air Vaccine rows keep "ONL" and "//AMZ" vs S030 checklist (remove //AMZ, don't put ONL) and vs S029 generator ("/UV/", "ICE//VAX/").
+  - PKC nets flagging column "SUPPLIES/PKCJNETS" (Other!D13) vs example "SUPPLIES/PKCNETS" (Other!F13) — typo inside file (same in S031, S154).
+  - Damaged nets: S032 "PAJNETS/DAMAGED" vs S029 "/PAJ/DAMAGED" and "/PKCNETS/DAMAGED".
+
+## S033 — 3P Gateway Vendor Documents/Amazon SABLE (Load Planning Resources)/sableSupportFlyerv6.pdf
+- **Type:** PDF
+- **Pages:** 1
+- **Covers:** "Load Planning User Guidance & Troubleshooting" flyer: use the THIN SABLE client, carrier codes, printer setup; who to call for load-planning questions (air carriers) versus SABLE software technical issues (SABLE line / IT / RIVER ticket).
+- **Procedures / tasks / topics:**
+  - Load Planning User Guidance (p. 1) — three rules (THIN client, three-letter carrier code, printers set up).
+  - Load planning issue escalation to air carrier (p. 1) — phone/email by carrier.
+  - SABLE technical issue (p. 1) — call SABLE line, chat with IT, or cut SABLE ticket through RIVER.
+- **Numbers, limits, times, thresholds:**
+  - "Ensure stand-alone client updated daily." (p. 1)
+  - "Use the three letter carrier code (GTI, ATN, ABX, SCX, HAL)" (p. 1)
+  - "ATI/ABX: (937) 366-5810 (option 2)" (p. 1)
+  - "Atlas: (914) 701-8677" (p. 1)
+  - "- call 877-252-2648 with your username + gateway" (p. 1)
+- **Safety-related content:**
+  - ⚠ SAFETY: "Are you receiving an error due to any weight, CG," (p. 1) — continues "position limitation, dangerous goods code (IMP), etc?" → contact air carrier.
+- **Positions / roles named:**
+  - air carrier — gives load-planning support — "Please reach out to the air carrier for support (a ticket will not be provided for issues related to load planning how-to):" (p. 1)
+  - SABLE line associates — intake issues / reset passwords only — "SABLE line associates are only authorized" (p. 1) ... "to intake issues and reset passwords. They cannot provide load planning instruction or guidance." (p. 1)
+  - Air carriers — "Air carriers must be contacted for such guidance.)" (p. 1)
+  - IT — "chat with IT at https://it-help.amazon.com" (p. 1)
+  - Who at gateway does the load planning / contacts: Not stated – ask.
+- **Forms, logs, labels, checklists, systems referenced:** SABLE (Amazon instance), "THIN client", "stand-alone client" (p. 1); "ACLP (blue badge)" (p. 1); "RIVER (river.amazon.com)" (p. 1); "https://it-help.amazon.com" (p. 1); "gateway_sable_support@suncountry.com" (p. 1).
+- **Version / date info:** "5-29-24" (p. 1); filename "v6".
+- **Notes for conflicts:** Carrier codes listed "(GTI, ATN, ABX, SCX, HAL)" while contacts list "ATI/ABX", "Atlas", "Sun Country", "Hawaiian" — mapping of names to codes not given in file.
+
+## S154 — 3P Gateway Vendor Documents/Standard Work/3P Critical Steps/Guide_Flight Monitoring and Load Planning.docx
+- **Type:** Word (rendered to PDF for page numbers)
+- **Pages:** 9
+- **Covers:** "FLIGHT MONITORING AND LOAD PLANNING GUIDE" for gateways: access to the Flight monitoring and Load Plan Viewer application, arriving/departing flight views, understanding the LDM (owner codes, ULD serial numbers, remarks), the standard load planning process (scale operator, tug driver, Load Plan Verifier), site set-up tips (Universal ULD Placard, scanning SSP labels to a "Scale" resource barcode, removing old labels), and the full ULD flagging rules in the older "//AMZ" format. Screenshots referenced in the text are not present in the extracted file (no media folder).
+- **Procedures / tasks / topics:**
+  - Access (p. 1) — 3P GWs request access via RGM; email + site per user; first login password reset.
+  - Stuck or unsure of what to do? (p. 1) — contact NCC for schedule change, diversion, unfamiliar situation.
+  - Forgot Password? (p. 1) — resend on website + verification code, or RGM resets.
+  - ARRIVING FLIGHTS (p. 2) — click 'Designation' column to view load plan; print Ctrl+P / Command+P; NCC if no load plan.
+  - DEPARTING FLIGHTS (p. 3) — scroll down dashboard for departing schedule.
+  - UNDERSTANDING LDM (p. 4) — Owner Codes; ULD Serial Numbers; Remarks (ULD Flagging Information).
+  - STANDARD LOAD PLANNING PROCESS (p. 4) — Scale Operator Process (Scale Log, ULD Placard); Staging ULD Strings on Ramp; Load Planning and Load Plan Verification Process (3 steps).
+  - SETTING YOUR SITE UP FOR SUCCESS (p. 4–6) — 1. Universal ULD Placard; 2. Scanning SSP Container Label to a "Scale" General Area Resource Barcode; 3. Ensure Old SSP Container Labels are Removed; 4. Ensure Scale Operator Looks at Each Individual SSP Container Label.
+  - What have other Gateway sites had success with? (p. 6)
+  - ULD FLAGGING RULES (p. 6–9) — Point to Point (p. 7), USPS (p. 7), Hub flights to CVG and ILN (p. 8), Other (p. 9); all flags begin "//AMZ".
+- **Numbers, limits, times, thresholds:**
+  - "If load plan is not available 30 minutes after a flight has departed from the Origin" (p. 2)
+  - "There are three owner codes: AMZ, FF, or JG" (p. 4)
+  - "(3 letters)   (4-5 digits)  (2-3 letters)" (p. 4) — ULD Type / Serial number / Owner code format.
+  - "PAGs are entered as PAG10184AMZ" (p. 4)
+  - "So PAG10184AMZ was entered as PAG0184AMZ (the first digit of the ULD ID, “1”, was dropped)" (p. 4)
+  - "❺ When applicable, add \"LTR\" (if ULD ≥ 90% bags)" (p. 7)
+  - "❸When applicable, add \"LTR\" (if ULD ≥ 90% bags)" (p. 8)
+  - "Enter \"VOID\" in place of the ULD Serial Number and \"0\" in all other required fields. Leave \"Remark\" section blank." (p. 9)
+- **Safety-related content:**
+  - ⚠ SAFETY: "Immediately after the ULD is staged and locked into its position, the Load Plan Verifier must:" (p. 4) — verification of ULD serial number, destination and weight against placard (weight & balance data accuracy).
+- **Positions / roles named:**
+  - BB sites — have SSO access — "All BB sites have Single Sign On (SSO) access to Flight monitoring and Load Plan Viewer application." (p. 1)
+  - 3P GWs — request access from RGM — "3P GWs should contact Regional General Manager (RGM) to gain access to Flight monitoring and Load Plan Viewer." (p. 1)
+  - RGM / Regional General Manager — manages access, issues credentials, resets passwords — "RGM will respond with assigned username and" (p. 1); "you can reach out to the RGM" (p. 1)
+  - Amazon Air Network Command and Control (NCC) — gives instructions on schedule change/diversion/missing load plan — "reach out to the Amazon Air" (p. 1); "gateway reach out to the Amazon Air Network Command and Control (NCC) for instructions." (p. 2)
+  - Scale operator — records scale log, fills ULD placard, scans SSP labels, reads every label — "Scale Log: Scale operator records the ULD ID, the weight, the flight, and destination node of the containers" (p. 4); "ULD Placard: a ULD Placard is filled out by the scale operator and is placed in the ULD pouch." (p. 4)
+  - tug driver — moves ULD strings to ramp staging — "The tug driver moves the string of ULDs from the scale to the staging area on the ramp." (p. 4)
+  - Load Plan Verifier — inside aircraft, records serial/destination/weight — "The Load Plan Verifier should be staged inside the aircraft and should NOT have a copy of the original load plan." (p. 4)
+  - Load Planners — "Load Planners should complete all Sable entries as part of their flight, not Admins." (p. 6)
+  - Admins — should not do Sable entries (same quote, p. 6)
+  - Air ACES / Process Engineer / airaces@amazon.com — help with resource barcodes and electronic scale log — "Contact Air ACES or the Process" (p. 5)
+  - origin GW / HUB — PTP rule (p. 8)
+  - Unassigned: Arriving flights load plan printing (p. 2); Departing flights review (p. 3); ULD flagging entry (p. 7–9) — Not stated – ask (other than "Load Planners should complete all Sable entries", p. 6).
+- **Forms, logs, labels, checklists, systems referenced:** Flight monitoring and Load Plan Viewer (p. 1); "Inbound Load Plan Viewer" (p. 4); Wiki resource (p. 1); Sharepoint (p. 1); LDM (p. 3–4); Scale Log / "sale log" [typo] (p. 4); ULD Placard; Universal ULD Placard (p. 4–5); SSP container labels; "Scale" General Area Resource barcode (p. 5); hand scanner "Flow mode" (p. 5); Google Docs version of the scale log (p. 6); Sable client (p. 6); "Printable Version_ULD Flagging Rules" (p. 6); NMIV (previous system, p. 4); SI Field; "Pallet Stack" Info (p. 9); NEP (p. 5, undefined).
+- **Version / date info:** None printed.
+- **Notes for conflicts:**
+  - Flag prefix: S154 "ALL ULDS must be flagged beginning with \"//AMZ\"" (p. 7) vs S030 "Remove of //AMZ" (p. 1) and S031/S032 simplified flags without //AMZ.
+  - ONL: S154 "//AMZ Final GW Destination/Delivery Stn 1 ONL" (p. 7) vs S030 "(DO NOT put" PURE or ONL (p. 1 image) and S031 PURE flag "Final GW Destination/Delivery Stn 1" (p. 1).
+  - LTR: S154 "ONL LTR" / "NEXTMIX LTR" (p. 7) vs S031 "SMALLS" flags (p. 1).
+  - Scale log ownership vs S186: S154 has the scale operator recording a paper/Google scale log; S186 replaces this with DSL (Digital Scale Log).
+
+## S155 — 3P Gateway Vendor Documents/Standard Work/3P Critical Steps/LH Estimation from VISTA_final v3.xlsm
+- **Type:** Excel (macro-enabled)
+- **Pages:** 3 sheets ("Instructions", "Summary" empty, "VISTA_Data" — data area, no text extracted)
+- **Covers:** Instructions for a macro tool that estimates linehauls (LHs) needed for an inbound flight from VISTA container data, to compare against scheduled outbound LHs and decide on Ad Hocs. Version 1.2 uses target cube 1350 for a 53' trailer and 550 for a box truck. An embedded image shows a sample summary (sfName, cube volume, packages, cube/packages, LH Estimation, LH Recommendation, Box Truck Recommendation).
+- **Procedures / tasks / topics:**
+  - LH estimation steps (Instructions!A9–B21) — Step 1 Delete All Content; Step 2 download VISTA "Container Count" Excel; Step 3 paste at A1; Step 4 create summary; optional Step 5 multiple flights to same CPT.
+- **Numbers, limits, times, thresholds:**
+  - "USE THIS TOOL 2 HOURS BEFORE THE FLIGHT LANDS" (Instructions!B5)
+  - "Box Trucks likely only scheduled for lanes when less than 1 53ft LH is required." (Instructions!B3)
+  - "If you are sending all 100% volume coming on the flight in Go carts, use the other excel file named \"LH Estimation from VISTA_final_Gocarts\"" (Instructions!B6)
+  - "(Ex, if FLIGHT 1 Vista Data ended at Row 100, paste FLIGHT 2 data from 101)" (Instructions!B25)
+  - "This version uses Target LH Cube : 1350 for 53' and 550 cube for BoxTruck" (Instructions!B27)
+- **Safety-related content:** None found.
+- **Positions / roles named:** None. Who runs the tool: Not stated – ask.
+- **Forms, logs, labels, checklists, systems referenced:** VISTA; "Amazon Logistics Tool" (Instructions!B11); "Container Count" column; "VISTA_Container_Inbound_...." file; sheets "VISTA_Data", "Summary"; buttons "Delete All Content", "Press button to create summary"; other file "LH Estimation from VISTA_final_Gocarts" (not in batch).
+- **Version / date info:** "Version 1.2" (Instructions!A27); filename "final v3".
+- **Notes for conflicts:** Older version of S193 (see S193). S155 target cube "1350 for 53'" vs S193 "Full Gocarts | 1400" (visible) and hidden "Full Gocarts | 1300", "Hybrid/Partial Gocarts | 1200". S155 Step 2 uses "Container Count" column/"VISTA_Container_Inbound_" file; S193 uses "Remaining Packages" and "Total" column/"VISTA_InboundLoad_PkgDist_" file.
+
+## S193 — 3P Gateway Vendor Documents/Standard Work/LH Estimation from Vista_Final_JUN2025.xlsm
+- **Type:** Excel (macro-enabled)
+- **Pages:** 4 sheets ("Instructions", "Sheet1" hidden, "Summary" empty, "VISTA_Data")
+- **Covers:** June 2025 version of the LH estimation tool. Adds Step 1: choose whether the site has launched go carts fully or hybrid/partial; cube per trailer depends on that choice. Then delete content, download VISTA package distribution data, paste, create summary. Same sample-summary image as S155.
+- **Procedures / tasks / topics:**
+  - LH estimation steps (Instructions!A9–B28) — Step 1 type of site; Step 2 Delete All Content; Step 3 VISTA download ("Remaining Packages" and "Total" column); Step 4 paste at A1; Step 5 create summary; optional Step 6 multiple flights to same CPT.
+- **Numbers, limits, times, thresholds:**
+  - "USE THIS TOOL 2 HOURS BEFORE THE FLIGHT LANDS" (Instructions!B5)
+  - "Box Trucks likely only scheduled for lanes when less than 1 53ft LH is required." (Instructions!B3)
+  - "Full Gocarts | D10: 1400" — Instructions!C10 "Full Gocarts", D10 "1400" (Cube/Trailer)
+  - Hidden Sheet1!A1/B1 "Full Gocarts" = "1300"; Sheet1!A2/B2 "Hybrid/Partial Gocarts" = "1200"
+  - "(Ex, if FLIGHT 1 Vista Data ended at Row 100, paste FLIGHT 2 data from 101)" (Instructions!B28)
+- **Safety-related content:** None found.
+- **Positions / roles named:** None. Not stated – ask.
+- **Forms, logs, labels, checklists, systems referenced:** VISTA; "Amazon Logistics Tool"; "VISTA_InboundLoad_PkgDist_...." file; sheets VISTA_Data, Summary, Sheet1; drop-down "Type of site".
+- **Version / date info:** "JUN2025" in filename. No version number on sheet.
+- **Notes for conflicts:**
+  - Inside file: visible "Full Gocarts" cube 1400 (Instructions!D10) vs hidden lookup "Full Gocarts" 1300 (Sheet1!B1). Which the macro uses is not shown.
+  - vs S155: S155 "Target LH Cube : 1350 for 53' and 550 cube for BoxTruck" (Instructions!B27). S193 gives no box truck cube.
+  - Step 6 text still says "follow STEP 1, STEP 2 and Step 3 for FLIGHT 1 ... For FLIGHT 2 VISTA download, do STEP 2, STEP 3" (Instructions!B28) — numbering carried over from S155 although steps were renumbered (download is now Step 3, paste Step 4).
+
+## S191 — 3P Gateway Vendor Documents/Standard Work/Contrails - ULD Instruction and Grading Flow.pdf
+- **Type:** PDF (single image page; text is OCR — all items below are (OCR) and were read against the page image)
+- **Pages:** 1
+- **Covers:** "Contrails - ULD Instruction and Grading Flow" dated 2022/10/28. Shows a table of ULD instruction distribution blocks (Block 1–4) with times for gateway coordination, freeze, finalize/email and flight block, a flow from instruction distribution to gateways ("6 Hour Flow from Instruction Distro to Gateways to Start of Block"), and a ULD grading / gateway reply flow (LDM submission SLA, CMT review, gateway justification/5Y's/mediation).
+- **Procedures / tasks / topics:**
+  - ULD Instructions Distribution & Coordination (p. 1) (OCR) — table (from image): Block 1 bulletin Nov 11 13:00L, gateway coordination 18-22z / 13-17 ET, frozen 22z / 17 ET, finalized & email distributed 23z / 18 ET, flight block 00z / 19 ET; Block 2 Nov 11 19:00L, 00-04z / 20-23 ET, 04z / 23 ET, 05z / 00 ET, 06z / 01 ET; Block 3 Nov 12 01:00L, 06-10z / 02-05 ET, 10z / 05 ET, 11z / 06 ET, 12z / 07 ET; Block 4 Nov 12 07:00L, 12-16z / 08-11 ET, 16z / 11 ET, 17z / 12 ET, 18z / 13 EST.
+  - Flow (image): Distro Block 1 - ULD Instruction via Contrails @ 18z → 18-22z In Contrails - Gateway Acknowledge ULD Instruction / Request for Instruction Modification → 22z Gateway ULD Instructions Modification in Contrails is Frozen → 23z Finalized ULD Instructions Emailed to Gateways Email Distribution List → Block 1 - Flight Block 00z - 05:59z → Gateway Shipset Modification Request via Chime / Email that Must be Acknowledged by CMT. Contrails Instruction will be created/modified.
+  - ULD Grading and Gateway Reply (Justification, 5Y's & Mediation) Flow (p. 1) (OCR) — Flight Departure → 3P LDM Submission SLA +30 min of ADT → CMT Review of Failed Flight LDM Submission +2hr of ADT → Up to +24 hrs of Flight ADT for Gateway Justification or 5Y's & Mediation.
+- **Numbers, limits, times, thresholds:** (all OCR; OCR text is garbled — quotes are copied from the OCR text, check image)
+  - "3P LDM Submission SLA +30 min of" (p. 1) (OCR) — image: "+30 min of ADT"
+  - "Up to +24 hrs of Filght ADT for" (p. 1) (OCR)
+  - "Submission +2hr of ADT" (p. 1) (OCR) — image: "CMT Review of Failed Flight LDM Submission +2hr of ADT"
+  - "18-222 In Contralis - Gateway" (p. 1) (OCR) — image: "18-22z"
+  - Block times (image): see Procedures above; "6 Hour Flow from Instruction Distro to Gateways to Start of Block" (image only, not in OCR text).
+- **Safety-related content:** None found.
+- **Positions / roles named:**
+  - Gateway — acknowledges ULD instruction / requests modification; gives justification or 5Y's — "Acknowleage ULD Instruction / 222 Gateway ULD Instructions" (p. 1) (OCR)
+  - CMT — reviews failed LDM, must acknowledge shipset modification request — "Must be Acknowledged by CMT." (p. 1) (OCR)
+  - CMT is not expanded in the file.
+- **Forms, logs, labels, checklists, systems referenced:** Contrails (OCR "Contralis"); LDM; Chime; Email Distribution List; ULD Bulletin (image header "Bulletin Distribution Time Example").
+- **Version / date info:** "2022/10/28" (p. 1) (OCR)
+- **Notes for conflicts:** None in batch. LDM submission SLA "+30 min" relates to S192 grading process (S192 gives no times).
+
+## S192 — 3P Gateway Vendor Documents/Standard Work/Contrails 3P ULD Flight and Instructions Grading.pdf
+- **Type:** PDF
+- **Pages:** 4
+- **Covers:** 13 screen-by-screen steps for a gateway user in Contrails to find ULD instruction grades that need gateway review, enter a reason/5Y's and mitigation steps, submit, and later view the final Pass/Fail disposition set by CMT. Screenshots show record ULD_GRADE-00037574 (KIAH, ATN3237, Grade Fail, Owner "ULD Auditing Queue", Auto Grade Note "FAIL: Actuals differ from Shipset quantities") — image only.
+- **Procedures / tasks / topics:**
+  - Access ULD Bulletin / ULD Instructions / ULD Instruction Grades from Gateway tab (p. 1, steps 1–3)
+  - GW – ULD Grades Requiring Gateway Review (p. 2, steps 4–7) — select record, enter reason / 5Y's, mitigation, Submit.
+  - Chatter post / Gateway Acknowledge Grades list view (p. 3, steps 8–10)
+  - Final disposition (p. 4, steps 11–13)
+- **Numbers, limits, times, thresholds:** None in text (no deadlines given; see S191 for times).
+- **Safety-related content:** None found.
+- **Positions / roles named:**
+  - User — accesses and reviews grades — "From Gateway tab, User can access ULD Bulletin, ULD Instructions and ULD Instruction Grades." (p. 1)
+  - CMT — decides final disposition — "Final disposition of Pass or Fail for the ULD flight grade is determined by CMT." (p. 2)
+  - Gateway — reviews flagged grades — "GW – ULD Grades Requiring Gateway Review" (p. 2)
+  - Which gateway job title is the "User": Not stated – ask.
+- **Forms, logs, labels, checklists, systems referenced:** Contrails; Gateway tab; ULD Bulletin; ULD Instructions; ULD Instruction Grades; list views "ULD Grades Requiring Gateway Review", "Gateway Acknowledge Grades"; "Chatter post" (p. 3); "Recently Viewed" (p. 4); statuses "Flag for Review" / "Flagged for Review", "Manually Reviewed"; grades "Fail"/"Failed"/"Pass"; disposition "Requires Gateway Review".
+- **Version / date info:** None printed.
+- **Notes for conflicts:** Inside file: step 4a status "Flag for Review" and grade "Fail" (p. 2) vs step 11 "Flagged for" Review and grade "Failed" (p. 4).
